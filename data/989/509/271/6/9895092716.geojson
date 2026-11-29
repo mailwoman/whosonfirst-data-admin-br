@@ -9,7 +9,20 @@
     "geom:bbox":"-47.81477,-15.86527,-47.81477,-15.86527",
     "geom:latitude":-15.86527,
     "geom:longitude":-47.81477,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"5300108",
+    "gn:asciiname":"Jardim Botanico",
+    "gn:country_code":"BR",
+    "gn:dem":1072,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12432956,
+    "gn:latitude":-15.86527,
+    "gn:longitude":-47.81477,
+    "gn:modification_date":"2025-08-23",
+    "gn:name":"Jardim Bot\u00e2nico",
     "gn:population":77767,
+    "gn:timezone":"America/Sao_Paulo",
     "iso:country":"BR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 102051815 (Brasilia), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12432956: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12432956"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895092716,
-    "wof:lastmodified":1795747207,
+    "wof:lastmodified":1795932384,
     "wof:name":"Jardim Bot\u00e2nico",
     "wof:parent_id":102051815,
     "wof:placetype":"locality",
