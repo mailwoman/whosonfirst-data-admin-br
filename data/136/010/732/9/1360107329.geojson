@@ -27,6 +27,12 @@
     "lbl:bbox":"-43.37971,-9.56212,-43.33971,-9.52212",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8245336293989: \"181d75dc-47d1-4f76-afad-067244526fae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8437835
+        "gn:id":8437835,
+        "ovtr:id":"181d75dc-47d1-4f76-afad-067244526fae"
     },
     "wof:country":"BR",
     "wof:geomhash":"c6dec779185088bd41b6c54cb10ea49d",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1360107329,
-    "wof:lastmodified":1577839648,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lagoa de Sal",
     "wof:parent_id":404550677,
     "wof:placetype":"locality",

@@ -14,6 +14,12 @@
     "lbl:longitude":-43.577254,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8265987099737: \"c106cdc3-833b-4ccb-a6c3-5c82ea6ebca3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-3.476639,
     "mps:longitude":-43.577254,
     "mz:hierarchy_label":1,
@@ -44,6 +50,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "ovtr:id":"c106cdc3-833b-4ccb-a6c3-5c82ea6ebca3",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":101980667,
-    "wof:lastmodified":1577839806,
+    "wof:lastmodified":1796066469,
     "wof:name":"S\u00e3o Jos\u00e9 dos Costa",
     "wof:parent_id":102053145,
     "wof:placetype":"locality",

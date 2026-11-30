@@ -14,6 +14,12 @@
     "lbl:longitude":-37.151862,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8206311313756: \"cf374a06-cd77-4bfe-8c73-8335135b51c8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-9.252655,
     "mps:longitude":-37.151862,
     "mz:hierarchy_label":1,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":3386774,
+        "ovtr:id":"cf374a06-cd77-4bfe-8c73-8335135b51c8",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":101986323,
-    "wof:lastmodified":1577839412,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanquinhos",
     "wof:parent_id":404560117,
     "wof:placetype":"locality",

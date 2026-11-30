@@ -27,6 +27,12 @@
     "lbl:bbox":"-39.55333,-13.10333,-39.51333,-13.06333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8627738549793: \"0f3540ef-4c66-4627-a0a9-aab5c9de0ed3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3447106
+        "gn:id":3447106,
+        "ovtr:id":"0f3540ef-4c66-4627-a0a9-aab5c9de0ed3"
     },
     "wof:country":"BR",
     "wof:geomhash":"c43a851756e104f3ffac7f7f289ec5d2",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1327338233,
-    "wof:lastmodified":1577838824,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tabuleiro Grande",
     "wof:parent_id":404550399,
     "wof:placetype":"locality",

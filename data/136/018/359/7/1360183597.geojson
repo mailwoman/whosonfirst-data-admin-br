@@ -27,6 +27,12 @@
     "lbl:bbox":"-40.12,-13.18667,-40.08,-13.14667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8179784626512: \"f6bdeb9d-e250-463b-82f5-02202ad5c6e1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3461133
+        "gn:id":3461133,
+        "ovtr:id":"f6bdeb9d-e250-463b-82f5-02202ad5c6e1"
     },
     "wof:country":"BR",
     "wof:geomhash":"dc062454bbb324ef3fd027b74668d4b6",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1360183597,
-    "wof:lastmodified":1577840036,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ipeuate",
     "wof:parent_id":404551133,
     "wof:placetype":"locality",

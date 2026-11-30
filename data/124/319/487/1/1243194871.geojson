@@ -27,6 +27,12 @@
     "lbl:bbox":"-41.72,-11.05333,-41.68,-11.01333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8335327271488: \"12cb01a3-4c08-4447-b591-e5d029a398b5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3471439
+        "gn:id":3471439,
+        "ovtr:id":"12cb01a3-4c08-4447-b591-e5d029a398b5"
     },
     "wof:country":"BR",
     "wof:geomhash":"169a50f6bf8c7036ba3c46d503cd04e6",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243194871,
-    "wof:lastmodified":1577839072,
+    "wof:lastmodified":1796066469,
     "wof:name":"Arrecife Grande",
     "wof:parent_id":404551959,
     "wof:placetype":"locality",

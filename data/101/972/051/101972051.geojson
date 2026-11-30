@@ -14,6 +14,12 @@
     "lbl:longitude":-39.945814,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8227886228073: \"82652d9e-59ff-4b82-b135-f4dda951418c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-14.628483,
     "mps:longitude":-39.945814,
     "mz:hierarchy_label":1,
@@ -45,6 +51,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "ovtr:id":"82652d9e-59ff-4b82-b135-f4dda951418c",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":101972051,
-    "wof:lastmodified":1577838154,
+    "wof:lastmodified":1796066469,
     "wof:name":"Palmeirinhas",
     "wof:parent_id":404551087,
     "wof:placetype":"locality",

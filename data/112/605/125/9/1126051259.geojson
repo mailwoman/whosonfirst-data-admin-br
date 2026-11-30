@@ -16,6 +16,13 @@
     "lbl:longitude":-46.695327,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 11962371: \"Graja\u00fa\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/11962371"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -92,6 +99,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":11962371,
         "gp:id":26804360,
         "qs_pg:id":361001
     },
@@ -110,7 +118,7 @@
         }
     ],
     "wof:id":1126051259,
-    "wof:lastmodified":1636496461,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grajau",
     "wof:parent_id":404567327,
     "wof:placetype":"locality",

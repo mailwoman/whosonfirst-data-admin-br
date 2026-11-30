@@ -28,6 +28,12 @@
     "lbl:bbox":"-42.70333,-19.42,-42.66333,-19.38",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8856347795390: \"78815005-1230-438a-93c9-aab9740033fc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -139,7 +145,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3461149
+        "gn:id":3461149,
+        "ovtr:id":"78815005-1230-438a-93c9-aab9740033fc"
     },
     "wof:country":"BR",
     "wof:geomhash":"66887942ab9a766a72ca2fc9236eec6b",
@@ -155,7 +162,7 @@
         }
     ],
     "wof:id":1343534363,
-    "wof:lastmodified":1577833993,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ipanema",
     "wof:parent_id":404556675,
     "wof:placetype":"locality",

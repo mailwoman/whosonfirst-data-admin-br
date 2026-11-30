@@ -14,6 +14,12 @@
     "lbl:longitude":-38.426979,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8361512169373: \"63964512-6b1f-48df-85c3-f8605f7dc02d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-8.895367,
     "mps:longitude":-38.426979,
     "mz:hierarchy_label":1,
@@ -45,6 +51,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":459631,
+        "ovtr:id":"63964512-6b1f-48df-85c3-f8605f7dc02d",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":101985847,
-    "wof:lastmodified":1577838265,
+    "wof:lastmodified":1796066469,
     "wof:name":"Agrovila-3/Bloco-3",
     "wof:parent_id":102056765,
     "wof:placetype":"locality",

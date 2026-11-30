@@ -17,6 +17,13 @@
     "lbl:longitude":-55.145568,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 6316748: \"Campo Verde\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/6316748"
+        }
+    ],
     "mps:latitude":-15.50695,
     "mps:longitude":-55.145568,
     "mz:hierarchy_label":1,
@@ -160,7 +167,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "fct:id":"0389620a-8f76-11e1-848f-cfd5bf3ef515",
-        "gn:id":3467673,
+        "gn:id":6316748,
         "gp:id":55943851,
         "qs_pg:id":148413,
         "wd:id":"Q1891475",
@@ -190,7 +197,7 @@
     "wof:lang":[
         "por"
     ],
-    "wof:lastmodified":1690862155,
+    "wof:lastmodified":1796066469,
     "wof:name":"Campo Verde",
     "wof:parent_id":404559149,
     "wof:placetype":"locality",

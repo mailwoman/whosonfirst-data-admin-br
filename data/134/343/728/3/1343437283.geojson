@@ -27,6 +27,12 @@
     "lbl:bbox":"-37.30333,-6.92,-37.26333,-6.88",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8378075335716: \"c3084b82-ea90-4d19-b99e-7dfa155a7eb5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3396390
+        "gn:id":3396390,
+        "ovtr:id":"c3084b82-ea90-4d19-b99e-7dfa155a7eb5"
     },
     "wof:country":"BR",
     "wof:geomhash":"52c6c01734a8014a34931ae17c335c61",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343437283,
-    "wof:lastmodified":1577840381,
+    "wof:lastmodified":1796066469,
     "wof:name":"Laranjeira",
     "wof:parent_id":102056403,
     "wof:placetype":"locality",

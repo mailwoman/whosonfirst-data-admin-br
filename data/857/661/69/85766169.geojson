@@ -11,10 +11,18 @@
     "geom:longitude":-43.196484,
     "gn:latitude":-22.91769,
     "gn:longitude":-43.18812,
+    "gn:population":35873,
     "iso:country":"BR",
     "lbl:latitude":-22.916857,
     "lbl:longitude":-43.194016,
     "lbl:max_zoom":18.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 7874216: \"7874216\tSanta Teresa\tSanta Teresa\tSanta Teresa,Santa Tereza,Santa-Tereza,\u0421\u0430\u043d\u0442\u0430 \u0422\u0435\u0440\u0435\u0437\u0430,\u0421\u0430\u043d\u0442\u0430-\u0422\u0435\u0440\u0435\u0437\u0430,\u30b5\u30f3\u30bf\u30fb\u30c6\u30ec\u30b5\u5730\u533a\t-22.91769\t-43.18812\tP\tPPL\tBR\t\t21\t3304557\t\t\t35873\"",
+            "property":"wof:population",
+            "url":"https://www.geonames.org/7874216"
+        }
+    ],
     "mps:latitude":-22.921717,
     "mps:longitude":-43.196657,
     "mz:hierarchy_label":1,
@@ -87,6 +95,7 @@
         "quattroshapes_pg"
     ],
     "src:lbl_centroid":"yerbashapes",
+    "src:population":"geonames",
     "wd:latitude":-22.917528,
     "wd:longitude":-43.188243,
     "wd:wordcount":1012,
@@ -126,10 +135,12 @@
     "wof:lang":[
         "por"
     ],
-    "wof:lastmodified":1690861118,
+    "wof:lastmodified":1796066469,
     "wof:name":"Santa Teresa",
     "wof:parent_id":101953261,
     "wof:placetype":"neighbourhood",
+    "wof:population":35873,
+    "wof:population_rank":7,
     "wof:repo":"whosonfirst-data-admin-br",
     "wof:superseded_by":[],
     "wof:supersedes":[],

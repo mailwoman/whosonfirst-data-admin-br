@@ -27,6 +27,12 @@
     "lbl:bbox":"-50.33837,-25.22342,-50.29837,-25.18342",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8234398482866: \"661d29d0-cde4-47a4-9ab8-b1df975c223b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8469411
+        "gn:id":8469411,
+        "ovtr:id":"661d29d0-cde4-47a4-9ab8-b1df975c223b"
     },
     "wof:country":"BR",
     "wof:geomhash":"55d7f7b3649fae8aa02b7cac3dd610d9",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209277457,
-    "wof:lastmodified":1577828169,
+    "wof:lastmodified":1796066469,
     "wof:name":"Guaraurinha",
     "wof:parent_id":404561983,
     "wof:placetype":"locality",

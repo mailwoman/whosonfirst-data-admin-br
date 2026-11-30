@@ -14,6 +14,12 @@
     "lbl:longitude":-44.040636,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8110053469161: \"7b16926c-2181-4bd8-93ac-c4e280184e58\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-15.587044,
     "mps:longitude":-44.040636,
     "mz:hierarchy_label":1,
@@ -47,6 +53,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":426064,
+        "ovtr:id":"7b16926c-2181-4bd8-93ac-c4e280184e58",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":101983703,
-    "wof:lastmodified":1577834279,
+    "wof:lastmodified":1796066469,
     "wof:name":"Olho D'\u00c1gua",
     "wof:parent_id":404558725,
     "wof:placetype":"locality",

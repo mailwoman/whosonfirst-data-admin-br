@@ -28,6 +28,12 @@
     "lbl:bbox":"-67.30333,1.74667,-67.26333,1.78667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8794730122574: \"58289421-0c75-4a3f-ac35-8714d72a4061\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3663584
+        "gn:id":3663584,
+        "ovtr:id":"58289421-0c75-4a3f-ac35-8714d72a4061"
     },
     "wof:country":"BR",
     "wof:geomhash":"f09bf2c9b2b9f21b471c739e92d3e97d",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1209914345,
-    "wof:lastmodified":1577825920,
+    "wof:lastmodified":1796066469,
     "wof:name":"Macuxixiri",
     "wof:parent_id":404550291,
     "wof:placetype":"locality",

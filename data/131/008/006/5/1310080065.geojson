@@ -27,6 +27,12 @@
     "lbl:bbox":"-41.82,-3.87,-41.78,-3.83",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8320972243662: \"ee06eff8-b913-4db2-bc2b-fcf5d04fc05d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3387147
+        "gn:id":3387147,
+        "ovtr:id":"ee06eff8-b913-4db2-bc2b-fcf5d04fc05d"
     },
     "wof:country":"BR",
     "wof:geomhash":"648335cad42b861f64d22441a40b8e70",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310080065,
-    "wof:lastmodified":1577838418,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sucuruju",
     "wof:parent_id":102057267,
     "wof:placetype":"locality",

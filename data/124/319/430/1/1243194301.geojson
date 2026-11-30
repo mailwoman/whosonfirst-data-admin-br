@@ -27,6 +27,12 @@
     "lbl:bbox":"-41.05333,-5.13667,-41.01333,-5.09667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8771141030787: \"3d18f7e6-d057-416a-af91-c8249cc6d288\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3393702
+        "gn:id":3393702,
+        "ovtr:id":"3d18f7e6-d057-416a-af91-c8249cc6d288"
     },
     "wof:country":"BR",
     "wof:geomhash":"3e985db2f1f4eb621298e2b7a41451f1",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243194301,
-    "wof:lastmodified":1577839037,
+    "wof:lastmodified":1796066469,
     "wof:name":"Olha d'Agua",
     "wof:parent_id":102056987,
     "wof:placetype":"locality",

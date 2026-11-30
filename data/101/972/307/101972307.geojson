@@ -14,6 +14,12 @@
     "lbl:longitude":-39.966349,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8670005130588: \"753bd132-6f33-4b4a-a06c-4e7c40a16942\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-10.792673,
     "mps:longitude":-39.966349,
     "mz:hierarchy_label":1,
@@ -45,6 +51,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":459262,
+        "ovtr:id":"753bd132-6f33-4b4a-a06c-4e7c40a16942",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":101972307,
-    "wof:lastmodified":1566626252,
+    "wof:lastmodified":1796066469,
     "wof:name":"S\u00edtio das Mo\u00e7as",
     "wof:parent_id":404551243,
     "wof:placetype":"locality",

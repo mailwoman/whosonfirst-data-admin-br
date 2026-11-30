@@ -27,6 +27,12 @@
     "lbl:bbox":"-41.22,-13.72,-41.18,-13.68",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8919046432608: \"54ac0708-bdf3-4f07-90e2-8239d26db1af\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -92,7 +98,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3465617
+        "gn:id":3465617,
+        "ovtr:id":"54ac0708-bdf3-4f07-90e2-8239d26db1af"
     },
     "wof:country":"BR",
     "wof:geomhash":"19566c48395ea32e941134e61d1ede88",
@@ -108,7 +115,7 @@
         }
     ],
     "wof:id":1327028945,
-    "wof:lastmodified":1577838993,
+    "wof:lastmodified":1796066469,
     "wof:name":"Contenda",
     "wof:parent_id":404550843,
     "wof:placetype":"locality",

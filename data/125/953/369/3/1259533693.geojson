@@ -27,6 +27,12 @@
     "lbl:bbox":"-39.55333,-7.58667,-39.51333,-7.54667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8163873979367: \"cf96122b-cb88-4393-8c11-9911cbb7f3e8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3391646
+        "gn:id":3391646,
+        "ovtr:id":"cf96122b-cb88-4393-8c11-9911cbb7f3e8"
     },
     "wof:country":"BR",
     "wof:geomhash":"0e628c9d1e37a28b12c212e983133cbe",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259533693,
-    "wof:lastmodified":1577839793,
+    "wof:lastmodified":1796066469,
     "wof:name":"Poco do Porco",
     "wof:parent_id":404560745,
     "wof:placetype":"locality",

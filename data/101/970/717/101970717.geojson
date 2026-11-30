@@ -14,6 +14,12 @@
     "lbl:longitude":-43.117449,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8319506515826: \"ea21886c-cace-4628-97b8-a4e50b86e09a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-11.050106,
     "mps:longitude":-43.117449,
     "mz:hierarchy_label":1,
@@ -47,6 +53,7 @@
     "wof:concordances":{
         "gn:id":3454730,
         "gp:id":456764,
+        "ovtr:id":"ea21886c-cace-4628-97b8-a4e50b86e09a",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":101970717,
-    "wof:lastmodified":1577839819,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pau-D'Arco",
     "wof:parent_id":404550501,
     "wof:placetype":"locality",

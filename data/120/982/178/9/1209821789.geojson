@@ -27,6 +27,12 @@
     "lbl:bbox":"-67.63274,-2.77204,-67.59274,-2.73204",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8706206204066: \"a0ad5ab4-6d26-4f64-be9f-d556fef667c9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -112,7 +118,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3662482
+        "gn:id":3662482,
+        "ovtr:id":"a0ad5ab4-6d26-4f64-be9f-d556fef667c9"
     },
     "wof:country":"BR",
     "wof:geomhash":"4dbbb01551d1ff7a9b6e4208e1e0ad02",
@@ -127,7 +134,7 @@
         }
     ],
     "wof:id":1209821789,
-    "wof:lastmodified":1577825854,
+    "wof:lastmodified":1796066469,
     "wof:name":"Santa Luzia",
     "wof:parent_id":102050419,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-43.00333,-8.32,-42.96333,-8.28",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8305950149417: \"1b0a4175-77d9-439d-81e5-75ede710a262\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -108,7 +114,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3385796
+        "gn:id":3385796,
+        "ovtr:id":"1b0a4175-77d9-439d-81e5-75ede710a262"
     },
     "wof:country":"BR",
     "wof:geomhash":"fc0edd3b223e950aeef7964275cf687f",
@@ -124,7 +131,7 @@
         }
     ],
     "wof:id":1293352187,
-    "wof:lastmodified":1577840064,
+    "wof:lastmodified":1796066469,
     "wof:name":"Umburanas",
     "wof:parent_id":404560807,
     "wof:placetype":"locality",

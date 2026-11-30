@@ -40,6 +40,13 @@
     "lbl:latitude":-22.154376,
     "lbl:longitude":-48.428808,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3448433: \"SP (in the alternatenames of 3448433\tS\u00e3o Paulo, A ADM1 BR)\"",
+            "property":"name:und_x_variant",
+            "url":"https://www.geonames.org/3448433"
+        }
+    ],
     "mps:latitude":-22.154376,
     "mps:longitude":-48.428808,
     "mz:hierarchy_label":1,
@@ -377,7 +384,8 @@
         "\u0421\u0430\u043d-\u041f\u0430\u0443\u043b\u0443"
     ],
     "name:und_x_variant":[
-        "San Paulo"
+        "San Paulo",
+        "SP"
     ],
     "name:urd_x_preferred":[
         "\u0633\u0627\u0624 \u067e\u0627\u0624\u0644\u0648"
@@ -540,7 +548,7 @@
     "wof:lang_x_spoken":[
         "por"
     ],
-    "wof:lastmodified":1695884557,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sao Paulo",
     "wof:parent_id":1511777411,
     "wof:placetype":"region",

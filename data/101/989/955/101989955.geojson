@@ -14,6 +14,12 @@
     "lbl:longitude":-37.72599,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8397757401367: \"d10a4029-edf1-465f-8dd1-5adfcc9317b1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-10.101068,
     "mps:longitude":-37.72599,
     "mz:hierarchy_label":1,
@@ -101,6 +107,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "ovtr:id":"d10a4029-edf1-465f-8dd1-5adfcc9317b1",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -116,7 +123,7 @@
         }
     ],
     "wof:id":101989955,
-    "wof:lastmodified":1577840875,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maravilha",
     "wof:parent_id":102060907,
     "wof:placetype":"locality",

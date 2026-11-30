@@ -14,6 +14,12 @@
     "lbl:longitude":-46.136747,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8930847598432: \"ed50b8e6-1ea0-4d1a-9801-f920f3d7d447\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-18.172232,
     "mps:longitude":-46.136747,
     "mz:hierarchy_label":1,
@@ -45,6 +51,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "ovtr:id":"ed50b8e6-1ea0-4d1a-9801-f920f3d7d447",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":101983483,
-    "wof:lastmodified":1577834101,
+    "wof:lastmodified":1796066469,
     "wof:name":"Andrequic\u00e9s",
     "wof:parent_id":404557837,
     "wof:placetype":"locality",

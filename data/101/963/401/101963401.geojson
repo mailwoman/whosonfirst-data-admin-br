@@ -14,6 +14,12 @@
     "lbl:longitude":-52.240224,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8217646795621: \"c215e577-2ea3-426e-bd03-0275215243c0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-26.672393,
     "mps:longitude":-52.240224,
     "mz:hierarchy_label":1,
@@ -45,6 +51,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "ovtr:id":"c215e577-2ea3-426e-bd03-0275215243c0",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":101963401,
-    "wof:lastmodified":1577829168,
+    "wof:lastmodified":1796066469,
     "wof:name":"Creci\u00fama",
     "wof:parent_id":404565115,
     "wof:placetype":"locality",

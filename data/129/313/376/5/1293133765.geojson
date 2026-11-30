@@ -27,6 +27,12 @@
     "lbl:bbox":"-66.43861,-4.08222,-66.39861,-4.04222",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8992591467500: \"57414f76-0ebc-4336-882a-febd7c4aee45\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -157,7 +163,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3753862
+        "gn:id":3753862,
+        "ovtr:id":"57414f76-0ebc-4336-882a-febd7c4aee45"
     },
     "wof:country":"BR",
     "wof:geomhash":"f167d40a933307980782cb3e44d0577d",
@@ -172,7 +179,7 @@
         }
     ],
     "wof:id":1293133765,
-    "wof:lastmodified":1636496182,
+    "wof:lastmodified":1796066469,
     "wof:name":"Santa Barbara",
     "wof:parent_id":102050359,
     "wof:placetype":"locality",

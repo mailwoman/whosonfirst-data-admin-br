@@ -28,6 +28,12 @@
     "lbl:bbox":"-50.40889,-25.48444,-50.36889,-25.44444",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8991979605869: \"2c4fa903-6686-460f-9971-66cc3be38f52\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3451223
+        "gn:id":3451223,
+        "ovtr:id":"2c4fa903-6686-460f-9971-66cc3be38f52"
     },
     "wof:country":"BR",
     "wof:geomhash":"f396e9fb0afc0b0ef285931ce80c0cbe",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1259646729,
-    "wof:lastmodified":1577828426,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rio da Areia",
     "wof:parent_id":404561983,
     "wof:placetype":"locality",

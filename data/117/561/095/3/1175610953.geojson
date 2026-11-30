@@ -14,6 +14,12 @@
     "lbl:longitude":-45.431161,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8036745459259: \"e5f17fb0-1c55-4038-bdfb-e8c889c84e97\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-5.125856,
     "mps:longitude":-45.431161,
     "mz:hierarchy_label":1,
@@ -45,6 +51,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":456070,
+        "ovtr:id":"e5f17fb0-1c55-4038-bdfb-e8c889c84e97",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1175610953,
-    "wof:lastmodified":1577838562,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jenipapo dos Jonas",
     "wof:parent_id":102052975,
     "wof:placetype":"locality",

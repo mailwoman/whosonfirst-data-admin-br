@@ -27,6 +27,12 @@
     "lbl:bbox":"-67.24343,-7.94065,-67.20343,-7.90065",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8091184806205: \"353c9c2e-3f41-466d-a613-976d64b5ccf5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3661927
+        "gn:id":3661927,
+        "ovtr:id":"353c9c2e-3f41-466d-a613-976d64b5ccf5"
     },
     "wof:country":"BR",
     "wof:geomhash":"a706eb091447b4705194232348b9537c",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1243454635,
-    "wof:lastmodified":1577826067,
+    "wof:lastmodified":1796066469,
     "wof:name":"Teuini",
     "wof:parent_id":102050391,
     "wof:placetype":"locality",

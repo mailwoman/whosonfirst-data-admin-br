@@ -27,6 +27,12 @@
     "lbl:bbox":"-41.8576,-8.33647,-41.8176,-8.29647",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8571749879643: \"8e2c9a2b-79e7-413a-8c9a-e6cda1564cc0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8437589
+        "gn:id":8437589,
+        "ovtr:id":"8e2c9a2b-79e7-413a-8c9a-e6cda1564cc0"
     },
     "wof:country":"BR",
     "wof:geomhash":"c90231181868131634c81b9947ffc41b",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209276051,
-    "wof:lastmodified":1577840610,
+    "wof:lastmodified":1796066469,
     "wof:name":"Trinidade",
     "wof:parent_id":102056999,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-37.68667,-7.18667,-37.64667,-7.14667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8455810861519: \"a7925e17-2847-4404-af60-9811994d350f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3401209
+        "gn:id":3401209,
+        "ovtr:id":"a7925e17-2847-4404-af60-9811994d350f"
     },
     "wof:country":"BR",
     "wof:geomhash":"76d1abe3d4ecfe0b1257085d2f9d1d01",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1193113389,
-    "wof:lastmodified":1577838295,
+    "wof:lastmodified":1796066469,
     "wof:name":"Curtume",
     "wof:parent_id":404559905,
     "wof:placetype":"locality",

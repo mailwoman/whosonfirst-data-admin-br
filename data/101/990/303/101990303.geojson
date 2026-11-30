@@ -14,6 +14,12 @@
     "lbl:longitude":-37.258592,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8219114503061: \"a85de70c-9661-42a0-b751-e057632fd0b9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-10.564611,
     "mps:longitude":-37.258592,
     "mz:hierarchy_label":1,
@@ -110,6 +116,7 @@
         "fct:id":"038307a2-8f76-11e1-848f-cfd5bf3ef515",
         "gn:id":3469172,
         "gp:id":458807,
+        "ovtr:id":"a85de70c-9661-42a0-b751-e057632fd0b9",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -128,7 +135,7 @@
     "wof:lang":[
         "por"
     ],
-    "wof:lastmodified":1577839252,
+    "wof:lastmodified":1796066469,
     "wof:name":"Borda da Mata",
     "wof:parent_id":102060919,
     "wof:placetype":"locality",

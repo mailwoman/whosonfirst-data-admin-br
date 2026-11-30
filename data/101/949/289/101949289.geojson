@@ -14,6 +14,12 @@
     "lbl:longitude":-42.315248,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8181386514165: \"527eeaed-e4f2-4445-bab4-3a0c9d0a7a28\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-11.438591,
     "mps:longitude":-42.315248,
     "mz:hierarchy_label":1,
@@ -50,6 +56,7 @@
     "wof:concordances":{
         "gn:id":3457083,
         "gp:id":460145,
+        "ovtr:id":"527eeaed-e4f2-4445-bab4-3a0c9d0a7a28",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":101949289,
-    "wof:lastmodified":1577838087,
+    "wof:lastmodified":1796066469,
     "wof:name":"Miror\u00f3s",
     "wof:parent_id":404551047,
     "wof:placetype":"locality",

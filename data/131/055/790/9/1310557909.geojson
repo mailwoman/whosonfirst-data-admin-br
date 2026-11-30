@@ -27,6 +27,12 @@
     "lbl:bbox":"-35.40333,-5.92,-35.36333,-5.88",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8236998690578: \"b8a0d0bb-6e82-4a6e-937a-e72acd390f80\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3396841
+        "gn:id":3396841,
+        "ovtr:id":"b8a0d0bb-6e82-4a6e-937a-e72acd390f80"
     },
     "wof:country":"BR",
     "wof:geomhash":"bf505eb9a5dc5d848ef1286effe30fcd",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310557909,
-    "wof:lastmodified":1577839132,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lagoa de Boi",
     "wof:parent_id":102058685,
     "wof:placetype":"locality",

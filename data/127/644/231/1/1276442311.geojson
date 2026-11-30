@@ -27,6 +27,12 @@
     "lbl:bbox":"-65.10278,-4.09222,-65.06278,-4.05222",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8931090981665: \"128b70d1-c36e-4966-8abd-2385ad434adb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3762963
+        "gn:id":3762963,
+        "ovtr:id":"128b70d1-c36e-4966-8abd-2385ad434adb"
     },
     "wof:country":"BR",
     "wof:geomhash":"1aa52217c6b5865b11b71b8536bca4c5",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276442311,
-    "wof:lastmodified":1577826430,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sao Bernado",
     "wof:parent_id":102050417,
     "wof:placetype":"locality",

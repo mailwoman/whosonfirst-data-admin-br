@@ -14,6 +14,12 @@
     "lbl:longitude":-37.881206,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8686465736782: \"7db4b78e-d3f3-4ce9-b4e1-60d8b691fadf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-11.511953,
     "mps:longitude":-37.881206,
     "mz:hierarchy_label":1,
@@ -80,6 +86,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "ovtr:id":"7db4b78e-d3f3-4ce9-b4e1-60d8b691fadf",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -95,7 +102,7 @@
         }
     ],
     "wof:id":101977719,
-    "wof:lastmodified":1577839825,
+    "wof:lastmodified":1796066469,
     "wof:name":"Massaranduba",
     "wof:parent_id":102051209,
     "wof:placetype":"locality",

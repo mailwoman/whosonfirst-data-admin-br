@@ -14,6 +14,12 @@
     "lbl:longitude":-44.247332,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8522301852318: \"b7f4c5c5-97f5-4530-a64f-1a6bb36a1aa9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-8.909642,
     "mps:longitude":-44.247332,
     "mz:hierarchy_label":1,
@@ -45,6 +51,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":456838,
+        "ovtr:id":"b7f4c5c5-97f5-4530-a64f-1a6bb36a1aa9",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":101984497,
-    "wof:lastmodified":1577840291,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cajazeira",
     "wof:parent_id":102057301,
     "wof:placetype":"locality",

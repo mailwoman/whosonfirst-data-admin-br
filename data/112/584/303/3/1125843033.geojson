@@ -16,6 +16,13 @@
     "lbl:longitude":-48.029581,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 12432978: \"Riacho Fundo\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/12432978"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -64,6 +71,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":12432978,
         "gp:id":28358229,
         "qs_pg:id":237363
     },
@@ -81,7 +89,7 @@
         }
     ],
     "wof:id":1125843033,
-    "wof:lastmodified":1577836649,
+    "wof:lastmodified":1796066469,
     "wof:name":"Riacho Fundo",
     "wof:parent_id":102051815,
     "wof:placetype":"locality",

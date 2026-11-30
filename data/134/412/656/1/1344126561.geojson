@@ -27,6 +27,12 @@
     "lbl:bbox":"-48.15016,-1.06258,-48.11016,-1.02258",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8180020165224: \"78578a7d-1c25-4037-a95c-dce2692208e7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8508017
+        "gn:id":8508017,
+        "ovtr:id":"78578a7d-1c25-4037-a95c-dce2692208e7"
     },
     "wof:country":"BR",
     "wof:geomhash":"b95bd0810fe12353306c4c5f687ee8cb",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1344126561,
-    "wof:lastmodified":1577826109,
+    "wof:lastmodified":1796066469,
     "wof:name":"Quilometro Vintee Nove",
     "wof:parent_id":404559767,
     "wof:placetype":"locality",

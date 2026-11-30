@@ -27,6 +27,12 @@
     "lbl:bbox":"-43.27194,-22.21083,-43.23194,-22.17083",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8018988371364: \"df5a49aa-cc11-4c82-8c3b-98a0879d9cb6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3480615
+        "gn:id":3480615,
+        "ovtr:id":"df5a49aa-cc11-4c82-8c3b-98a0879d9cb6"
     },
     "wof:country":"BR",
     "wof:geomhash":"fcbb811a7be33a1f28dea0c7a7d88008",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1326499131,
-    "wof:lastmodified":1577834131,
+    "wof:lastmodified":1796066469,
     "wof:name":"Queimasangue",
     "wof:parent_id":404562407,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-46.33287,-2.1863,-46.29287,-2.1463",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8493230571676: \"b560ee11-560a-4e4a-9c1e-7ca5f0bdbca4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3397956
+        "gn:id":3397956,
+        "ovtr:id":"b560ee11-560a-4e4a-9c1e-7ca5f0bdbca4"
     },
     "wof:country":"BR",
     "wof:geomhash":"24687eedf815d44d8e8591fb19314eea",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1309887959,
-    "wof:lastmodified":1577825869,
+    "wof:lastmodified":1796066469,
     "wof:name":"Itamauari",
     "wof:parent_id":102055729,
     "wof:placetype":"locality",

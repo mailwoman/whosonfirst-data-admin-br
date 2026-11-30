@@ -14,6 +14,12 @@
     "lbl:longitude":-42.971281,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8634264721552: \"acc079e6-8a82-4136-8557-3da668b92bad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-22.793245,
     "mps:longitude":-42.971281,
     "mz:hierarchy_label":1,
@@ -54,6 +60,7 @@
         "fct:id":"03812072-8f76-11e1-848f-cfd5bf3ef515",
         "gn:id":3456924,
         "gp:id":440575,
+        "ovtr:id":"acc079e6-8a82-4136-8557-3da668b92bad",
         "qs_pg:id":9
     },
     "wof:coterminous":[
@@ -76,7 +83,7 @@
     "wof:lang":[
         "por"
     ],
-    "wof:lastmodified":1617129944,
+    "wof:lastmodified":1796066469,
     "wof:name":"Monjolo",
     "wof:parent_id":404562551,
     "wof:placetype":"locality",

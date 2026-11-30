@@ -27,6 +27,12 @@
     "lbl:bbox":"-46.02151,-23.12738,-45.98151,-23.08738",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8754353283142: \"9fc29df2-c1a2-4f3d-865a-f57042a8dc61\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -71,7 +77,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8477797
+        "gn:id":8477797,
+        "ovtr:id":"9fc29df2-c1a2-4f3d-865a-f57042a8dc61"
     },
     "wof:country":"BR",
     "wof:geomhash":"3e7d1d06889dc1ceaa84308d9087f65a",
@@ -87,7 +94,7 @@
         }
     ],
     "wof:id":1242631637,
-    "wof:lastmodified":1577833666,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bom Sucesso",
     "wof:parent_id":404567239,
     "wof:placetype":"locality",

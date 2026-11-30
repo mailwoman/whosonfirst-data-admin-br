@@ -27,6 +27,12 @@
     "lbl:bbox":"-66.46422,-0.41057,-66.42422,-0.37057",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8429067051383: \"aa6a7da2-7e87-445d-a6af-e770eb0ba02a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8623370
+        "gn:id":8623370,
+        "ovtr:id":"aa6a7da2-7e87-445d-a6af-e770eb0ba02a"
     },
     "wof:country":"BR",
     "wof:geomhash":"d715dedbc2986bc5b2dca0749b042b6a",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226148891,
-    "wof:lastmodified":1577825783,
+    "wof:lastmodified":1796066469,
     "wof:name":"Camunde",
     "wof:parent_id":404550289,
     "wof:placetype":"locality",

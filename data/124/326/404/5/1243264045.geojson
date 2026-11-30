@@ -27,6 +27,12 @@
     "lbl:bbox":"-66.34799,-3.83017,-66.30799,-3.79017",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8257730764280: \"7804c17a-587a-4541-9718-32f8ab755f89\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3665080
+        "gn:id":3665080,
+        "ovtr:id":"7804c17a-587a-4541-9718-32f8ab755f89"
     },
     "wof:country":"BR",
     "wof:geomhash":"c50ba83e691454bb4c3bde75e3ac59f0",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243264045,
-    "wof:lastmodified":1577826062,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barra do Breu de Cima",
     "wof:parent_id":102050359,
     "wof:placetype":"locality",

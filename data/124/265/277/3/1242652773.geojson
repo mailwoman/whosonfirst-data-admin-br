@@ -27,6 +27,12 @@
     "lbl:bbox":"-50.87679,-23.85963,-50.83679,-23.81963",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8845661959768: \"2d3a5a85-29f0-459c-8576-d747426ffb2b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7774653
+        "gn:id":7774653,
+        "ovtr:id":"2d3a5a85-29f0-459c-8576-d747426ffb2b"
     },
     "wof:country":"BR",
     "wof:geomhash":"559351b8b60dd38ff62d1b8878d6a33f",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1242652773,
-    "wof:lastmodified":1577828340,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gariroba",
     "wof:parent_id":404561861,
     "wof:placetype":"locality",

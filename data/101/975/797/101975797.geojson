@@ -14,6 +14,12 @@
     "lbl:longitude":-43.130141,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8118730143548: \"cdce7a1b-4d6c-4d13-a11b-01bdbc1d34ca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-3.038607,
     "mps:longitude":-43.130141,
     "mz:hierarchy_label":1,
@@ -46,6 +52,7 @@
     "wof:concordances":{
         "gn:id":3408908,
         "gp:id":460045,
+        "ovtr:id":"cdce7a1b-4d6c-4d13-a11b-01bdbc1d34ca",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":101975797,
-    "wof:lastmodified":1577839921,
+    "wof:lastmodified":1796066469,
     "wof:name":"Taboca",
     "wof:parent_id":102052821,
     "wof:placetype":"locality",

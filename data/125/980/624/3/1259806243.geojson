@@ -27,6 +27,12 @@
     "lbl:bbox":"-38.98667,-13.62,-38.94667,-13.58",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8047114082851: \"3a44833c-1b82-4bb6-9b43-486e691373ab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3453684
+        "gn:id":3453684,
+        "ovtr:id":"3a44833c-1b82-4bb6-9b43-486e691373ab"
     },
     "wof:country":"BR",
     "wof:geomhash":"bcd0f71b7ca23350dcf1cb9bdb0e1e15",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259806243,
-    "wof:lastmodified":1577840237,
+    "wof:lastmodified":1796066469,
     "wof:name":"Piquara",
     "wof:parent_id":404550653,
     "wof:placetype":"locality",

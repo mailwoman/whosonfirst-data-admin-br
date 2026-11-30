@@ -14,6 +14,12 @@
     "lbl:longitude":-41.972718,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8895177944765: \"2e5e6c91-8278-4ff7-a4e1-67efc09661b8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-6.393761,
     "mps:longitude":-41.972718,
     "mz:hierarchy_label":1,
@@ -50,6 +56,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":460282,
+        "ovtr:id":"2e5e6c91-8278-4ff7-a4e1-67efc09661b8",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":101985073,
-    "wof:lastmodified":1577838222,
+    "wof:lastmodified":1796066469,
     "wof:name":"Apraz\u00edvel",
     "wof:parent_id":102057215,
     "wof:placetype":"locality",

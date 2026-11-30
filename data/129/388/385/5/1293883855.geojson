@@ -27,6 +27,12 @@
     "lbl:bbox":"-64.07222,-5.56194,-64.03222,-5.52194",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8645658166721: \"093d7060-d394-462f-9db1-908647dc1030\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3760849
+        "gn:id":3760849,
+        "ovtr:id":"093d7060-d394-462f-9db1-908647dc1030"
     },
     "wof:country":"BR",
     "wof:geomhash":"714bda3588b08df14bd51dc00a4d1a1a",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293883855,
-    "wof:lastmodified":1577826228,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cachimho",
     "wof:parent_id":102050413,
     "wof:placetype":"locality",

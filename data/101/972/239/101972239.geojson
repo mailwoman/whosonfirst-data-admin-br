@@ -14,6 +14,12 @@
     "lbl:longitude":-39.667608,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8282190057215: \"0feb68eb-f4dd-41e6-aba8-e99cadfda67d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-16.327724,
     "mps:longitude":-39.667608,
     "mz:hierarchy_label":1,
@@ -45,6 +51,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "ovtr:id":"0feb68eb-f4dd-41e6-aba8-e99cadfda67d",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":101972239,
-    "wof:lastmodified":1577838750,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ponto Maneca",
     "wof:parent_id":404550933,
     "wof:placetype":"locality",

@@ -14,6 +14,12 @@
     "lbl:longitude":-42.954916,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8961436308398: \"ffde193f-c9c0-4a0d-94d7-514cec90f387\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-11.030898,
     "mps:longitude":-42.954916,
     "mz:hierarchy_label":1,
@@ -45,6 +51,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "ovtr:id":"ffde193f-c9c0-4a0d-94d7-514cec90f387",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":101975695,
-    "wof:lastmodified":1577839797,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cap\u00e3o do Martins",
     "wof:parent_id":404552245,
     "wof:placetype":"locality",

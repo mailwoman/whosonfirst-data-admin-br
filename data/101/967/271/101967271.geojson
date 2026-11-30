@@ -14,6 +14,12 @@
     "lbl:longitude":-53.965198,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8945108835475: \"633a5c1f-0472-48c0-bb4b-a6455c2b5504\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-25.364866,
     "mps:longitude":-53.965198,
     "mz:hierarchy_label":1,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":26804142,
+        "ovtr:id":"633a5c1f-0472-48c0-bb4b-a6455c2b5504",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":101967271,
-    "wof:lastmodified":1577828475,
+    "wof:lastmodified":1796066469,
     "wof:name":"Marquezita",
     "wof:parent_id":404561485,
     "wof:placetype":"locality",

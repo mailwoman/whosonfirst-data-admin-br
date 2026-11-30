@@ -40,6 +40,13 @@
     "lbl:latitude":-4.982296,
     "lbl:longitude":-39.442746,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3402362: \"CE (in the alternatenames of 3402362\tCear\u00e1, A ADM1 BR)\"",
+            "property":"name:und_x_variant",
+            "url":"https://www.geonames.org/3402362"
+        }
+    ],
     "mps:latitude":-4.982296,
     "mps:longitude":-39.442746,
     "mz:categories":[],
@@ -323,6 +330,9 @@
     "name:ukr_x_preferred":[
         "\u0421\u0435\u0430\u0440\u0430"
     ],
+    "name:und_x_variant":[
+        "CE"
+    ],
     "name:urd_x_preferred":[
         "\u0633\u0626\u06cc\u0631\u0627"
     ],
@@ -478,7 +488,7 @@
     "wof:lang_x_spoken":[
         "por"
     ],
-    "wof:lastmodified":1695884656,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ceara",
     "wof:parent_id":1511777415,
     "wof:placetype":"region",

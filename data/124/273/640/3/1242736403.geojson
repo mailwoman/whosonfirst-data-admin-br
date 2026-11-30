@@ -27,6 +27,12 @@
     "lbl:bbox":"-35.45333,-5.68667,-35.41333,-5.64667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8307851261391: \"306829ab-f3dc-40ba-bb71-d5b854d03d6c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3397730
+        "gn:id":3397730,
+        "ovtr:id":"306829ab-f3dc-40ba-bb71-d5b854d03d6c"
     },
     "wof:country":"BR",
     "wof:geomhash":"f40cceae5a33a036c436a98f2e3dad7e",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1242736403,
-    "wof:lastmodified":1577838791,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jacoca de Beixo",
     "wof:parent_id":102058575,
     "wof:placetype":"locality",

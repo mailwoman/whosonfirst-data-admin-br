@@ -14,6 +14,12 @@
     "lbl:longitude":-43.633689,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8664720206215: \"7e65cdbe-fe5a-458a-b2f9-b0b85d849edd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-21.400688,
     "mps:longitude":-43.633689,
     "mz:hierarchy_label":1,
@@ -66,6 +72,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "ovtr:id":"7e65cdbe-fe5a-458a-b2f9-b0b85d849edd",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -82,7 +89,7 @@
         }
     ],
     "wof:id":101983715,
-    "wof:lastmodified":1577834277,
+    "wof:lastmodified":1796066469,
     "wof:name":"Patrim\u00f4nio dos Paivas",
     "wof:parent_id":404558201,
     "wof:placetype":"locality",

@@ -14,6 +14,13 @@
     "lbl:longitude":-46.454652,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 12959044: \"Buriticupu\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/12959044"
+        }
+    ],
     "mps:latitude":-4.318925,
     "mps:longitude":-46.454652,
     "mz:hierarchy_label":1,
@@ -135,7 +142,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "fct:id":"03897696-8f76-11e1-848f-cfd5bf3ef515",
-        "gn:id":6316662,
+        "gn:id":12959044,
         "gp:id":55944084,
         "qs_pg:id":9,
         "wd:id":"Q2013248",
@@ -157,7 +164,7 @@
     "wof:lang":[
         "por"
     ],
-    "wof:lastmodified":1690862558,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buriticupu",
     "wof:parent_id":102052853,
     "wof:placetype":"locality",

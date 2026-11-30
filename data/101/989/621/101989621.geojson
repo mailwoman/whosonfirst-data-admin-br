@@ -14,6 +14,12 @@
     "lbl:longitude":-47.689419,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8199701559222: \"e985a367-5219-428f-96b7-7eae26cc3f30\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-5.532253,
     "mps:longitude":-47.689419,
     "mz:hierarchy_label":1,
@@ -45,6 +51,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":461645,
+        "ovtr:id":"e985a367-5219-428f-96b7-7eae26cc3f30",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":101989621,
-    "wof:lastmodified":1577826120,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sumauma",
     "wof:parent_id":102062717,
     "wof:placetype":"locality",

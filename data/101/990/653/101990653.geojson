@@ -14,6 +14,12 @@
     "lbl:longitude":-36.607097,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8139182331894: \"b91e80b2-660e-4a18-a3af-4e849e3bd99c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-10.448168,
     "mps:longitude":-36.607097,
     "mz:hierarchy_label":1,
@@ -44,6 +50,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "ovtr:id":"b91e80b2-660e-4a18-a3af-4e849e3bd99c",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":101990653,
-    "wof:lastmodified":1577839700,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ponta D'Areia",
     "wof:parent_id":102060925,
     "wof:placetype":"locality",

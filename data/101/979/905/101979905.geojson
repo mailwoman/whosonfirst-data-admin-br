@@ -14,6 +14,12 @@
     "lbl:longitude":-44.396521,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8390933536353: \"da74276b-d8d4-4bc5-b4a2-8db549a03c26\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-5.221527,
     "mps:longitude":-44.396521,
     "mz:hierarchy_label":1,
@@ -44,6 +50,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "ovtr:id":"da74276b-d8d4-4bc5-b4a2-8db549a03c26",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":101979905,
-    "wof:lastmodified":1577840927,
+    "wof:lastmodified":1796066469,
     "wof:name":"Creole do Joviniano",
     "wof:parent_id":102053099,
     "wof:placetype":"locality",

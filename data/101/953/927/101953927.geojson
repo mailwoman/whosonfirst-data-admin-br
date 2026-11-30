@@ -17,6 +17,13 @@
     "lbl:longitude":-41.320716,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3467693: \"Campos dos Goytacazes\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3467693"
+        }
+    ],
     "mps:latitude":-21.758129,
     "mps:longitude":-41.320716,
     "mz:hierarchy_label":1,
@@ -370,7 +377,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "fct:id":"038a0c5a-8f76-11e1-848f-cfd5bf3ef515",
-        "gn:id":6316751,
+        "gn:id":3467693,
         "gp:id":455850,
         "qs_pg:id":1043792,
         "wd:id":"Q689868",
@@ -401,7 +408,7 @@
     "wof:lang":[
         "por"
     ],
-    "wof:lastmodified":1690861285,
+    "wof:lastmodified":1796066469,
     "wof:name":"Campos dos Goytacazes",
     "wof:parent_id":404562173,
     "wof:placetype":"locality",

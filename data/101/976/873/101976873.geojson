@@ -14,6 +14,12 @@
     "lbl:longitude":-39.15545,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8571244416820: \"d7ba76ad-1e6f-4a67-9c85-dc51aca9c0ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-16.658004,
     "mps:longitude":-39.15545,
     "mz:hierarchy_label":1,
@@ -45,6 +51,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "ovtr:id":"d7ba76ad-1e6f-4a67-9c85-dc51aca9c0ad",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":101976873,
-    "wof:lastmodified":1577841026,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aldeia Ind\u00edgena Imbiriba",
     "wof:parent_id":404551775,
     "wof:placetype":"locality",

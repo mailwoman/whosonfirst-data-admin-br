@@ -27,6 +27,12 @@
     "lbl:bbox":"-49.91425,-22.42502,-49.87425,-22.38502",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8653891430357: \"863bbbdd-fd75-4d42-a60a-b749897c75c7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8477586
+        "gn:id":8477586,
+        "ovtr:id":"863bbbdd-fd75-4d42-a60a-b749897c75c7"
     },
     "wof:country":"BR",
     "wof:geomhash":"70199719cdaa46860cb29fa541caf05a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1242921019,
-    "wof:lastmodified":1577833838,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nova Colombia",
     "wof:parent_id":102061847,
     "wof:placetype":"locality",

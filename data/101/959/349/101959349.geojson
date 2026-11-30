@@ -14,6 +14,12 @@
     "lbl:longitude":-52.907758,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8985412337031: \"5859112a-37f0-4fd4-b683-658e2555d062\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-28.047841,
     "mps:longitude":-52.907758,
     "mz:hierarchy_label":1,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":6316457,
+        "ovtr:id":"5859112a-37f0-4fd4-b683-658e2555d062",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":101959349,
-    "wof:lastmodified":1577828628,
+    "wof:lastmodified":1796066469,
     "wof:name":"Atia\u00e7u",
     "wof:parent_id":404564775,
     "wof:placetype":"locality",

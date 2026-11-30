@@ -27,6 +27,12 @@
     "lbl:bbox":"-67.10285,-7.8002,-67.06285,-7.7602",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8960877323008: \"f9dd15ee-6fc4-40f0-a1b3-53324fec7f6c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3664172
+        "gn:id":3664172,
+        "ovtr:id":"f9dd15ee-6fc4-40f0-a1b3-53324fec7f6c"
     },
     "wof:country":"BR",
     "wof:geomhash":"e013285579cc05eb43f58cb76b2c6794",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1293595411,
-    "wof:lastmodified":1577826215,
+    "wof:lastmodified":1796066469,
     "wof:name":"Foz do Pauini",
     "wof:parent_id":102050391,
     "wof:placetype":"locality",

@@ -14,6 +14,12 @@
     "lbl:longitude":-46.677713,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8463632026348: \"9e98dae8-0e47-43f2-92aa-940803b77eac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-21.844689,
     "mps:longitude":-46.677713,
     "mz:hierarchy_label":1,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":421026,
+        "ovtr:id":"9e98dae8-0e47-43f2-92aa-940803b77eac",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":101965615,
-    "wof:lastmodified":1577834305,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ponto da Cascata",
     "wof:parent_id":404557753,
     "wof:placetype":"locality",

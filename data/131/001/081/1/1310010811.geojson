@@ -27,6 +27,12 @@
     "lbl:bbox":"-41.61226,-13.67946,-41.57226,-13.63946",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8206364541197: \"70c61762-bcc4-4a5f-b878-789cdd3359ea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3467651
+        "gn:id":3467651,
+        "ovtr:id":"70c61762-bcc4-4a5f-b878-789cdd3359ea"
     },
     "wof:country":"BR",
     "wof:geomhash":"932b10bd194bcd8176bb8d0492056faa",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310010811,
-    "wof:lastmodified":1577838254,
+    "wof:lastmodified":1796066469,
     "wof:name":"Canabrava",
     "wof:parent_id":404551371,
     "wof:placetype":"locality",

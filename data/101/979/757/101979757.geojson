@@ -14,6 +14,12 @@
     "lbl:longitude":-44.611784,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8057230251929: \"d4a74023-9a1a-432d-8794-33880606b8f3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-3.880798,
     "mps:longitude":-44.611784,
     "mz:hierarchy_label":1,
@@ -45,6 +51,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":459912,
+        "ovtr:id":"d4a74023-9a1a-432d-8794-33880606b8f3",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":101979757,
-    "wof:lastmodified":1577839766,
+    "wof:lastmodified":1796066469,
     "wof:name":"Laje do Curral",
     "wof:parent_id":102053183,
     "wof:placetype":"locality",

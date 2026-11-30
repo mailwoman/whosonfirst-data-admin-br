@@ -27,6 +27,12 @@
     "lbl:bbox":"-48.33632,-25.39404,-48.29632,-25.35404",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8638946361087: \"f27fd272-274f-40f6-a416-d268954feb86\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7622761
+        "gn:id":7622761,
+        "ovtr:id":"f27fd272-274f-40f6-a416-d268954feb86"
     },
     "wof:country":"BR",
     "wof:geomhash":"0caa035e30c29a65896f700b0af67864",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1242643425,
-    "wof:lastmodified":1577828331,
+    "wof:lastmodified":1796066469,
     "wof:name":"Guapicu",
     "wof:parent_id":404561221,
     "wof:placetype":"locality",

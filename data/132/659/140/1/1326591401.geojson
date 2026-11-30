@@ -27,6 +27,12 @@
     "lbl:bbox":"-47.16058,-23.80161,-47.12058,-23.76161",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8516511313840: \"14f78958-0afc-479d-98e1-356024fb288e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3474765
+        "gn:id":3474765,
+        "ovtr:id":"14f78958-0afc-479d-98e1-356024fb288e"
     },
     "wof:country":"BR",
     "wof:geomhash":"f2f6656388f0e6159171d1874c626f09",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1326591401,
-    "wof:lastmodified":1577834383,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bairro dos Filipes",
     "wof:parent_id":404566501,
     "wof:placetype":"locality",

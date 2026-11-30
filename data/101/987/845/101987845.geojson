@@ -14,6 +14,12 @@
     "lbl:longitude":-34.899919,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8247494375825: \"1dcff8cd-2b1f-4b6d-9725-f47ce99f8348\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-7.627202,
     "mps:longitude":-34.899919,
     "mz:hierarchy_label":1,
@@ -45,6 +51,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "ovtr:id":"1dcff8cd-2b1f-4b6d-9725-f47ce99f8348",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":101987845,
-    "wof:lastmodified":1577840940,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ibeapicu",
     "wof:parent_id":404560371,
     "wof:placetype":"locality",

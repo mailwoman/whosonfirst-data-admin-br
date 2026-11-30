@@ -14,6 +14,12 @@
     "lbl:longitude":-38.886826,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8104547523878: \"c87dbb6e-7905-4bbb-8acf-038a9933a174\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-4.799309,
     "mps:longitude":-38.886826,
     "mz:hierarchy_label":1,
@@ -47,6 +53,7 @@
     "wof:concordances":{
         "gn:id":6318468,
         "gp:id":435257,
+        "ovtr:id":"c87dbb6e-7905-4bbb-8acf-038a9933a174",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":101945715,
-    "wof:lastmodified":1577839919,
+    "wof:lastmodified":1796066469,
     "wof:name":"S\u00e3o Jo\u00e3o dos Queirozes",
     "wof:parent_id":404553707,
     "wof:placetype":"locality",

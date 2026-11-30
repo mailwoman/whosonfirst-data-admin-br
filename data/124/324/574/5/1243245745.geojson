@@ -27,6 +27,12 @@
     "lbl:bbox":"-55.06525,1.86068,-55.02525,1.90068",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8781846853819: \"5ac67a34-2134-4d7d-b9a0-f46b0794f9de\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3407696
+        "gn:id":3407696,
+        "ovtr:id":"5ac67a34-2134-4d7d-b9a0-f46b0794f9de"
     },
     "wof:country":"BR",
     "wof:geomhash":"d499ebe742579922e5a2fd0f75785f30",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1243245745,
-    "wof:lastmodified":1577825996,
+    "wof:lastmodified":1796066469,
     "wof:name":"Amuamuatpe",
     "wof:parent_id":404559465,
     "wof:placetype":"locality",

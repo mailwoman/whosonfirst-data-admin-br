@@ -27,6 +27,12 @@
     "lbl:bbox":"-48.35489,-25.47858,-48.31489,-25.43858",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8996683735357: \"0b8a48c4-ba02-4acb-847e-d86d80234705\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8306182
+        "gn:id":8306182,
+        "ovtr:id":"0b8a48c4-ba02-4acb-847e-d86d80234705"
     },
     "wof:country":"BR",
     "wof:geomhash":"5f1a490b14aa967e3d2dfe9b456f82c1",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1293452869,
-    "wof:lastmodified":1577829068,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ilha das Pecas",
     "wof:parent_id":404561221,
     "wof:placetype":"locality",

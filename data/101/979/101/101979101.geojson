@@ -14,6 +14,12 @@
     "lbl:longitude":-45.137286,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8411044328352: \"55042227-e129-4eed-b0a5-bb0d0bbe1984\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-4.520545,
     "mps:longitude":-45.137286,
     "mz:hierarchy_label":1,
@@ -44,6 +50,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "ovtr:id":"55042227-e129-4eed-b0a5-bb0d0bbe1984",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":101979101,
-    "wof:lastmodified":1577838267,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lago das Cutias",
     "wof:parent_id":102052983,
     "wof:placetype":"locality",

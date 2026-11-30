@@ -14,6 +14,13 @@
     "lbl:longitude":-58.819407,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 11669527: \"Sapezal\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/11669527"
+        }
+    ],
     "mps:latitude":-13.544802,
     "mps:longitude":-58.819407,
     "mz:hierarchy_label":1,
@@ -104,6 +111,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":11669527,
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -119,7 +127,7 @@
         }
     ],
     "wof:id":101960977,
-    "wof:lastmodified":1577836720,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sapezal",
     "wof:parent_id":102055621,
     "wof:placetype":"locality",

@@ -14,6 +14,12 @@
     "lbl:longitude":-35.621464,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8228806945227: \"82930626-b3cb-4b9a-81ff-5339be80be6c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-7.666362,
     "mps:longitude":-35.621464,
     "mz:hierarchy_label":1,
@@ -70,6 +76,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "ovtr:id":"82930626-b3cb-4b9a-81ff-5339be80be6c",
         "qs_pg:id":9,
         "wd:id":"Q3566551"
     },
@@ -87,7 +94,7 @@
         }
     ],
     "wof:id":1175610673,
-    "wof:lastmodified":1690861186,
+    "wof:lastmodified":1796066469,
     "wof:name":"Matinada",
     "wof:parent_id":404560513,
     "wof:placetype":"locality",

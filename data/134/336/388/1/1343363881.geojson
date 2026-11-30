@@ -27,6 +27,12 @@
     "lbl:bbox":"-39.52,-17.83667,-39.48,-17.79667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8291973839562: \"b550ca48-5e11-475e-b9ea-6f038a1921c9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3448648
+        "gn:id":3448648,
+        "ovtr:id":"b550ca48-5e11-475e-b9ea-6f038a1921c9"
     },
     "wof:country":"BR",
     "wof:geomhash":"acf6393b35a5c6b7ddf4534ded263dd2",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1343363881,
-    "wof:lastmodified":1577840444,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sao Jose do Peruipe",
     "wof:parent_id":404550743,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-40.28667,-13.22,-40.24667,-13.18",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8326968089785: \"fe088674-2749-43cd-a7a3-b21a4fb451dd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3449525
+        "gn:id":3449525,
+        "ovtr:id":"fe088674-2749-43cd-a7a3-b21a4fb451dd"
     },
     "wof:country":"BR",
     "wof:geomhash":"6fc7736b0c3874b557730b22ab4e6ed1",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1193274605,
-    "wof:lastmodified":1566622528,
+    "wof:lastmodified":1796066469,
     "wof:name":"Santo Antonio das Tabuas",
     "wof:parent_id":404551751,
     "wof:placetype":"locality",

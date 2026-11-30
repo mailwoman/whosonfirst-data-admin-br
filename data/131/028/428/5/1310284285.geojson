@@ -27,6 +27,12 @@
     "lbl:bbox":"-43.37944,-3.25,-43.33944,-3.21",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8702356125459: \"21d85f96-89f0-4762-bb0d-d7ba60eb9ba1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3408803
+        "gn:id":3408803,
+        "ovtr:id":"21d85f96-89f0-4762-bb0d-d7ba60eb9ba1"
     },
     "wof:country":"BR",
     "wof:geomhash":"a81624324532f0a96ddc838e2ea36ef8",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310284285,
-    "wof:lastmodified":1577838849,
+    "wof:lastmodified":1796066469,
     "wof:name":"Palmeirinha",
     "wof:parent_id":102053235,
     "wof:placetype":"locality",

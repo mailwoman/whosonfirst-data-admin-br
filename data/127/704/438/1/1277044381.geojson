@@ -27,6 +27,12 @@
     "lbl:bbox":"-41.82,-22.13667,-41.78,-22.09667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8342987132319: \"bbbd7e0c-90fc-4900-8188-b9ba90e7c660\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3464987
+        "gn:id":3464987,
+        "ovtr:id":"bbbd7e0c-90fc-4900-8188-b9ba90e7c660"
     },
     "wof:country":"BR",
     "wof:geomhash":"80f65c5c936584698b3e7993c6d5e065",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1277044381,
-    "wof:lastmodified":1566621726,
+    "wof:lastmodified":1796066469,
     "wof:name":"Curato do Santa Catarina",
     "wof:parent_id":404562239,
     "wof:placetype":"locality",

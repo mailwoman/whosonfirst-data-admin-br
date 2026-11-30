@@ -14,6 +14,12 @@
     "lbl:longitude":-41.921034,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8363448675977: \"b9a91ccc-cd8b-4f40-ad70-316988a7180a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-12.614322,
     "mps:longitude":-41.921034,
     "mz:hierarchy_label":1,
@@ -49,6 +55,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":3455961,
+        "ovtr:id":"b9a91ccc-cd8b-4f40-ad70-316988a7180a",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":101976015,
-    "wof:lastmodified":1577838052,
+    "wof:lastmodified":1796066469,
     "wof:name":"Olhos D'\u00c1gua do Bas\u00edlio",
     "wof:parent_id":404552003,
     "wof:placetype":"locality",

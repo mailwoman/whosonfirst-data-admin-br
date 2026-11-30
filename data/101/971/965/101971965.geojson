@@ -14,6 +14,12 @@
     "lbl:longitude":-40.180097,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8210052681349: \"5550dd22-b429-474d-927e-d2a0860462e6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-13.438135,
     "mps:longitude":-40.180097,
     "mz:hierarchy_label":1,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":3445739,
+        "ovtr:id":"5550dd22-b429-474d-927e-d2a0860462e6",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":101971965,
-    "wof:lastmodified":1577840954,
+    "wof:lastmodified":1796066469,
     "wof:name":"Upabu\u00e7u",
     "wof:parent_id":404551241,
     "wof:placetype":"locality",

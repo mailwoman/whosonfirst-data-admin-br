@@ -14,6 +14,12 @@
     "lbl:longitude":-41.102681,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8528049013148: \"4b9e658b-ff4a-4362-8a26-bd83de17a410\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-3.680907,
     "mps:longitude":-41.102681,
     "mz:hierarchy_label":1,
@@ -45,6 +51,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "ovtr:id":"4b9e658b-ff4a-4362-8a26-bd83de17a410",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":101976307,
-    "wof:lastmodified":1577838987,
+    "wof:lastmodified":1796066469,
     "wof:name":"Inharim",
     "wof:parent_id":404554091,
     "wof:placetype":"locality",

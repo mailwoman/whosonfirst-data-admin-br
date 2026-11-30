@@ -27,6 +27,12 @@
     "lbl:bbox":"-43.65333,-18.10333,-43.61333,-18.06333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8211414246987: \"63006099-a8cd-40a8-9ae0-23b484416839\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3453738
+        "gn:id":3453738,
+        "ovtr:id":"63006099-a8cd-40a8-9ae0-23b484416839"
     },
     "wof:country":"BR",
     "wof:geomhash":"fe0c5a7b8fcef2974e1853397659821a",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1276624891,
-    "wof:lastmodified":1577835026,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pinheiros",
     "wof:parent_id":404556189,
     "wof:placetype":"locality",

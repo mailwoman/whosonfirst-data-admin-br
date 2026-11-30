@@ -27,6 +27,12 @@
     "lbl:bbox":"-41.03667,-5.70333,-40.99667,-5.66333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8684979981909: \"ecc83214-a290-4e3a-9f0e-5e917f710df0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3396508
+        "gn:id":3396508,
+        "ovtr:id":"ecc83214-a290-4e3a-9f0e-5e917f710df0"
     },
     "wof:country":"BR",
     "wof:geomhash":"1dc019fa56eba0d2b88a2047119bcaf0",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1193013713,
-    "wof:lastmodified":1577838126,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lajeado Branco",
     "wof:parent_id":102056937,
     "wof:placetype":"locality",

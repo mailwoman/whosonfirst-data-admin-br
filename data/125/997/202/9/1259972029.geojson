@@ -27,6 +27,12 @@
     "lbl:bbox":"-38.68667,-6.23667,-38.64667,-6.19667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8280652280704: \"1de63c7c-964e-46df-9f0c-947a13b77e2c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3402531
+        "gn:id":3402531,
+        "ovtr:id":"1de63c7c-964e-46df-9f0c-947a13b77e2c"
     },
     "wof:country":"BR",
     "wof:geomhash":"c01574828a2d8c00e61d59607ac9d265",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259972029,
-    "wof:lastmodified":1577838648,
+    "wof:lastmodified":1796066469,
     "wof:name":"Catavento",
     "wof:parent_id":404553003,
     "wof:placetype":"locality",

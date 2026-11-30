@@ -14,6 +14,12 @@
     "lbl:longitude":-38.346445,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8814260157029: \"7e4226be-2f77-4c35-90e6-79772f4e1d9d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-10.392229,
     "mps:longitude":-38.346445,
     "mz:hierarchy_label":1,
@@ -47,6 +53,7 @@
     "wof:concordances":{
         "gn:id":3447516,
         "gp:id":456679,
+        "ovtr:id":"7e4226be-2f77-4c35-90e6-79772f4e1d9d",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":101973315,
-    "wof:lastmodified":1577839044,
+    "wof:lastmodified":1796066469,
     "wof:name":"S\u00edtio das Chagas",
     "wof:parent_id":404550447,
     "wof:placetype":"locality",

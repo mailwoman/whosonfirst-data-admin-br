@@ -27,6 +27,12 @@
     "lbl:bbox":"-40.70333,-5.70333,-40.66333,-5.66333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8089149845715: \"b033a724-e0ce-4b0f-872f-5a91120d40d8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3387989
+        "gn:id":3387989,
+        "ovtr:id":"b033a724-e0ce-4b0f-872f-5a91120d40d8"
     },
     "wof:country":"BR",
     "wof:geomhash":"af0da652f864704698ee31f76ce7b8c6",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1309709713,
-    "wof:lastmodified":1577838278,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sariema",
     "wof:parent_id":404553683,
     "wof:placetype":"locality",

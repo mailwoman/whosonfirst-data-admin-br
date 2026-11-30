@@ -14,6 +14,12 @@
     "lbl:longitude":-61.204903,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8461876733977: \"0e886de5-8685-4798-a8b6-48dd17cd9c9f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":4.440553,
     "mps:longitude":-61.204903,
     "mz:hierarchy_label":1,
@@ -45,6 +51,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":56123241,
+        "ovtr:id":"0e886de5-8685-4798-a8b6-48dd17cd9c9f",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":101988067,
-    "wof:lastmodified":1577825754,
+    "wof:lastmodified":1796066469,
     "wof:name":"Comunidade Ind\u00edgena Bananal",
     "wof:parent_id":102059027,
     "wof:placetype":"locality",

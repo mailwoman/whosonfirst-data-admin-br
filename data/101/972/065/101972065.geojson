@@ -14,6 +14,12 @@
     "lbl:longitude":-40.204005,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8934099272351: \"7932e604-829d-4775-98dd-95dd3027cd68\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-11.093016,
     "mps:longitude":-40.204005,
     "mz:hierarchy_label":1,
@@ -44,6 +50,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "ovtr:id":"7932e604-829d-4775-98dd-95dd3027cd68",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":101972065,
-    "wof:lastmodified":1577840532,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bara\u00fanas",
     "wof:parent_id":102050617,
     "wof:placetype":"locality",

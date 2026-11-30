@@ -14,6 +14,12 @@
     "lbl:longitude":-55.481542,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8015787734651: \"8f36e7cd-49d4-49d1-a986-f9be8a5c46f3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-22.742018,
     "mps:longitude":-55.481542,
     "mz:hierarchy_label":1,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":456047,
+        "ovtr:id":"8f36e7cd-49d4-49d1-a986-f9be8a5c46f3",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":101981807,
-    "wof:lastmodified":1577836698,
+    "wof:lastmodified":1796066469,
     "wof:name":"S\u00e3o Luiz",
     "wof:parent_id":102055191,
     "wof:placetype":"locality",

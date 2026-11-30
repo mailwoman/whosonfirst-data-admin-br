@@ -14,6 +14,13 @@
     "lbl:longitude":-54.904326,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 12969893: \"Guarant\u00e3 do Norte\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/12969893"
+        }
+    ],
     "mps:latitude":-9.982157,
     "mps:longitude":-54.904326,
     "mz:hierarchy_label":1,
@@ -120,6 +127,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":12969893,
         "gp:id":56123420,
         "qs_pg:id":9,
         "wd:id":"Q2012390"
@@ -137,7 +145,7 @@
         }
     ],
     "wof:id":101961397,
-    "wof:lastmodified":1690862133,
+    "wof:lastmodified":1796066469,
     "wof:name":"Guarant\u00e3 do Norte",
     "wof:parent_id":102055451,
     "wof:placetype":"locality",

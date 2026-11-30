@@ -14,6 +14,12 @@
     "lbl:longitude":-41.92899,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8874033795045: \"662733cc-54d5-41ce-8a46-af438847070e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-13.86617,
     "mps:longitude":-41.92899,
     "mz:hierarchy_label":1,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":459888,
+        "ovtr:id":"662733cc-54d5-41ce-8a46-af438847070e",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":101971207,
-    "wof:lastmodified":1577838603,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lagoa de Daniel",
     "wof:parent_id":404551417,
     "wof:placetype":"locality",

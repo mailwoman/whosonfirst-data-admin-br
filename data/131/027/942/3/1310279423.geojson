@@ -27,6 +27,12 @@
     "lbl:bbox":"-41.62,-7.27,-41.58,-7.23",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8711886103616: \"00d7dd35-822c-40bd-b084-52a0c3caad3b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3392934
+        "gn:id":3392934,
+        "ovtr:id":"00d7dd35-822c-40bd-b084-52a0c3caad3b"
     },
     "wof:country":"BR",
     "wof:geomhash":"efbe2d8bd44f3f0265551118c42bc096",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310279423,
-    "wof:lastmodified":1577839177,
+    "wof:lastmodified":1796066469,
     "wof:name":"Passagem Funda (1)",
     "wof:parent_id":102056933,
     "wof:placetype":"locality",

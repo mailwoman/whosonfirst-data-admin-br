@@ -14,6 +14,12 @@
     "lbl:longitude":-62.348294,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8906013138828: \"afb8a30f-b00b-4758-a485-a447598a32bd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-10.028344,
     "mps:longitude":-62.348294,
     "mz:hierarchy_label":1,
@@ -44,6 +50,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "ovtr:id":"afb8a30f-b00b-4758-a485-a447598a32bd",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":101988007,
-    "wof:lastmodified":1577825717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Palmares D'Oeste",
     "wof:parent_id":102058995,
     "wof:placetype":"locality",

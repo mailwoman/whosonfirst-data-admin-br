@@ -27,6 +27,12 @@
     "lbl:bbox":"-43.80438,-7.41463,-43.76438,-7.37463",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8814917028609: \"d5ff2b86-002a-4492-8f1b-978e9e8b6c8e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8437573
+        "gn:id":8437573,
+        "ovtr:id":"d5ff2b86-002a-4492-8f1b-978e9e8b6c8e"
     },
     "wof:country":"BR",
     "wof:geomhash":"4bf9cf01bd2bfc61dcaba6b0e019a902",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243133899,
-    "wof:lastmodified":1577839075,
+    "wof:lastmodified":1796066469,
     "wof:name":"Santa Fe de Boiadeiro",
     "wof:parent_id":102057369,
     "wof:placetype":"locality",

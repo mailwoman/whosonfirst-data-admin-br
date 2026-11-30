@@ -27,6 +27,12 @@
     "lbl:bbox":"-50.04796,-27.05802,-50.00796,-27.01802",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8849740239536: \"fe6a3e37-0c0c-4adc-8a4c-b85d2e99d6c3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8505139
+        "gn:id":8505139,
+        "ovtr:id":"fe6a3e37-0c0c-4adc-8a4c-b85d2e99d6c3"
     },
     "wof:country":"BR",
     "wof:geomhash":"22b051abd2766f35a571eef2fe73f863",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310458853,
-    "wof:lastmodified":1577828521,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sao Luis",
     "wof:parent_id":102060689,
     "wof:placetype":"locality",

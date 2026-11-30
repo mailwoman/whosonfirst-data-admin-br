@@ -14,6 +14,12 @@
     "lbl:longitude":-49.611822,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8575698752126: \"bc8d4557-7ea2-476e-9906-9fbac00e5740\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-18.335962,
     "mps:longitude":-49.611822,
     "mz:hierarchy_label":1,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":8465023,
+        "ovtr:id":"bc8d4557-7ea2-476e-9906-9fbac00e5740",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":101974427,
-    "wof:lastmodified":1577836641,
+    "wof:lastmodified":1796066469,
     "wof:name":"Santa Rosa da Meia Ponte",
     "wof:parent_id":102052309,
     "wof:placetype":"locality",

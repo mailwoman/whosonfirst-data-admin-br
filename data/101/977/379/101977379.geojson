@@ -14,6 +14,12 @@
     "lbl:longitude":-39.207975,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8558875410026: \"d0fcfe9e-f0a0-420e-ae4f-b4da5ac4988d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-3.441724,
     "mps:longitude":-39.207975,
     "mz:hierarchy_label":1,
@@ -45,6 +51,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "ovtr:id":"d0fcfe9e-f0a0-420e-ae4f-b4da5ac4988d",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":101977379,
-    "wof:lastmodified":1577840330,
+    "wof:lastmodified":1796066469,
     "wof:name":"2\u00aa Etapa",
     "wof:parent_id":404553569,
     "wof:placetype":"locality",

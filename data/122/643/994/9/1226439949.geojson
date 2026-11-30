@@ -27,6 +27,12 @@
     "lbl:bbox":"-40.03667,-5.05333,-39.99667,-5.01333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8324421119998: \"50fd26c8-d59b-43cf-bb07-84d18b0a209b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3393604
+        "gn:id":3393604,
+        "ovtr:id":"50fd26c8-d59b-43cf-bb07-84d18b0a209b"
     },
     "wof:country":"BR",
     "wof:geomhash":"3d9dc63d77f8fa2b9fe4ec11a0937791",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226439949,
-    "wof:lastmodified":1577838284,
+    "wof:lastmodified":1796066469,
     "wof:name":"Olho d'Agua da Mandioca",
     "wof:parent_id":404553433,
     "wof:placetype":"locality",

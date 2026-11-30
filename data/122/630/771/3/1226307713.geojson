@@ -27,6 +27,12 @@
     "lbl:bbox":"-41.72,-7.17,-41.68,-7.13",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8447961259919: \"b0f2540e-6fcc-4d51-b4b2-3769759c1c97\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3386013
+        "gn:id":3386013,
+        "ovtr:id":"b0f2540e-6fcc-4d51-b4b2-3769759c1c97"
     },
     "wof:country":"BR",
     "wof:geomhash":"777f0c34fc8de0c5773fef391a1b9d6f",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226307713,
-    "wof:lastmodified":1577838733,
+    "wof:lastmodified":1796066469,
     "wof:name":"Troncos",
     "wof:parent_id":102057235,
     "wof:placetype":"locality",

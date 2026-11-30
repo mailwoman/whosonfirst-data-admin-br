@@ -14,6 +14,12 @@
     "lbl:longitude":-42.000316,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8773755196009: \"8e247045-d064-434b-a590-32b30e0ad9d8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-12.407448,
     "mps:longitude":-42.000316,
     "mz:hierarchy_label":1,
@@ -78,6 +84,7 @@
     "wof:concordances":{
         "gn:id":3455413,
         "gp:id":458080,
+        "ovtr:id":"8e247045-d064-434b-a590-32b30e0ad9d8",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -94,7 +101,7 @@
         }
     ],
     "wof:id":101975961,
-    "wof:lastmodified":1577840990,
+    "wof:lastmodified":1796066469,
     "wof:name":"Palmeira do Mendes",
     "wof:parent_id":404552001,
     "wof:placetype":"locality",

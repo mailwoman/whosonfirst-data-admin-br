@@ -14,6 +14,12 @@
     "lbl:longitude":-39.077425,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8845893547304: \"60a85f7c-2a47-445c-bb59-b908c29355c1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-13.417896,
     "mps:longitude":-39.077425,
     "mz:hierarchy_label":1,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":3468159,
+        "ovtr:id":"60a85f7c-2a47-445c-bb59-b908c29355c1",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":101977059,
-    "wof:lastmodified":1577838195,
+    "wof:lastmodified":1796066469,
     "wof:name":"Caja\u00edbas",
     "wof:parent_id":404552179,
     "wof:placetype":"locality",

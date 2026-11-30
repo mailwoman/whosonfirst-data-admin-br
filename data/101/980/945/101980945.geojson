@@ -14,6 +14,12 @@
     "lbl:longitude":-42.638499,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8192607229501: \"a24eac53-190e-4af2-a994-ee4a8fd8fc84\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-16.823494,
     "mps:longitude":-42.638499,
     "mz:hierarchy_label":1,
@@ -50,6 +56,7 @@
     "wof:concordances":{
         "gn:id":8431557,
         "gp:id":26804051,
+        "ovtr:id":"a24eac53-190e-4af2-a994-ee4a8fd8fc84",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":101980945,
-    "wof:lastmodified":1577834897,
+    "wof:lastmodified":1796066469,
     "wof:name":"Igicatu",
     "wof:parent_id":404556935,
     "wof:placetype":"locality",

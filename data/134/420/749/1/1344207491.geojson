@@ -27,6 +27,12 @@
     "lbl:bbox":"-36.48667,-8.93667,-36.44667,-8.89667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8095407207011: \"9181be4b-2036-40ec-9ed1-c04e5cfc178a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -101,7 +107,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3403945
+        "gn:id":3403945,
+        "ovtr:id":"9181be4b-2036-40ec-9ed1-c04e5cfc178a"
     },
     "wof:country":"BR",
     "wof:geomhash":"5b1773128627ab60a71a8102e7f8d422",
@@ -117,7 +124,7 @@
         }
     ],
     "wof:id":1344207491,
-    "wof:lastmodified":1577839340,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cajueiro",
     "wof:parent_id":404560357,
     "wof:placetype":"locality",

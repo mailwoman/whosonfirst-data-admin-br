@@ -27,6 +27,12 @@
     "lbl:bbox":"-41.50489,-12.98621,-41.46489,-12.94621",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8833153975019: \"44dc169a-4c43-4f98-b952-2237b4b3bc45\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3467062
+        "gn:id":3467062,
+        "ovtr:id":"44dc169a-4c43-4f98-b952-2237b4b3bc45"
     },
     "wof:country":"BR",
     "wof:geomhash":"933be2ccac18d785b83839548e8e4920",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310004969,
-    "wof:lastmodified":1577840507,
+    "wof:lastmodified":1796066469,
     "wof:name":"Caraibas",
     "wof:parent_id":404551569,
     "wof:placetype":"locality",

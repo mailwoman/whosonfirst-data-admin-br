@@ -14,6 +14,12 @@
     "lbl:longitude":-42.040347,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8546438653349: \"7917ba5d-c2bd-46ff-97f8-3d898240e774\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-6.543881,
     "mps:longitude":-42.040347,
     "mz:hierarchy_label":1,
@@ -109,6 +115,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":26803941,
+        "ovtr:id":"7917ba5d-c2bd-46ff-97f8-3d898240e774",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -124,7 +131,7 @@
         }
     ],
     "wof:id":101985061,
-    "wof:lastmodified":1577838191,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cara\u00edbas",
     "wof:parent_id":102057215,
     "wof:placetype":"locality",

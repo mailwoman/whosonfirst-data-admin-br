@@ -14,6 +14,12 @@
     "lbl:longitude":-46.472142,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8100316489584: \"1a9a6eac-3e15-4d38-8919-e271e059226a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-1.433754,
     "mps:longitude":-46.472142,
     "mz:hierarchy_label":1,
@@ -45,6 +51,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "ovtr:id":"1a9a6eac-3e15-4d38-8919-e271e059226a",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":101983441,
-    "wof:lastmodified":1577826290,
+    "wof:lastmodified":1796066469,
     "wof:name":"Curupaiti",
     "wof:parent_id":404559823,
     "wof:placetype":"locality",

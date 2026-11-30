@@ -14,6 +14,12 @@
     "lbl:longitude":-39.597419,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8471176041383: \"34c30ab7-a19b-47ad-8e03-7e7e314382cf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-12.664956,
     "mps:longitude":-39.597419,
     "mz:hierarchy_label":1,
@@ -47,6 +53,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":3451063,
+        "ovtr:id":"34c30ab7-a19b-47ad-8e03-7e7e314382cf",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":101976859,
-    "wof:lastmodified":1577840975,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rio Seco",
     "wof:parent_id":404551915,
     "wof:placetype":"locality",

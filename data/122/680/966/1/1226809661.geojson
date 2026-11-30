@@ -27,6 +27,12 @@
     "lbl:bbox":"-37.98667,-8.95333,-37.94667,-8.91333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8307082822097: \"2b654356-3c3c-4245-91e1-48321a9ce6cb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3385342
+        "gn:id":3385342,
+        "ovtr:id":"2b654356-3c3c-4245-91e1-48321a9ce6cb"
     },
     "wof:country":"BR",
     "wof:geomhash":"c2c0147603f2e828d50806d08091f886",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226809661,
-    "wof:lastmodified":1577839274,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vassoura",
     "wof:parent_id":102056657,
     "wof:placetype":"locality",

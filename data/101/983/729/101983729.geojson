@@ -14,6 +14,12 @@
     "lbl:longitude":-43.346226,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8691911853638: \"719e7585-9f8c-4079-9273-d65b207dda7c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-21.922393,
     "mps:longitude":-43.346226,
     "mz:hierarchy_label":1,
@@ -115,6 +121,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":439963,
+        "ovtr:id":"719e7585-9f8c-4079-9273-d65b207dda7c",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -131,7 +138,7 @@
         }
     ],
     "wof:id":101983729,
-    "wof:lastmodified":1577834284,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cotegipe",
     "wof:parent_id":404558529,
     "wof:placetype":"locality",

@@ -14,6 +14,12 @@
     "lbl:longitude":-48.863091,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8748541276244: \"d5bdd201-9ccd-47a9-9303-c22d60b15a3d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-18.264346,
     "mps:longitude":-48.863091,
     "mz:hierarchy_label":1,
@@ -48,6 +54,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":3465332,
+        "ovtr:id":"d5bdd201-9ccd-47a9-9303-c22d60b15a3d",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":101968369,
-    "wof:lastmodified":1577836628,
+    "wof:lastmodified":1796066469,
     "wof:name":"Corumbazul",
     "wof:parent_id":102052079,
     "wof:placetype":"locality",

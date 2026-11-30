@@ -14,6 +14,12 @@
     "lbl:longitude":-41.730243,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8313104138791: \"a414f76c-ece2-49f6-aa00-36e9b945ff39\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-20.121252,
     "mps:longitude":-41.730243,
     "mz:hierarchy_label":1,
@@ -91,6 +97,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":3455433,
+        "ovtr:id":"a414f76c-ece2-49f6-aa00-36e9b945ff39",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -107,7 +114,7 @@
         }
     ],
     "wof:id":101981233,
-    "wof:lastmodified":1577833833,
+    "wof:lastmodified":1796066469,
     "wof:name":"Palmeira",
     "wof:parent_id":404557003,
     "wof:placetype":"locality",

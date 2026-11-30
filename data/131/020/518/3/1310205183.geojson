@@ -27,6 +27,12 @@
     "lbl:bbox":"-70.55861,-6.85083,-70.51861,-6.81083",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8757290850776: \"0698fbc6-a6fc-4cc5-8fcf-3c0fb5cc11fb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3747086
+        "gn:id":3747086,
+        "ovtr:id":"0698fbc6-a6fc-4cc5-8fcf-3c0fb5cc11fb"
     },
     "wof:country":"BR",
     "wof:geomhash":"8aa8256ab70b3800512c0dbe5a53026d",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310205183,
-    "wof:lastmodified":1577825895,
+    "wof:lastmodified":1796066469,
     "wof:name":"Boa Uniao",
     "wof:parent_id":102050335,
     "wof:placetype":"locality",

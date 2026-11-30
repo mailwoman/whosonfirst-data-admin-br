@@ -27,6 +27,12 @@
     "lbl:bbox":"-44.97,-12.53667,-44.93,-12.49667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8359969899866: \"64dcfbe3-c55b-43e1-be54-9cdf1b171801\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -92,7 +98,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3463089
+        "gn:id":3463089,
+        "ovtr:id":"64dcfbe3-c55b-43e1-be54-9cdf1b171801"
     },
     "wof:country":"BR",
     "wof:geomhash":"0b043a55c3c8eb6785b555ec3da60ba6",
@@ -108,7 +115,7 @@
         }
     ],
     "wof:id":1209105057,
-    "wof:lastmodified":1577840171,
+    "wof:lastmodified":1796066469,
     "wof:name":"Forquilha",
     "wof:parent_id":404551929,
     "wof:placetype":"locality",

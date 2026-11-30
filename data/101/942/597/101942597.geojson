@@ -15,6 +15,13 @@
     "lbl:longitude":-48.117922,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3407353: \"Araguatins\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3407353"
+        }
+    ],
     "mps:latitude":-5.64553,
     "mps:longitude":-48.117922,
     "mz:hierarchy_label":1,
@@ -141,7 +148,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6316422,
+        "gn:id":3407353,
         "gp:id":456698,
         "qs_pg:id":3,
         "wd:id":"Q1783966"
@@ -166,7 +173,7 @@
         }
     ],
     "wof:id":101942597,
-    "wof:lastmodified":1690862601,
+    "wof:lastmodified":1796066469,
     "wof:name":"Araguatins",
     "wof:parent_id":404567633,
     "wof:placetype":"locality",

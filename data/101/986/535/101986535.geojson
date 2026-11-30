@@ -14,6 +14,12 @@
     "lbl:longitude":-36.910099,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8664963690556: \"4f92c317-a4b9-4ea3-b8d0-eb0870ce5885\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-5.4653,
     "mps:longitude":-36.910099,
     "mz:hierarchy_label":1,
@@ -45,6 +51,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":439791,
+        "ovtr:id":"4f92c317-a4b9-4ea3-b8d0-eb0870ce5885",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":101986535,
-    "wof:lastmodified":1577839456,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mutamba da Caieira",
     "wof:parent_id":102058513,
     "wof:placetype":"locality",

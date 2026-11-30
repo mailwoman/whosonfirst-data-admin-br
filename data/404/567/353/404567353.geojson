@@ -23,6 +23,13 @@
     "lbl:longitude":-46.738893,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3460103: \"Jaragu\u00e1\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3460103"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -68,7 +75,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "bra-ibge:code":"355030842"
+        "bra-ibge:code":"355030842",
+        "gn:id":3460103
     },
     "wof:concordances_official":"bra-ibge:code",
     "wof:country":"BR",
@@ -84,7 +92,7 @@
         }
     ],
     "wof:id":404567353,
-    "wof:lastmodified":1695878452,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jaragu\u00e1",
     "wof:parent_id":102062255,
     "wof:placetype":"localadmin",

@@ -14,6 +14,12 @@
     "lbl:longitude":-37.113042,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8907745698929: \"f5f8bb74-01a7-4c47-a6e9-66f1a7668138\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-9.938835,
     "mps:longitude":-37.113042,
     "mz:hierarchy_label":1,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":459540,
+        "ovtr:id":"f5f8bb74-01a7-4c47-a6e9-66f1a7668138",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":101990315,
-    "wof:lastmodified":1577839651,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jenipatuba",
     "wof:parent_id":404566025,
     "wof:placetype":"locality",

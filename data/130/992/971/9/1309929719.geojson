@@ -27,6 +27,12 @@
     "lbl:bbox":"-65.78643,-2.6577,-65.74643,-2.6177",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8082171048503: \"c0e8e721-49bd-4903-9299-e0ecc35c5bf8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3662775
+        "gn:id":3662775,
+        "ovtr:id":"c0e8e721-49bd-4903-9299-e0ecc35c5bf8"
     },
     "wof:country":"BR",
     "wof:geomhash":"be7a6ecb84b9c36fc89d8cbc24f15bef",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1309929719,
-    "wof:lastmodified":1577825839,
+    "wof:lastmodified":1796066469,
     "wof:name":"Porto Columbiano",
     "wof:parent_id":102050359,
     "wof:placetype":"locality",

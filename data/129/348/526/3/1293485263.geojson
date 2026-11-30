@@ -27,6 +27,12 @@
     "lbl:bbox":"-38.70333,-7.15333,-38.66333,-7.11333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8793105406535: \"00bb8f4a-c7b0-4a8e-a193-22af6e38d821\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3401809
+        "gn:id":3401809,
+        "ovtr:id":"00bb8f4a-c7b0-4a8e-a193-22af6e38d821"
     },
     "wof:country":"BR",
     "wof:geomhash":"f8d4246a3779d55f5fecbd1781a76527",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293485263,
-    "wof:lastmodified":1577840081,
+    "wof:lastmodified":1796066469,
     "wof:name":"Conselho",
     "wof:parent_id":404552479,
     "wof:placetype":"locality",

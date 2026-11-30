@@ -27,6 +27,12 @@
     "lbl:bbox":"-37.70333,-10.43667,-37.66333,-10.39667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8300993096278: \"3042648a-c5d2-49e5-aaeb-1a6ac92f1168\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -81,7 +87,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3462656
+        "gn:id":3462656,
+        "ovtr:id":"3042648a-c5d2-49e5-aaeb-1a6ac92f1168"
     },
     "wof:country":"BR",
     "wof:geomhash":"2ba721cbb3714bfd469ac085d18f54fe",
@@ -92,7 +99,7 @@
         }
     ],
     "wof:id":1209676967,
-    "wof:lastmodified":1566622220,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gameleira",
     "wof:parent_id":85633009,
     "wof:placetype":"locality",

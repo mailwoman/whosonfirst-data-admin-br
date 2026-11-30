@@ -27,6 +27,12 @@
     "lbl:bbox":"-39.70333,-7.92,-39.66333,-7.88",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8769158316030: \"e7817d1b-7c96-4a25-b48b-62fd72398e58\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -107,7 +113,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3401962
+        "gn:id":3401962,
+        "ovtr:id":"e7817d1b-7c96-4a25-b48b-62fd72398e58"
     },
     "wof:country":"BR",
     "wof:geomhash":"b383df4c7b0ff1ca010c2c7fcc94a653",
@@ -123,7 +130,7 @@
         }
     ],
     "wof:id":1225904831,
-    "wof:lastmodified":1636496523,
+    "wof:lastmodified":1796066469,
     "wof:name":"Colinas",
     "wof:parent_id":404560535,
     "wof:placetype":"locality",

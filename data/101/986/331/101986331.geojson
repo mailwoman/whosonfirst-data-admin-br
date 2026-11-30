@@ -14,6 +14,12 @@
     "lbl:longitude":-37.051473,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8757989228222: \"326c4402-9199-43f3-92e0-6d302dc19be8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-6.249842,
     "mps:longitude":-37.051473,
     "mz:hierarchy_label":1,
@@ -111,6 +117,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":3396430,
+        "ovtr:id":"326c4402-9199-43f3-92e0-6d302dc19be8",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -126,7 +133,7 @@
         }
     ],
     "wof:id":101986331,
-    "wof:lastmodified":1577838548,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lajinha",
     "wof:parent_id":102058561,
     "wof:placetype":"locality",

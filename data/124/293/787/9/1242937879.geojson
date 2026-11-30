@@ -27,6 +27,12 @@
     "lbl:bbox":"-42.52,-7.00333,-42.48,-6.96333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8314407316137: \"34b84814-895d-4a38-aabe-b1f3179d5ed5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3386881
+        "gn:id":3386881,
+        "ovtr:id":"34b84814-895d-4a38-aabe-b1f3179d5ed5"
     },
     "wof:country":"BR",
     "wof:geomhash":"0861db04cf9ce6dfc78813a405fea4e5",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1242937879,
-    "wof:lastmodified":1577839174,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tamboral",
     "wof:parent_id":102057321,
     "wof:placetype":"locality",

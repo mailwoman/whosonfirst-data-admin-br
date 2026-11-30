@@ -13,11 +13,18 @@
     "gn:fcode":"PPL",
     "gn:latitude":-22.98094,
     "gn:longitude":-43.22049,
-    "gn:population":0,
+    "gn:population":37709,
     "iso:country":"BR",
     "lbl:latitude":-22.980404,
     "lbl:longitude":-43.219846,
     "lbl:max_zoom":18.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3473654: \"3473654\tLeblon\tLeblon\tLablon,Leblon,Lemplon,...\t-22.98444\t-43.22315\tP\tPPL\tBR\t\t21\t3304557\t\t\t37709\"",
+            "property":"wof:population",
+            "url":"https://www.geonames.org/3473654"
+        }
+    ],
     "mps:latitude":-22.993414,
     "mps:longitude":-43.216993,
     "mz:hierarchy_label":1,
@@ -130,6 +137,7 @@
     "src:geom":"quattroshapes",
     "src:geom_alt":[],
     "src:lbl_centroid":"yerbashapes",
+    "src:population":"geonames",
     "wd:latitude":-22.983561,
     "wd:longitude":-43.222161,
     "wd:wordcount":465,
@@ -166,10 +174,12 @@
     "wof:lang":[
         "por"
     ],
-    "wof:lastmodified":1690861127,
+    "wof:lastmodified":1796066469,
     "wof:name":"Leblon",
     "wof:parent_id":101953261,
     "wof:placetype":"neighbourhood",
+    "wof:population":37709,
+    "wof:population_rank":7,
     "wof:repo":"whosonfirst-data-admin-br",
     "wof:superseded_by":[],
     "wof:supersedes":[

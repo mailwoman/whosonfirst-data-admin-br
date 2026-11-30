@@ -27,6 +27,13 @@
     "lbl:bbox":"-47.94794,-15.81473,-47.90794,-15.77473",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 12434388: \"Cruzeiro\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/12434388"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -85,7 +92,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8470079
+        "gn:id":12434388
     },
     "wof:country":"BR",
     "wof:geomhash":"dae2c1d03e6337b6134034f97d92c193",
@@ -100,7 +107,7 @@
         }
     ],
     "wof:id":1260204587,
-    "wof:lastmodified":1577836568,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cruzeiro",
     "wof:parent_id":102051815,
     "wof:placetype":"locality",

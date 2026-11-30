@@ -14,6 +14,12 @@
     "lbl:longitude":-40.901721,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8716512963135: \"fb826932-9a06-4696-ae74-4893b16a5c65\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-6.12515,
     "mps:longitude":-40.901721,
     "mz:hierarchy_label":1,
@@ -46,6 +52,7 @@
     "wof:concordances":{
         "gn:id":3401272,
         "gp:id":447070,
+        "ovtr:id":"fb826932-9a06-4696-ae74-4893b16a5c65",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":101985495,
-    "wof:lastmodified":1577839492,
+    "wof:lastmodified":1796066469,
     "wof:name":"Curral de Pedra",
     "wof:parent_id":102057263,
     "wof:placetype":"locality",

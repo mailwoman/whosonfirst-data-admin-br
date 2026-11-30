@@ -14,6 +14,12 @@
     "lbl:longitude":-38.302082,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8081561338491: \"1f203b7d-27f9-4ff1-a882-1fb811547c4f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-6.669572,
     "mps:longitude":-38.302082,
     "mz:hierarchy_label":1,
@@ -44,6 +50,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "ovtr:id":"1f203b7d-27f9-4ff1-a882-1fb811547c4f",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":101985895,
-    "wof:lastmodified":1577840949,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pereiros",
     "wof:parent_id":102056457,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-63.00702,-5.4177,-62.96702,-5.3777",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8800610110722: \"fba80308-64bf-4cea-b4fe-aee432748323\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10345233
+        "gn:id":10345233,
+        "ovtr:id":"fba80308-64bf-4cea-b4fe-aee432748323"
     },
     "wof:country":"BR",
     "wof:geomhash":"0d8a9d885002f9efe98fa1bdb2f94f9d",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343262063,
-    "wof:lastmodified":1577825777,
+    "wof:lastmodified":1796066469,
     "wof:name":"Poreto Matupa",
     "wof:parent_id":102050413,
     "wof:placetype":"locality",

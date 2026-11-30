@@ -14,6 +14,12 @@
     "lbl:longitude":-37.530147,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8446157582602: \"716937bc-f3a8-4b17-ac7d-f88d07f6602f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-10.266751,
     "mps:longitude":-37.530147,
     "mz:hierarchy_label":1,
@@ -100,6 +106,7 @@
     "wof:concordances":{
         "gn:id":3472198,
         "gp:id":461675,
+        "ovtr:id":"716937bc-f3a8-4b17-ac7d-f88d07f6602f",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -115,7 +122,7 @@
         }
     ],
     "wof:id":101990011,
-    "wof:lastmodified":1577838037,
+    "wof:lastmodified":1796066469,
     "wof:name":"Angico",
     "wof:parent_id":102060917,
     "wof:placetype":"locality",

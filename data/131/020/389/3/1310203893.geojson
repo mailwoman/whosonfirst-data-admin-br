@@ -27,6 +27,12 @@
     "lbl:bbox":"-41.70333,-12.92,-41.66333,-12.88",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8331130247778: \"d4b31e33-4d5f-479e-9a86-7002f66da39f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3467354
+        "gn:id":3467354,
+        "ovtr:id":"d4b31e33-4d5f-479e-9a86-7002f66da39f"
     },
     "wof:country":"BR",
     "wof:geomhash":"f16c82830e6978825b8a026ddd6e0a43",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310203893,
-    "wof:lastmodified":1577838673,
+    "wof:lastmodified":1796066469,
     "wof:name":"Capao do Jucu",
     "wof:parent_id":404550571,
     "wof:placetype":"locality",

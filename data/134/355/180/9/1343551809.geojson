@@ -28,6 +28,12 @@
     "lbl:bbox":"-40.60333,-18.93667,-40.56333,-18.89667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8083844745115: \"b52c4100-27dc-4f77-806a-ebda0d5cf4a6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3470603
+        "gn:id":3470603,
+        "ovtr:id":"b52c4100-27dc-4f77-806a-ebda0d5cf4a6"
     },
     "wof:country":"BR",
     "wof:geomhash":"381215e87e94f3e14742cd7b7a760a37",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1343551809,
-    "wof:lastmodified":1577833823,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barra Seca",
     "wof:parent_id":404554601,
     "wof:placetype":"locality",

@@ -14,6 +14,12 @@
     "lbl:longitude":-37.878844,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8269593910722: \"bab14611-0d29-4607-a2b1-0917b2b7402b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-8.909031,
     "mps:longitude":-37.878844,
     "mz:hierarchy_label":1,
@@ -49,6 +55,7 @@
     "wof:concordances":{
         "gn:id":3403017,
         "gp:id":457293,
+        "ovtr:id":"bab14611-0d29-4607-a2b1-0917b2b7402b",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":101985997,
-    "wof:lastmodified":1577841062,
+    "wof:lastmodified":1796066469,
     "wof:name":"Caraibeira",
     "wof:parent_id":102056657,
     "wof:placetype":"locality",

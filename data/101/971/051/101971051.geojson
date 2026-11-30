@@ -14,6 +14,12 @@
     "lbl:longitude":-42.089345,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8522030536787: \"a3d83ade-2e83-438d-8929-a6ca9e292315\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-12.306324,
     "mps:longitude":-42.089345,
     "mz:hierarchy_label":1,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":442479,
+        "ovtr:id":"a3d83ade-2e83-438d-8929-a6ca9e292315",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":101971051,
-    "wof:lastmodified":1577840419,
+    "wof:lastmodified":1796066469,
     "wof:name":"Olhos D'\u00c1gua de Ant\u00f4nio Francisco",
     "wof:parent_id":404550519,
     "wof:placetype":"locality",

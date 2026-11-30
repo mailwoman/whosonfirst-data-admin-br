@@ -14,6 +14,12 @@
     "lbl:longitude":-39.321685,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8336042359662: \"016e6640-fcb1-498d-8bcf-06d6680043eb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-12.828583,
     "mps:longitude":-39.321685,
     "mz:hierarchy_label":1,
@@ -45,6 +51,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "ovtr:id":"016e6640-fcb1-498d-8bcf-06d6680043eb",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":101972659,
-    "wof:lastmodified":1577839859,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pau de Cedro",
     "wof:parent_id":404550813,
     "wof:placetype":"locality",

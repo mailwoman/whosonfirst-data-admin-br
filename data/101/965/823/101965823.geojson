@@ -19,6 +19,16 @@
     "lbl:longitude":-45.859225,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":7.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101965823 name=Vale do Para\u00edba language=por privateuse=variant: \"Vale do Para\u00edba is the valley region spanning dozens of municipalities in S\u00e3o Paulo and Rio de Janeiro states, not a name of this city.\"",
+            "property":"name:por_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101965823 name=Vale Paraiba language=por privateuse=variant: \"Vale do Para\u00edba is the valley region spanning dozens of municipalities in S\u00e3o Paulo and Rio de Janeiro states, not a name of this city.\"",
+            "property":"name:por_x_variant"
+        }
+    ],
     "mps:latitude":-23.236577,
     "mps:longitude":-45.859225,
     "mz:hierarchy_label":1,
@@ -171,9 +181,7 @@
     ],
     "name:por_x_variant":[
         "S\u00e3ojos\u00e9doscampos",
-        "Vale do Para\u00edba",
-        "SJCampos",
-        "Vale Paraiba"
+        "SJCampos"
     ],
     "name:ron_x_preferred":[
         "S\u00e3o Jos\u00e9 dos Campos"
@@ -385,7 +393,7 @@
     "wof:lang":[
         "por"
     ],
-    "wof:lastmodified":1690861306,
+    "wof:lastmodified":1796066469,
     "wof:name":"S\u00e3o Jos\u00e9 dos Campos",
     "wof:parent_id":404567239,
     "wof:placetype":"locality",

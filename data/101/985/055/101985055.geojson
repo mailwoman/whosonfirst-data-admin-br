@@ -14,6 +14,12 @@
     "lbl:longitude":-42.292539,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8711939821123: \"4e63d4fa-033e-4320-bfdb-8e73a8d53d65\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-3.604475,
     "mps:longitude":-42.292539,
     "mz:hierarchy_label":1,
@@ -60,6 +66,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":3410490,
+        "ovtr:id":"4e63d4fa-033e-4320-bfdb-8e73a8d53d65",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":101985055,
-    "wof:lastmodified":1577838173,
+    "wof:lastmodified":1796066469,
     "wof:name":"Extrema",
     "wof:parent_id":102057171,
     "wof:placetype":"locality",

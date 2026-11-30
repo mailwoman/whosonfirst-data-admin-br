@@ -14,6 +14,12 @@
     "lbl:longitude":-53.943032,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8740557843261: \"5643bfec-9dad-41fc-9b31-56810ce0a2a2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-2.249507,
     "mps:longitude":-53.943032,
     "mz:hierarchy_label":1,
@@ -45,6 +51,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "ovtr:id":"5643bfec-9dad-41fc-9b31-56810ce0a2a2",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":101981959,
-    "wof:lastmodified":1577826247,
+    "wof:lastmodified":1796066469,
     "wof:name":"Boa Vista do Cu\u00e7ari",
     "wof:parent_id":404559719,
     "wof:placetype":"locality",

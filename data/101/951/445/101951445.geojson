@@ -14,6 +14,12 @@
     "lbl:longitude":-43.401317,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8198753858847: \"60984673-746c-4d2f-851f-95cf727bae4f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-18.923526,
     "mps:longitude":-43.401317,
     "mz:hierarchy_label":1,
@@ -76,6 +82,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":6318614,
+        "ovtr:id":"60984673-746c-4d2f-851f-95cf727bae4f",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -92,7 +99,7 @@
         }
     ],
     "wof:id":101951445,
-    "wof:lastmodified":1577834176,
+    "wof:lastmodified":1796066469,
     "wof:name":"S\u00e3o Sebasti\u00e3o do Bom Sucesso",
     "wof:parent_id":404555957,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-38.87,-12.07,-38.83,-12.03",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8657411783482: \"aa38c005-3c58-4de0-a679-427c282e47a4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3450976
+        "gn:id":3450976,
+        "ovtr:id":"aa38c005-3c58-4de0-a679-427c282e47a4"
     },
     "wof:country":"BR",
     "wof:geomhash":"ccabd7d67049bac685398a0906dab951",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1225867469,
-    "wof:lastmodified":1577838969,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rodiador",
     "wof:parent_id":404551907,
     "wof:placetype":"locality",

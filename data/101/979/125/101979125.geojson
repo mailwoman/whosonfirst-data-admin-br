@@ -14,6 +14,12 @@
     "lbl:longitude":-44.75986,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8569787565139: \"9c01026d-f11f-4237-b95a-3a610d637381\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-19.912524,
     "mps:longitude":-44.75986,
     "mz:hierarchy_label":1,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":435402,
+        "ovtr:id":"9c01026d-f11f-4237-b95a-3a610d637381",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":101979125,
-    "wof:lastmodified":1577834706,
+    "wof:lastmodified":1796066469,
     "wof:name":"V\u00e1rzea da Cachoeira",
     "wof:parent_id":404556613,
     "wof:placetype":"locality",

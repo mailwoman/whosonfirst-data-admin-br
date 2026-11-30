@@ -27,6 +27,12 @@
     "lbl:bbox":"-39.20333,-5.07,-39.16333,-5.03",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8094067008236: \"cb16aa0a-f137-453c-b3e9-011ed1d7303d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3402966
+        "gn:id":3402966,
+        "ovtr:id":"cb16aa0a-f137-453c-b3e9-011ed1d7303d"
     },
     "wof:country":"BR",
     "wof:geomhash":"4239600e0534cf9c025d2909a728afe8",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226564027,
-    "wof:lastmodified":1577839000,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cararbas",
     "wof:parent_id":404553739,
     "wof:placetype":"locality",

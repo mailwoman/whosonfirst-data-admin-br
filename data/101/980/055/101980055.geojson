@@ -14,6 +14,12 @@
     "lbl:longitude":-44.393172,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8081459724090: \"076d6e5c-ad4b-467a-91e6-49397281f550\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-5.077758,
     "mps:longitude":-44.393172,
     "mz:hierarchy_label":1,
@@ -45,6 +51,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":459253,
+        "ovtr:id":"076d6e5c-ad4b-467a-91e6-49397281f550",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":101980055,
-    "wof:lastmodified":1577838176,
+    "wof:lastmodified":1796066469,
     "wof:name":"Centro do Primo",
     "wof:parent_id":102052909,
     "wof:placetype":"locality",

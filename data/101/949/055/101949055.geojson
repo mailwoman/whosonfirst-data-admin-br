@@ -14,6 +14,13 @@
     "lbl:longitude":-43.609126,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 13454596: \"Serra do Ramalho\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/13454596"
+        }
+    ],
     "mps:latitude":-13.563141,
     "mps:longitude":-43.609126,
     "mz:hierarchy_label":1,
@@ -50,7 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "fct:id":"03895080-8f76-11e1-848f-cfd5bf3ef515",
-        "gn:id":6318671,
+        "gn:id":13454596,
         "gp:id":55943658
     },
     "wof:country":"BR",
@@ -70,7 +77,7 @@
     "wof:lang":[
         "por"
     ],
-    "wof:lastmodified":1577838185,
+    "wof:lastmodified":1796066469,
     "wof:name":"Serra do Ramalho",
     "wof:parent_id":404552021,
     "wof:placetype":"locality",

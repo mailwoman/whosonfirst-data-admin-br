@@ -14,6 +14,12 @@
     "lbl:longitude":-45.586945,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8726806079354: \"fe15a038-24db-4f2f-89b1-b82d040c1ae5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-3.772581,
     "mps:longitude":-45.586945,
     "mz:hierarchy_label":1,
@@ -43,6 +49,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "ovtr:id":"fe15a038-24db-4f2f-89b1-b82d040c1ae5",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":101978841,
-    "wof:lastmodified":1566624347,
+    "wof:lastmodified":1796066469,
     "wof:name":"Centro do Lima",
     "wof:parent_id":102053225,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-47.9003,-23.7089,-47.8603,-23.6689",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8179832388113: \"573dda89-9ede-460a-be56-0a3674ce7c44\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7593944
+        "gn:id":7593944,
+        "ovtr:id":"573dda89-9ede-460a-be56-0a3674ce7c44"
     },
     "wof:country":"BR",
     "wof:geomhash":"9220ca29b6c4eb1601f3252b264b835e",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1343723455,
-    "wof:lastmodified":1577833988,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sitio Sao Manuel",
     "wof:parent_id":404567499,
     "wof:placetype":"locality",

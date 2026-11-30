@@ -27,6 +27,12 @@
     "lbl:bbox":"-41.73667,-12.82,-41.69667,-12.78",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8648780769861: \"f16d74a8-da11-48b0-884a-8e12fe9b6a2d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3457277
+        "gn:id":3457277,
+        "ovtr:id":"f16d74a8-da11-48b0-884a-8e12fe9b6a2d"
     },
     "wof:country":"BR",
     "wof:geomhash":"3e08a43f51d0899d507a112dab954558",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243476933,
-    "wof:lastmodified":1577839298,
+    "wof:lastmodified":1796066469,
     "wof:name":"Melancias",
     "wof:parent_id":404550571,
     "wof:placetype":"locality",

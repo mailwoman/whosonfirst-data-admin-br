@@ -14,6 +14,12 @@
     "lbl:longitude":-50.45364,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8365155386881: \"4a8f4afa-610e-42dd-9bfb-e2c16e4944f4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-20.655739,
     "mps:longitude":-50.45364,
     "mz:hierarchy_label":1,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":434495,
+        "ovtr:id":"4a8f4afa-610e-42dd-9bfb-e2c16e4944f4",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":101988907,
-    "wof:lastmodified":1577834878,
+    "wof:lastmodified":1796066469,
     "wof:name":"S\u00e3o Luiz de Japi\u00faba",
     "wof:parent_id":404566433,
     "wof:placetype":"locality",

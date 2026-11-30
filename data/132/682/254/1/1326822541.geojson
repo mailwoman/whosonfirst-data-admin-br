@@ -27,6 +27,12 @@
     "lbl:bbox":"-40.30333,-7.25333,-40.26333,-7.21333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8509961359581: \"68b83627-d91f-4ada-9482-083f5dab0666\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3395510
+        "gn:id":3395510,
+        "ovtr:id":"68b83627-d91f-4ada-9482-083f5dab0666"
     },
     "wof:country":"BR",
     "wof:geomhash":"4f40dfbc79490263aa4eff94e0be94ed",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326822541,
-    "wof:lastmodified":1577840238,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mapirunga",
     "wof:parent_id":404553799,
     "wof:placetype":"locality",

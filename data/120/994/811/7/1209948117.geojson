@@ -27,6 +27,12 @@
     "lbl:bbox":"-40.48667,-13.42,-40.44667,-13.38",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8625629996653: \"6ccb6e84-3691-44a9-92bc-00effeecad63\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3459243
+        "gn:id":3459243,
+        "ovtr:id":"6ccb6e84-3691-44a9-92bc-00effeecad63"
     },
     "wof:country":"BR",
     "wof:geomhash":"fa90230725b44b2f6aafa9e36e5d6494",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209948117,
-    "wof:lastmodified":1577838589,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lagoa de Barro",
     "wof:parent_id":404551471,
     "wof:placetype":"locality",

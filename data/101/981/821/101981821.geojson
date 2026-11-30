@@ -14,6 +14,12 @@
     "lbl:longitude":-54.874608,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8324008529515: \"7060b5e8-2ffe-4b83-898c-56ac82a7f840\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-2.186832,
     "mps:longitude":-54.874608,
     "mz:hierarchy_label":1,
@@ -45,6 +51,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "ovtr:id":"7060b5e8-2ffe-4b83-898c-56ac82a7f840",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":101981821,
-    "wof:lastmodified":1577826173,
+    "wof:lastmodified":1796066469,
     "wof:name":"Carariac\u00e1",
     "wof:parent_id":404559753,
     "wof:placetype":"locality",

@@ -14,6 +14,12 @@
     "lbl:longitude":-38.370914,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8599646265737: \"f499dcb9-f127-462b-a150-3034049828e2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-9.06061,
     "mps:longitude":-38.370914,
     "mz:hierarchy_label":1,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":456410,
+        "ovtr:id":"f499dcb9-f127-462b-a150-3034049828e2",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":101973309,
-    "wof:lastmodified":1577838292,
+    "wof:lastmodified":1796066469,
     "wof:name":"Agrovila 2",
     "wof:parent_id":404550991,
     "wof:placetype":"locality",

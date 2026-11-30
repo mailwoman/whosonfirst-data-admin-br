@@ -14,6 +14,12 @@
     "lbl:longitude":-37.25148,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8033238073991: \"f183da03-d701-4196-8eb5-74c234d2d012\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-9.893076,
     "mps:longitude":-37.25148,
     "mz:hierarchy_label":1,
@@ -58,6 +64,7 @@
     "wof:concordances":{
         "gn:id":3398318,
         "gp:id":460580,
+        "ovtr:id":"f183da03-d701-4196-8eb5-74c234d2d012",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":101989975,
-    "wof:lastmodified":1577840987,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ilha do Ouro",
     "wof:parent_id":102060941,
     "wof:placetype":"locality",

@@ -14,6 +14,12 @@
     "lbl:longitude":-44.525527,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8005378050147: \"0a8e4069-481f-4bc6-97e1-5215311dfc73\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-14.261225,
     "mps:longitude":-44.525527,
     "mz:hierarchy_label":1,
@@ -52,6 +58,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "ovtr:id":"0a8e4069-481f-4bc6-97e1-5215311dfc73",
         "qs_pg:id":9,
         "wd:id":"Q3509837"
     },
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":101970555,
-    "wof:lastmodified":1577839532,
+    "wof:lastmodified":1796066469,
     "wof:name":"S\u00e3o Jo\u00e3o do Porto Alegre",
     "wof:parent_id":404550807,
     "wof:placetype":"locality",

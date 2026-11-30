@@ -27,6 +27,12 @@
     "lbl:bbox":"-38.18667,-7.28667,-38.14667,-7.24667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8120254744742: \"23032ce3-df28-4dc9-8159-11214d36e286\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -121,7 +127,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3385517
+        "gn:id":3385517,
+        "ovtr:id":"23032ce3-df28-4dc9-8159-11214d36e286"
     },
     "wof:country":"BR",
     "wof:geomhash":"780e05291b325f1bfa7d99063ef753ea",
@@ -136,7 +143,7 @@
         }
     ],
     "wof:id":1209887547,
-    "wof:lastmodified":1577839142,
+    "wof:lastmodified":1796066469,
     "wof:name":"Varginha",
     "wof:parent_id":102056187,
     "wof:placetype":"locality",

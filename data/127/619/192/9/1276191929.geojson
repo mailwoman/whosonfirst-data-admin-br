@@ -27,6 +27,12 @@
     "lbl:bbox":"-50.78525,-26.43609,-50.74525,-26.39609",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8408788591727: \"af594377-59b9-4271-bfc9-859049de0e5a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8469667
+        "gn:id":8469667,
+        "ovtr:id":"af594377-59b9-4271-bfc9-859049de0e5a"
     },
     "wof:country":"BR",
     "wof:geomhash":"c3c601919ddfe1ea6f934b1c86e9cd1c",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276191929,
-    "wof:lastmodified":1577828778,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sao Jose do Timozinho",
     "wof:parent_id":404565513,
     "wof:placetype":"locality",

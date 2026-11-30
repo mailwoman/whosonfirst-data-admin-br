@@ -27,6 +27,12 @@
     "lbl:bbox":"-42.00333,-6.50333,-41.96333,-6.46333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8217971200392: \"8cd2d67f-736e-4179-8455-0214fedc23ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3403264
+        "gn:id":3403264,
+        "ovtr:id":"8cd2d67f-736e-4179-8455-0214fedc23ad"
     },
     "wof:country":"BR",
     "wof:geomhash":"4fe6303af1d8e046eee767d8f035de05",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276200415,
-    "wof:lastmodified":1577839252,
+    "wof:lastmodified":1796066469,
     "wof:name":"Canto da Ipoeira",
     "wof:parent_id":102057215,
     "wof:placetype":"locality",

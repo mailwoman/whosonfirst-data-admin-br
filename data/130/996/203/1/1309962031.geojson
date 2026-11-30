@@ -27,6 +27,12 @@
     "lbl:bbox":"-50.8278,-29.8413,-50.7878,-29.8013",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8999179487528: \"a1cb5da3-e346-4652-a4d5-f05ac3350d2d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7597175
+        "gn:id":7597175,
+        "ovtr:id":"a1cb5da3-e346-4652-a4d5-f05ac3350d2d"
     },
     "wof:country":"BR",
     "wof:geomhash":"508d549836227e1e1f128c2bf5fe5cc6",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1309962031,
-    "wof:lastmodified":1577828236,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rincao de S. Joao",
     "wof:parent_id":102059445,
     "wof:placetype":"locality",

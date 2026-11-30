@@ -14,6 +14,12 @@
     "lbl:longitude":-39.453775,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8878692812007: \"ef7c156a-a776-4634-9784-86318b0542ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-8.569046,
     "mps:longitude":-39.453775,
     "mz:hierarchy_label":1,
@@ -91,6 +97,7 @@
         "fct:id":"03840be8-8f76-11e1-848f-cfd5bf3ef515",
         "gn:id":3392612,
         "gp:id":460427,
+        "ovtr:id":"ef7c156a-a776-4634-9784-86318b0542ad",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -110,7 +117,7 @@
     "wof:lang":[
         "por"
     ],
-    "wof:lastmodified":1577840328,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pedra Branca",
     "wof:parent_id":404550893,
     "wof:placetype":"locality",

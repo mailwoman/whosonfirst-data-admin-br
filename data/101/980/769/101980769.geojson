@@ -14,6 +14,12 @@
     "lbl:longitude":-42.84656,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8192530136142: \"5fd79375-fc84-4905-a4d9-b3e07961b62d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-19.447438,
     "mps:longitude":-42.84656,
     "mz:hierarchy_label":1,
@@ -50,6 +56,7 @@
     "wof:concordances":{
         "gn:id":3466012,
         "gp:id":456683,
+        "ovtr:id":"5fd79375-fc84-4905-a4d9-b3e07961b62d",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":101980769,
-    "wof:lastmodified":1577834310,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cocais da Estrela",
     "wof:parent_id":404555253,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-62.82,-1.07,-62.78,-1.03",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8758713855005: \"66a06ee0-cb5e-47ca-bf08-65522a9cf3d8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3661825
+        "gn:id":3661825,
+        "ovtr:id":"66a06ee0-cb5e-47ca-bf08-65522a9cf3d8"
     },
     "wof:country":"BR",
     "wof:geomhash":"dbd0e69db6bfaa569544a241f988428f",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293298737,
-    "wof:lastmodified":1577826203,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tucandera",
     "wof:parent_id":102050303,
     "wof:placetype":"locality",

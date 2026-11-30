@@ -14,6 +14,12 @@
     "lbl:longitude":-40.253372,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8610545535763: \"636fdd7d-afda-41d8-8982-d5fc16b7f9ef\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-13.322313,
     "mps:longitude":-40.253372,
     "mz:hierarchy_label":1,
@@ -47,6 +53,7 @@
     "wof:concordances":{
         "gn:id":3456702,
         "gp:id":459459,
+        "ovtr:id":"636fdd7d-afda-41d8-8982-d5fc16b7f9ef",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":101971949,
-    "wof:lastmodified":1577840949,
+    "wof:lastmodified":1796066469,
     "wof:name":"Morro das Rosas",
     "wof:parent_id":404551393,
     "wof:placetype":"locality",

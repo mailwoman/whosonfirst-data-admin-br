@@ -14,6 +14,12 @@
     "lbl:longitude":-38.092024,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8089457466185: \"c7787aea-8d93-4f7b-9b89-764eded4dd3b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-8.900599,
     "mps:longitude":-38.092024,
     "mz:hierarchy_label":1,
@@ -45,6 +51,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "ovtr:id":"c7787aea-8d93-4f7b-9b89-764eded4dd3b",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":101985923,
-    "wof:lastmodified":1577840970,
+    "wof:lastmodified":1796066469,
     "wof:name":"Agrovila 10 / Bloco 2",
     "wof:parent_id":404560759,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-56.88667,-15.12,-56.84667,-15.08",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8532067323602: \"6db687b0-b91d-4533-b6d6-66c974ce4993\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3451884
+        "gn:id":3451884,
+        "ovtr:id":"6db687b0-b91d-4533-b6d6-66c974ce4993"
     },
     "wof:country":"BR",
     "wof:geomhash":"d98a31119a3796aa58e51405dde6617e",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326603719,
-    "wof:lastmodified":1577836734,
+    "wof:lastmodified":1796066469,
     "wof:name":"Raizama",
     "wof:parent_id":404559107,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-41.23667,-5.32,-41.19667,-5.28",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8207250308628: \"2c854eee-e247-4295-978a-b143a310ac5c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3402794
+        "gn:id":3402794,
+        "ovtr:id":"2c854eee-e247-4295-978a-b143a310ac5c"
     },
     "wof:country":"BR",
     "wof:geomhash":"4d7f36beec4bd2a29c7b981bbc028951",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1277141651,
-    "wof:lastmodified":1577838813,
+    "wof:lastmodified":1796066469,
     "wof:name":"Carnauba do Soares",
     "wof:parent_id":102056987,
     "wof:placetype":"locality",

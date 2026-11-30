@@ -14,6 +14,12 @@
     "lbl:longitude":-37.400076,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8929691925278: \"0ba3b6e0-60b8-4473-ba81-94a95e8fe030\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-11.49987,
     "mps:longitude":-37.400076,
     "mz:hierarchy_label":1,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":3465583,
+        "ovtr:id":"0ba3b6e0-60b8-4473-ba81-94a95e8fe030",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":101973607,
-    "wof:lastmodified":1577839683,
+    "wof:lastmodified":1796066469,
     "wof:name":"Coqueiro",
     "wof:parent_id":404551311,
     "wof:placetype":"locality",

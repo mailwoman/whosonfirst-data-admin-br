@@ -27,6 +27,12 @@
     "lbl:bbox":"-40.90667,-2.97389,-40.86667,-2.93389",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8464211010758: \"f5c72a55-aa0a-4968-a001-f058308a746b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3410847
+        "gn:id":3410847,
+        "ovtr:id":"f5c72a55-aa0a-4968-a001-f058308a746b"
     },
     "wof:country":"BR",
     "wof:geomhash":"0cbd9737c90ddafeef69ac7b53e084c8",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276573553,
-    "wof:lastmodified":1577840056,
+    "wof:lastmodified":1796066469,
     "wof:name":"Flamenga",
     "wof:parent_id":404552561,
     "wof:placetype":"locality",

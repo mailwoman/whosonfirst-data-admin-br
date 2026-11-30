@@ -14,6 +14,12 @@
     "lbl:longitude":-42.497037,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8165139208710: \"2799021f-2817-4fab-a600-6d18075b7bfa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-16.994321,
     "mps:longitude":-42.497037,
     "mz:hierarchy_label":1,
@@ -70,6 +76,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":456806,
+        "ovtr:id":"2799021f-2817-4fab-a600-6d18075b7bfa",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -86,7 +93,7 @@
         }
     ],
     "wof:id":101980999,
-    "wof:lastmodified":1577834907,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vila de Santo Isidoro",
     "wof:parent_id":404555423,
     "wof:placetype":"locality",

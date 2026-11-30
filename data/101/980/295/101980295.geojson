@@ -14,6 +14,12 @@
     "lbl:longitude":-44.073205,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8862326969966: \"eeff88df-a2bf-482f-bade-8cdb691d4b06\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-5.697309,
     "mps:longitude":-44.073205,
     "mz:hierarchy_label":1,
@@ -99,6 +105,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":457193,
+        "ovtr:id":"eeff88df-a2bf-482f-bade-8cdb691d4b06",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -113,7 +120,7 @@
         }
     ],
     "wof:id":101980295,
-    "wof:lastmodified":1566625714,
+    "wof:lastmodified":1796066469,
     "wof:name":"S\u00e3o Jos\u00e9",
     "wof:parent_id":102052927,
     "wof:placetype":"locality",

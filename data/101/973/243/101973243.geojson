@@ -14,6 +14,12 @@
     "lbl:longitude":-38.364605,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8286765378054: \"975a0ede-38cf-4ac7-ba4c-ea465ad0f463\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-11.541195,
     "mps:longitude":-38.364605,
     "mz:hierarchy_label":1,
@@ -45,6 +51,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "ovtr:id":"975a0ede-38cf-4ac7-ba4c-ea465ad0f463",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":101973243,
-    "wof:lastmodified":1577838771,
+    "wof:lastmodified":1796066469,
     "wof:name":"Po\u00e7o da Gameleira",
     "wof:parent_id":404551655,
     "wof:placetype":"locality",

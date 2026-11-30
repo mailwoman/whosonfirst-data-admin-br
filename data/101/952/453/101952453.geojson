@@ -14,6 +14,12 @@
     "lbl:longitude":-48.911219,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8716800950647: \"1e63367b-b4a1-4d12-8a4b-632779d2242d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-24.381169,
     "mps:longitude":-48.911219,
     "mz:hierarchy_label":1,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":422191,
+        "ovtr:id":"1e63367b-b4a1-4d12-8a4b-632779d2242d",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":101952453,
-    "wof:lastmodified":1577834179,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lageado de Ara\u00e7a\u00edba",
     "wof:parent_id":404566111,
     "wof:placetype":"locality",

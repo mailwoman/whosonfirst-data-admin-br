@@ -28,6 +28,12 @@
     "lbl:bbox":"-42.90333,-21.97,-42.86333,-21.93",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8720080952979: \"179fb587-796c-4cbe-86c4-e2f980fa795d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -150,7 +156,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3470084
+        "gn:id":3470084,
+        "ovtr:id":"179fb587-796c-4cbe-86c4-e2f980fa795d"
     },
     "wof:country":"BR",
     "wof:geomhash":"bba9e8dadc86812acec0ae662147aca0",
@@ -166,7 +173,7 @@
         }
     ],
     "wof:id":1209397137,
-    "wof:lastmodified":1577834468,
+    "wof:lastmodified":1796066469,
     "wof:name":"Benjamin Constant",
     "wof:parent_id":404555169,
     "wof:placetype":"locality",

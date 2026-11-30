@@ -27,6 +27,12 @@
     "lbl:bbox":"-67.10333,-10.27,-67.06333,-10.23",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8633398968194: \"9cd937d2-b6ad-4def-bc5c-0cf0407c0b80\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3924889
+        "gn:id":3924889,
+        "ovtr:id":"9cd937d2-b6ad-4def-bc5c-0cf0407c0b80"
     },
     "wof:country":"BR",
     "wof:geomhash":"3ba86501f70778e45bdff176b788c539",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209008217,
-    "wof:lastmodified":1577826299,
+    "wof:lastmodified":1796066469,
     "wof:name":"Porto Edite",
     "wof:parent_id":404550159,
     "wof:placetype":"locality",

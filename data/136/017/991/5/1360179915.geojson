@@ -27,6 +27,12 @@
     "lbl:bbox":"-40.37,-3.80333,-40.33,-3.76333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8100125473807: \"9dade36f-fa79-4537-b49b-141f94ee5e3f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3389041
+        "gn:id":3389041,
+        "ovtr:id":"9dade36f-fa79-4537-b49b-141f94ee5e3f"
     },
     "wof:country":"BR",
     "wof:geomhash":"1409d257ca93c91c564a4f990ff33ebf",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1360179915,
-    "wof:lastmodified":1577839987,
+    "wof:lastmodified":1796066469,
     "wof:name":"Santo Isidio (2)",
     "wof:parent_id":404553895,
     "wof:placetype":"locality",

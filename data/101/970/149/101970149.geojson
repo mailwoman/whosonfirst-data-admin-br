@@ -14,6 +14,12 @@
     "lbl:longitude":-57.583092,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8246631458754: \"be1b6c74-0cbe-4c12-8638-4397cbf5f025\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-2.373361,
     "mps:longitude":-57.583092,
     "mz:hierarchy_label":1,
@@ -45,6 +51,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":458235,
+        "ovtr:id":"be1b6c74-0cbe-4c12-8638-4397cbf5f025",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":101970149,
-    "wof:lastmodified":1577826349,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bu\u00e7ussal",
     "wof:parent_id":102050423,
     "wof:placetype":"locality",

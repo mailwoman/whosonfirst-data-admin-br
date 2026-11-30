@@ -14,6 +14,12 @@
     "lbl:longitude":-44.070804,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8684218128839: \"3b1eacbf-aa0c-474b-81f1-7bd9c4f94774\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-17.981567,
     "mps:longitude":-44.070804,
     "mz:hierarchy_label":1,
@@ -109,6 +115,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":422730,
+        "ovtr:id":"3b1eacbf-aa0c-474b-81f1-7bd9c4f94774",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -125,7 +132,7 @@
         }
     ],
     "wof:id":101979665,
-    "wof:lastmodified":1577834265,
+    "wof:lastmodified":1796066469,
     "wof:name":"Teixeiras",
     "wof:parent_id":404555329,
     "wof:placetype":"locality",

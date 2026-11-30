@@ -30,6 +30,13 @@
     "lbl:longitude":-35.8969,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3391040: \"Queimadas\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3391040"
+        }
+    ],
     "mps:latitude":-7.368167,
     "mps:longitude":-35.8969,
     "mz:hierarchy_label":1,
@@ -110,7 +117,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "fct:id":"03876fb8-8f76-11e1-848f-cfd5bf3ef515",
-        "gn:id":3393470,
+        "gn:id":3391040,
         "gp:id":446103,
         "qs_pg:id":9
     },
@@ -141,7 +148,7 @@
     "wof:lang":[
         "por"
     ],
-    "wof:lastmodified":1706239350,
+    "wof:lastmodified":1796066469,
     "wof:name":"Queimadas",
     "wof:parent_id":102056331,
     "wof:placetype":"locality",

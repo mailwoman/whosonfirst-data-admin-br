@@ -30,6 +30,13 @@
     "lbl:longitude":-43.013154,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3402496: \"Campo Alegre de Lourdes\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3402496"
+        }
+    ],
     "mps:latitude":-9.515506,
     "mps:longitude":-43.013154,
     "mz:hierarchy_label":1,
@@ -146,7 +153,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6316733,
+        "gn:id":3402496,
         "gp:id":427549,
         "qs_pg:id":5,
         "wd:id":"Q1798839",
@@ -177,7 +184,7 @@
         }
     ],
     "wof:id":101946973,
-    "wof:lastmodified":1706239344,
+    "wof:lastmodified":1796066469,
     "wof:name":"Campo Alegre de Lourdes",
     "wof:parent_id":404550673,
     "wof:placetype":"locality",

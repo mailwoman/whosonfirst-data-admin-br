@@ -27,6 +27,12 @@
     "lbl:bbox":"-63.10333,-4.12,-63.06333,-4.08",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8140507643631: \"51450343-1d5c-446c-9bcb-26d2e3b1797d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3665078
+        "gn:id":3665078,
+        "ovtr:id":"51450343-1d5c-446c-9bcb-26d2e3b1797d"
     },
     "wof:country":"BR",
     "wof:geomhash":"ff6a34fe543842e09f911a60688a1513",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226149319,
-    "wof:lastmodified":1577826161,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barreira",
     "wof:parent_id":102050331,
     "wof:placetype":"locality",

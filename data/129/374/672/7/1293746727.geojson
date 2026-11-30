@@ -27,6 +27,12 @@
     "lbl:bbox":"-51.27,-25.47,-51.23,-25.43",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8114752237804: \"c3acc590-2ebf-42a6-8ad7-b344f38c8139\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3462363
+        "gn:id":3462363,
+        "ovtr:id":"c3acc590-2ebf-42a6-8ad7-b344f38c8139"
     },
     "wof:country":"BR",
     "wof:geomhash":"8e7446da9bc97042e768252b968d0131",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293746727,
-    "wof:lastmodified":1577828097,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gois Artigas",
     "wof:parent_id":404561217,
     "wof:placetype":"locality",

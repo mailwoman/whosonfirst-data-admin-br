@@ -14,6 +14,13 @@
     "lbl:longitude":-43.977138,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 13005706: \"S\u00e3o Jos\u00e9 da Lapa\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/13005706"
+        }
+    ],
     "mps:latitude":-19.716166,
     "mps:longitude":-43.977138,
     "mz:hierarchy_label":1,
@@ -135,7 +142,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6318487,
+        "gn:id":13005706,
         "gp:id":461129,
         "qs_pg:id":9,
         "wd:id":"Q1787340"
@@ -160,7 +167,7 @@
         }
     ],
     "wof:id":101968867,
-    "wof:lastmodified":1690862099,
+    "wof:lastmodified":1796066469,
     "wof:name":"S\u00e3o Jos\u00e9 da Lapa",
     "wof:parent_id":404558363,
     "wof:placetype":"locality",

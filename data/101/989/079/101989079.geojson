@@ -14,6 +14,12 @@
     "lbl:longitude":-49.268346,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8764010709546: \"c16bfb2a-5c1e-47fc-8c40-538e0f796a6a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-8.366446,
     "mps:longitude":-49.268346,
     "mz:hierarchy_label":1,
@@ -45,6 +51,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":12511096,
+        "ovtr:id":"c16bfb2a-5c1e-47fc-8c40-538e0f796a6a",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":101989079,
-    "wof:lastmodified":1577825769,
+    "wof:lastmodified":1796066469,
     "wof:name":"Peixil\u00e2ndia",
     "wof:parent_id":102062533,
     "wof:placetype":"locality",

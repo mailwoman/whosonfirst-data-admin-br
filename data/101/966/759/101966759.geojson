@@ -14,6 +14,12 @@
     "lbl:longitude":-37.012491,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8714331941219: \"c923daed-f3ff-4436-a7bc-8e3f7c47615f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-9.771944,
     "mps:longitude":-37.012491,
     "mz:hierarchy_label":1,
@@ -355,6 +361,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":3403117,
+        "ovtr:id":"c923daed-f3ff-4436-a7bc-8e3f7c47615f",
         "qs_pg:id":9,
         "wd:id":"Q131538"
     },
@@ -371,7 +378,7 @@
         }
     ],
     "wof:id":101966759,
-    "wof:lastmodified":1690862207,
+    "wof:lastmodified":1796066469,
     "wof:name":"Capivara",
     "wof:parent_id":102050281,
     "wof:placetype":"locality",

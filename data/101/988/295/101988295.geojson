@@ -14,6 +14,12 @@
     "lbl:longitude":-55.995144,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8039808915735: \"a935dc97-5adc-4624-85ce-b150145a80df\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-31.083546,
     "mps:longitude":-55.995144,
     "mz:hierarchy_label":1,
@@ -45,6 +51,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "ovtr:id":"a935dc97-5adc-4624-85ce-b150145a80df",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":101988295,
-    "wof:lastmodified":1577828158,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thomaz Albornoz",
     "wof:parent_id":404564433,
     "wof:placetype":"locality",

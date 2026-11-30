@@ -27,6 +27,12 @@
     "lbl:bbox":"-39.53667,-3.27,-39.49667,-3.23",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8409233615901: \"1a173821-bc44-475c-8dde-b0919a2d9cc4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3385410
+        "gn:id":3385410,
+        "ovtr:id":"1a173821-bc44-475c-8dde-b0919a2d9cc4"
     },
     "wof:country":"BR",
     "wof:geomhash":"18d115e5131e79f02d9940afbf04a052",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209028601,
-    "wof:lastmodified":1577838116,
+    "wof:lastmodified":1796066469,
     "wof:name":"Varzea do Mandau",
     "wof:parent_id":404553137,
     "wof:placetype":"locality",

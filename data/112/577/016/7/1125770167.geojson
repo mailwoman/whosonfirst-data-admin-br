@@ -16,6 +16,13 @@
     "lbl:longitude":-46.455001,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3460634: \"Itaquera\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3460634"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,6 +60,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":3460634,
         "gp:id":436134,
         "qs_pg:id":1076287
     },
@@ -71,7 +79,7 @@
         }
     ],
     "wof:id":1125770167,
-    "wof:lastmodified":1577834615,
+    "wof:lastmodified":1796066469,
     "wof:name":"Itaquera",
     "wof:parent_id":404567341,
     "wof:placetype":"locality",

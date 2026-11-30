@@ -14,6 +14,12 @@
     "lbl:longitude":-45.322362,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8766933997000: \"8b83bcc6-face-463b-aa40-50fd709022eb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-1.440537,
     "mps:longitude":-45.322362,
     "mz:hierarchy_label":1,
@@ -45,6 +51,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":457978,
+        "ovtr:id":"8b83bcc6-face-463b-aa40-50fd709022eb",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":101979393,
-    "wof:lastmodified":1577840238,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cunh\u00e3 Coema",
     "wof:parent_id":102053229,
     "wof:placetype":"locality",

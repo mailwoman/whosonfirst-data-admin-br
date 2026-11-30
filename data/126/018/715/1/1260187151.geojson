@@ -27,6 +27,12 @@
     "lbl:bbox":"-43.82,-14.42,-43.78,-14.38",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8289864345666: \"e81fc1e0-1e12-4ada-9f6d-85c427c92966\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -92,7 +98,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3454390
+        "gn:id":3454390,
+        "ovtr:id":"e81fc1e0-1e12-4ada-9f6d-85c427c92966"
     },
     "wof:country":"BR",
     "wof:geomhash":"fb55540347e4f40d67e1b9999c026145",
@@ -108,7 +115,7 @@
         }
     ],
     "wof:id":1260187151,
-    "wof:lastmodified":1577839769,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pedrinhas",
     "wof:parent_id":404551453,
     "wof:placetype":"locality",

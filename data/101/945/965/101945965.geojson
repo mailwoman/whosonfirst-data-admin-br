@@ -30,6 +30,13 @@
     "lbl:longitude":-38.204341,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3392775: \"Pau dos Ferros\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3392775"
+        }
+    ],
     "mps:latitude":-6.122056,
     "mps:longitude":-38.204341,
     "mz:hierarchy_label":1,
@@ -206,7 +213,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3392777,
+        "gn:id":3392775,
         "gp:id":456397,
         "qs_pg:id":8,
         "wd:id":"Q1759093",
@@ -239,7 +246,7 @@
         }
     ],
     "wof:id":101945965,
-    "wof:lastmodified":1706239343,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pau dos Ferros",
     "wof:parent_id":102058741,
     "wof:placetype":"locality",

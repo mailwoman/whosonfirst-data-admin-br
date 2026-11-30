@@ -27,6 +27,12 @@
     "lbl:bbox":"-40.42,-13.48667,-40.38,-13.44667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8049562888750: \"76ae9b61-76f4-4632-b2a8-ba8d17fa4b5c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3458709
+        "gn:id":3458709,
+        "ovtr:id":"76ae9b61-76f4-4632-b2a8-ba8d17fa4b5c"
     },
     "wof:country":"BR",
     "wof:geomhash":"f8528e7f16282ee5d0567b8ea5831610",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276896909,
-    "wof:lastmodified":1577839495,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lava-Pes",
     "wof:parent_id":404551471,
     "wof:placetype":"locality",

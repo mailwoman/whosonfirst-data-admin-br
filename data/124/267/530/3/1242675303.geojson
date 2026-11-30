@@ -27,6 +27,12 @@
     "lbl:bbox":"-37.90333,-4.97,-37.86333,-4.93",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8502529165824: \"b977d065-deba-4e63-87f3-4a1cf235527c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3406016
+        "gn:id":3406016,
+        "ovtr:id":"b977d065-deba-4e63-87f3-4a1cf235527c"
     },
     "wof:country":"BR",
     "wof:geomhash":"eccb19631fcdeb6ddaf061f60315520c",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242675303,
-    "wof:lastmodified":1577838531,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barro Vermelho (2)",
     "wof:parent_id":404553767,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-47.39233,-23.74738,-47.35233,-23.70738",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8513984726285: \"f78bb659-4d8e-45a5-aa58-a6e1fc6cd323\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7601690
+        "gn:id":7601690,
+        "ovtr:id":"f78bb659-4d8e-45a5-aa58-a6e1fc6cd323"
     },
     "wof:country":"BR",
     "wof:geomhash":"5c099a530755615f197726b3fa13ac4a",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1226591529,
-    "wof:lastmodified":1577834035,
+    "wof:lastmodified":1796066469,
     "wof:name":"Godinho",
     "wof:parent_id":102061947,
     "wof:placetype":"locality",

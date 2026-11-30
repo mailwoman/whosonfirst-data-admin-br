@@ -14,6 +14,12 @@
     "lbl:longitude":-43.338741,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8237917285586: \"829b88ff-ed07-44ef-acb5-def021eb8401\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-12.032768,
     "mps:longitude":-43.338741,
     "mz:hierarchy_label":1,
@@ -49,6 +55,7 @@
     "wof:concordances":{
         "gn:id":3469658,
         "gp:id":459834,
+        "ovtr:id":"829b88ff-ed07-44ef-acb5-def021eb8401",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":101970787,
-    "wof:lastmodified":1566624156,
+    "wof:lastmodified":1796066469,
     "wof:name":"Boa Vista do Pixaim",
     "wof:parent_id":404551605,
     "wof:placetype":"locality",

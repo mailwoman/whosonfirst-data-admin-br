@@ -27,6 +27,12 @@
     "lbl:bbox":"-52.64361,-28.57611,-52.60361,-28.53611",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8316115926382: \"377c2fba-4e29-47df-9ce6-07f28365b0ab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6318003
+        "gn:id":6318003,
+        "ovtr:id":"377c2fba-4e29-47df-9ce6-07f28365b0ab"
     },
     "wof:country":"BR",
     "wof:geomhash":"4c9832b992fe1f7fc2bc49d538eabe00",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226603049,
-    "wof:lastmodified":1577828541,
+    "wof:lastmodified":1796066469,
     "wof:name":"Poligono do Erval",
     "wof:parent_id":102060043,
     "wof:placetype":"locality",

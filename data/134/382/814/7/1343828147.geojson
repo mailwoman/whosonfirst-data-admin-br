@@ -27,6 +27,12 @@
     "lbl:bbox":"-45.78667,-16.48667,-45.74667,-16.44667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8021947140127: \"c11b6395-ce5a-4841-8b99-2e26bc7df595\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3469663
+        "gn:id":3469663,
+        "ovtr:id":"c11b6395-ce5a-4841-8b99-2e26bc7df595"
     },
     "wof:country":"BR",
     "wof:geomhash":"569ae8616e496157a43b4b0b982c616d",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1343828147,
-    "wof:lastmodified":1577834142,
+    "wof:lastmodified":1796066469,
     "wof:name":"Boa Vista de Palmas",
     "wof:parent_id":404558393,
     "wof:placetype":"locality",

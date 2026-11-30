@@ -28,6 +28,12 @@
     "lbl:bbox":"-38.35333,-12.50333,-38.31333,-12.46333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8687426465592: \"047093b8-9554-43c1-8b1a-dbae70f0258a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3453497
+        "gn:id":3453497,
+        "ovtr:id":"047093b8-9554-43c1-8b1a-dbae70f0258a"
     },
     "wof:country":"BR",
     "wof:geomhash":"935de2be72a5d34ab23700c267850282",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1276232793,
-    "wof:lastmodified":1577839763,
+    "wof:lastmodified":1796066469,
     "wof:name":"Piriperi",
     "wof:parent_id":404551507,
     "wof:placetype":"locality",

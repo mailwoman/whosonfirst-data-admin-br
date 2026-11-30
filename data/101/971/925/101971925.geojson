@@ -14,6 +14,12 @@
     "lbl:longitude":-40.329199,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8178378218340: \"f4581fc1-ca71-4e0f-b90b-27de5047b7ce\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-12.356254,
     "mps:longitude":-40.329199,
     "mz:hierarchy_label":1,
@@ -50,6 +56,7 @@
     "wof:concordances":{
         "gn:id":8440897,
         "gp:id":458355,
+        "ovtr:id":"f4581fc1-ca71-4e0f-b90b-27de5047b7ce",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":101971925,
-    "wof:lastmodified":1577840851,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ipoeira",
     "wof:parent_id":404551159,
     "wof:placetype":"locality",

@@ -14,6 +14,12 @@
     "lbl:longitude":-40.24373,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8668270618170: \"9a067fca-bcc6-41fb-9e60-52859680b4ca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-9.33351,
     "mps:longitude":-40.24373,
     "mz:hierarchy_label":1,
@@ -63,6 +69,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "ovtr:id":"9a067fca-bcc6-41fb-9e60-52859680b4ca",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -79,7 +86,7 @@
         }
     ],
     "wof:id":101971825,
-    "wof:lastmodified":1577840882,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lagoa de Pedras",
     "wof:parent_id":404551349,
     "wof:placetype":"locality",

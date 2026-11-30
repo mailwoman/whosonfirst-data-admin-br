@@ -14,6 +14,12 @@
     "lbl:longitude":-38.421662,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8462738315097: \"438f0b0e-986d-4005-a724-9cd212c569be\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-9.159605,
     "mps:longitude":-38.421662,
     "mz:hierarchy_label":1,
@@ -45,6 +51,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "ovtr:id":"438f0b0e-986d-4005-a724-9cd212c569be",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":101973305,
-    "wof:lastmodified":1577838215,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aldeia Ind\u00edgena Kantaruri",
     "wof:parent_id":404550991,
     "wof:placetype":"locality",

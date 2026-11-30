@@ -14,6 +14,12 @@
     "lbl:longitude":-36.714219,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8210156392787: \"9121f07b-8a59-4a83-8856-031fd1d7b193\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-5.114056,
     "mps:longitude":-36.714219,
     "mz:hierarchy_label":1,
@@ -44,6 +50,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "ovtr:id":"9121f07b-8a59-4a83-8856-031fd1d7b193",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":101986593,
-    "wof:lastmodified":1577840828,
+    "wof:lastmodified":1796066469,
     "wof:name":"Imburanas",
     "wof:parent_id":102058687,
     "wof:placetype":"locality",

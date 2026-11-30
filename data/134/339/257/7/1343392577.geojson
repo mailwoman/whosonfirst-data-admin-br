@@ -27,6 +27,12 @@
     "lbl:bbox":"-43.54515,-9.38488,-43.50515,-9.34488",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8236107260267: \"d7500716-53ca-4f5f-80de-7ca6975632ae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8437703
+        "gn:id":8437703,
+        "ovtr:id":"d7500716-53ca-4f5f-80de-7ca6975632ae"
     },
     "wof:country":"BR",
     "wof:geomhash":"323f78ab28dcea3266801d95bff9933f",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1343392577,
-    "wof:lastmodified":1577840466,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aroeiras",
     "wof:parent_id":404550677,
     "wof:placetype":"locality",

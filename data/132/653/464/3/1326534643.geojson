@@ -27,6 +27,12 @@
     "lbl:bbox":"-44.63667,-13.50333,-44.59667,-13.46333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8904918638291: \"0760e61a-c2b6-4a24-8aea-acec28eacf47\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3471415
+        "gn:id":3471415,
+        "ovtr:id":"0760e61a-c2b6-4a24-8aea-acec28eacf47"
     },
     "wof:country":"BR",
     "wof:geomhash":"94106b6b590cc0999e5f5c62ae753909",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326534643,
-    "wof:lastmodified":1577839922,
+    "wof:lastmodified":1796066469,
     "wof:name":"Arrojado",
     "wof:parent_id":404550861,
     "wof:placetype":"locality",

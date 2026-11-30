@@ -27,6 +27,12 @@
     "lbl:bbox":"-61.87972,-0.35861,-61.83972,-0.31861",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8100015051068: \"248ab01d-91a7-4a41-bd4c-dee06f766d19\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3828848
+        "gn:id":3828848,
+        "ovtr:id":"248ab01d-91a7-4a41-bd4c-dee06f766d19"
     },
     "wof:country":"BR",
     "wof:geomhash":"5b75ac27ae27a61d9a91ba748ec641dc",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326785759,
-    "wof:lastmodified":1577826077,
+    "wof:lastmodified":1796066469,
     "wof:name":"Costa do Mamuripana",
     "wof:parent_id":102059015,
     "wof:placetype":"locality",

@@ -14,6 +14,12 @@
     "lbl:longitude":-50.47813,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8543795034877: \"cc8fe2a9-ed1d-44fd-8526-947208856b7e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-27.811206,
     "mps:longitude":-50.47813,
     "mz:hierarchy_label":1,
@@ -45,6 +51,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "ovtr:id":"cc8fe2a9-ed1d-44fd-8526-947208856b7e",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":101957483,
-    "wof:lastmodified":1577828368,
+    "wof:lastmodified":1796066469,
     "wof:name":"Santa Teresinha do Salto",
     "wof:parent_id":404565565,
     "wof:placetype":"locality",

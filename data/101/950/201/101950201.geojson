@@ -30,6 +30,13 @@
     "lbl:longitude":-39.423346,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3459084: \"Laje\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3459084"
+        }
+    ],
     "mps:latitude":-13.180508,
     "mps:longitude":-39.423346,
     "mz:hierarchy_label":1,
@@ -175,7 +182,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "fct:id":"038741dc-8f76-11e1-848f-cfd5bf3ef515",
-        "gn:id":3459088,
+        "gn:id":3459084,
         "gp:id":459910,
         "qs_pg:id":4,
         "wd:id":"Q1793368",
@@ -212,7 +219,7 @@
     "wof:lang":[
         "por"
     ],
-    "wof:lastmodified":1706239345,
+    "wof:lastmodified":1796066469,
     "wof:name":"Laje",
     "wof:parent_id":404551383,
     "wof:placetype":"locality",

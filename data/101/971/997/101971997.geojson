@@ -14,6 +14,12 @@
     "lbl:longitude":-40.478426,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8373400800920: \"342dcc54-57f5-4649-aa4c-b054a2633f9b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-10.641822,
     "mps:longitude":-40.478426,
     "mz:hierarchy_label":1,
@@ -50,6 +56,7 @@
     "wof:concordances":{
         "gn:id":3469003,
         "gp:id":458981,
+        "ovtr:id":"342dcc54-57f5-4649-aa4c-b054a2633f9b",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":101971997,
-    "wof:lastmodified":1577841015,
+    "wof:lastmodified":1796066469,
     "wof:name":"Brej\u00e3o da Grota",
     "wof:parent_id":404550457,
     "wof:placetype":"locality",

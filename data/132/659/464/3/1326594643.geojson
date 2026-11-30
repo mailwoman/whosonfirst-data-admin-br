@@ -27,6 +27,12 @@
     "lbl:bbox":"-42.70333,-6.90333,-42.66333,-6.86333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8172562481765: \"00f9db84-24dd-4768-abe1-0da50232464d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3403597
+        "gn:id":3403597,
+        "ovtr:id":"00f9db84-24dd-4768-abe1-0da50232464d"
     },
     "wof:country":"BR",
     "wof:geomhash":"06a3887862dbeac3980b03e322648e4c",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326594643,
-    "wof:lastmodified":1577840004,
+    "wof:lastmodified":1796066469,
     "wof:name":"Campo do Cupinharol",
     "wof:parent_id":102057207,
     "wof:placetype":"locality",

@@ -14,6 +14,12 @@
     "lbl:longitude":-35.510035,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8116716866833: \"8a6b0bde-5c99-49af-96d5-64bd09549abc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-5.992318,
     "mps:longitude":-35.510035,
     "mz:hierarchy_label":1,
@@ -44,6 +50,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "ovtr:id":"8a6b0bde-5c99-49af-96d5-64bd09549abc",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":101987231,
-    "wof:lastmodified":1577838696,
+    "wof:lastmodified":1796066469,
     "wof:name":"Porteira",
     "wof:parent_id":102058685,
     "wof:placetype":"locality",

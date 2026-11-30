@@ -14,6 +14,12 @@
     "lbl:longitude":-44.947657,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8332573555286: \"146cacc4-217f-4f13-b8b6-5972aa1b42fd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-4.131401,
     "mps:longitude":-44.947657,
     "mz:hierarchy_label":1,
@@ -45,6 +51,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":460847,
+        "ovtr:id":"146cacc4-217f-4f13-b8b6-5972aa1b42fd",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":101975379,
-    "wof:lastmodified":1577838546,
+    "wof:lastmodified":1796066469,
     "wof:name":"S\u00e3o Jos\u00e9 das Veredas",
     "wof:parent_id":102052805,
     "wof:placetype":"locality",

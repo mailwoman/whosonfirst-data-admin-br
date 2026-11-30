@@ -14,6 +14,12 @@
     "lbl:longitude":-42.478913,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8910237703004: \"e2a8ff37-9b52-4490-b6d2-c0997e2aa1e3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-21.366156,
     "mps:longitude":-42.478913,
     "mz:hierarchy_label":1,
@@ -141,6 +147,7 @@
         "fct:id":"0385fe8a-8f76-11e1-848f-cfd5bf3ef515",
         "gn:id":3458798,
         "gp:id":438354,
+        "ovtr:id":"e2a8ff37-9b52-4490-b6d2-c0997e2aa1e3",
         "qs_pg:id":1209375,
         "wd:id":"Q979042"
     },
@@ -161,7 +168,7 @@
     "wof:lang":[
         "por"
     ],
-    "wof:lastmodified":1690862500,
+    "wof:lastmodified":1796066469,
     "wof:name":"Laranjal",
     "wof:parent_id":404557013,
     "wof:placetype":"locality",

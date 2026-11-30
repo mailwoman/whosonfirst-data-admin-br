@@ -27,6 +27,12 @@
     "lbl:bbox":"-42.15333,-5.62,-42.11333,-5.58",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8204532531749: \"bdead28f-7a9a-4df7-b650-32953c4df191\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3407804
+        "gn:id":3407804,
+        "ovtr:id":"bdead28f-7a9a-4df7-b650-32953c4df191"
     },
     "wof:country":"BR",
     "wof:geomhash":"f772d41e6dc0b93d9c66536a5555014a",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243136919,
-    "wof:lastmodified":1577839428,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alto Mimaso",
     "wof:parent_id":102056915,
     "wof:placetype":"locality",

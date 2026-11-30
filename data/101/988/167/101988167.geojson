@@ -14,6 +14,12 @@
     "lbl:longitude":-60.54131,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8061659695690: \"b0033967-65a1-457d-8286-50550c5f38d7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":4.161627,
     "mps:longitude":-60.54131,
     "mz:hierarchy_label":1,
@@ -45,6 +51,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":461149,
+        "ovtr:id":"b0033967-65a1-457d-8286-50550c5f38d7",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":101988167,
-    "wof:lastmodified":1577825835,
+    "wof:lastmodified":1796066469,
     "wof:name":"Comunidade Ind\u00edgena do Cont\u00e3o",
     "wof:parent_id":102059027,
     "wof:placetype":"locality",

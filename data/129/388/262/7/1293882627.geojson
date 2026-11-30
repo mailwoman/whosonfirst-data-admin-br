@@ -27,6 +27,12 @@
     "lbl:bbox":"-39.18239,-9.98274,-39.14239,-9.94274",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8795489138053: \"89b59974-7153-42ca-aad3-0e0d7b9c42d0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8541627
+        "gn:id":8541627,
+        "ovtr:id":"89b59974-7153-42ca-aad3-0e0d7b9c42d0"
     },
     "wof:country":"BR",
     "wof:geomhash":"85e292e81fd8fcdde42c4ddb94463ada",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1293882627,
-    "wof:lastmodified":1577840126,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bendengo",
     "wof:parent_id":404550731,
     "wof:placetype":"locality",

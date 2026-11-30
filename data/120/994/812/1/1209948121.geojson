@@ -27,6 +27,12 @@
     "lbl:bbox":"-44.4942,-13.39521,-44.4542,-13.35521",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8519795430366: \"ef6ac7d5-1390-4f67-8e2b-f803d4829686\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8441134
+        "gn:id":8441134,
+        "ovtr:id":"ef6ac7d5-1390-4f67-8e2b-f803d4829686"
     },
     "wof:country":"BR",
     "wof:geomhash":"c5c110b5ae9b682965d25e2705fe347b",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1209948121,
-    "wof:lastmodified":1577838604,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jenipapo",
     "wof:parent_id":404551895,
     "wof:placetype":"locality",

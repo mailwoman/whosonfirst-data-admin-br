@@ -14,6 +14,12 @@
     "lbl:longitude":-40.695203,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8773203853113: \"62da0d27-d445-4ff2-9974-e324d06ef765\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-3.810753,
     "mps:longitude":-40.695203,
     "mz:hierarchy_label":1,
@@ -45,6 +51,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "ovtr:id":"62da0d27-d445-4ff2-9974-e324d06ef765",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":101976513,
-    "wof:lastmodified":1577839410,
+    "wof:lastmodified":1796066469,
     "wof:name":"Receio",
     "wof:parent_id":404553913,
     "wof:placetype":"locality",

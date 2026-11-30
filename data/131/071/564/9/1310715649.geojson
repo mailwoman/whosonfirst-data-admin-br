@@ -27,6 +27,12 @@
     "lbl:bbox":"-71.04472,-9.37306,-71.00472,-9.33306",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8691202205695: \"4c11150d-7784-4ab9-ba80-fe877ddbcedb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3747322
+        "gn:id":3747322,
+        "ovtr:id":"4c11150d-7784-4ab9-ba80-fe877ddbcedb"
     },
     "wof:country":"BR",
     "wof:geomhash":"17a4a611ac9c203d71fdaee952c328b6",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310715649,
-    "wof:lastmodified":1577826060,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jaminaua",
     "wof:parent_id":102050025,
     "wof:placetype":"locality",

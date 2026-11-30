@@ -14,6 +14,12 @@
     "lbl:longitude":-55.629129,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8179895733031: \"fbc7fbfd-f48e-4286-8993-4ba74e0d9219\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-6.200229,
     "mps:longitude":-55.629129,
     "mz:hierarchy_label":1,
@@ -44,6 +50,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "ovtr:id":"fbc7fbfd-f48e-4286-8993-4ba74e0d9219",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":101981711,
-    "wof:lastmodified":1577826136,
+    "wof:lastmodified":1796066469,
     "wof:name":"Morais Almeida",
     "wof:parent_id":102055791,
     "wof:placetype":"locality",

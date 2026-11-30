@@ -14,6 +14,12 @@
     "lbl:longitude":-41.267757,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8070849796016: \"eae4f8a0-2794-481a-8d28-953402c18079\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-20.180498,
     "mps:longitude":-41.267757,
     "mz:hierarchy_label":1,
@@ -45,6 +51,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "ovtr:id":"eae4f8a0-2794-481a-8d28-953402c18079",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":101966491,
-    "wof:lastmodified":1577834155,
+    "wof:lastmodified":1796066469,
     "wof:name":"Brajaubinha",
     "wof:parent_id":404554233,
     "wof:placetype":"locality",

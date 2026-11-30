@@ -23,6 +23,13 @@
     "lbl:longitude":-46.744665,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 11962420: \"Sao Domingos\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/11962420"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -92,7 +99,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "bra-ibge:code":"355030895"
+        "bra-ibge:code":"355030895",
+        "gn:id":11962420
     },
     "wof:concordances_official":"bra-ibge:code",
     "wof:country":"BR",
@@ -108,7 +116,7 @@
         }
     ],
     "wof:id":404567473,
-    "wof:lastmodified":1695878480,
+    "wof:lastmodified":1796066469,
     "wof:name":"S\u00e3o Domingos",
     "wof:parent_id":102062255,
     "wof:placetype":"localadmin",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-39.90333,-12.75333,-39.86333,-12.71333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8895221715214: \"f655a332-fcd0-49e6-8236-aec92d1332a6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3455944
+        "gn:id":3455944,
+        "ovtr:id":"f655a332-fcd0-49e6-8236-aec92d1332a6"
     },
     "wof:country":"BR",
     "wof:geomhash":"8ec1870634de99e6f02c184f0dcebd7f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1344261661,
-    "wof:lastmodified":1577839356,
+    "wof:lastmodified":1796066469,
     "wof:name":"Olhos d'Agua",
     "wof:parent_id":404551023,
     "wof:placetype":"locality",

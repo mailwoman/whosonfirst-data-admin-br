@@ -27,6 +27,12 @@
     "lbl:bbox":"-65.30096,-11.05916,-65.26096,-11.01916",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8670520561411: \"a45adc0a-5855-4377-97eb-0cadb1509ebe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9256225
+        "gn:id":9256225,
+        "ovtr:id":"a45adc0a-5855-4377-97eb-0cadb1509ebe"
     },
     "wof:country":"BR",
     "wof:geomhash":"2a575b101de13bc3781c9232d38366f4",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226600603,
-    "wof:lastmodified":1577825978,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sao Sebastao",
     "wof:parent_id":404562773,
     "wof:placetype":"locality",

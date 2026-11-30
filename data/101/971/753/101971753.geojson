@@ -14,6 +14,12 @@
     "lbl:longitude":-40.430433,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8982168823243: \"ea1edf59-4b29-4c77-a154-cb6098d8efaa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-14.308817,
     "mps:longitude":-40.430433,
     "mz:hierarchy_label":1,
@@ -45,6 +51,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":457528,
+        "ovtr:id":"ea1edf59-4b29-4c77-a154-cb6098d8efaa",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":101971753,
-    "wof:lastmodified":1566624428,
+    "wof:lastmodified":1796066469,
     "wof:name":"Penachinho",
     "wof:parent_id":404550551,
     "wof:placetype":"locality",

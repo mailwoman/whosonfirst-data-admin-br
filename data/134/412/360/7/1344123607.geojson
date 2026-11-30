@@ -28,6 +28,12 @@
     "lbl:bbox":"-48.88667,-28.32,-48.84667,-28.28",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8580129002979: \"f14afccc-be0c-4a90-a93f-35d9a8e74e20\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3471706
+        "gn:id":3471706,
+        "ovtr:id":"f14afccc-be0c-4a90-a93f-35d9a8e74e20"
     },
     "wof:country":"BR",
     "wof:geomhash":"190d954e0450f9699b787a4733ca436f",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1344123607,
-    "wof:lastmodified":1577828689,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aratingauba",
     "wof:parent_id":404565479,
     "wof:placetype":"locality",

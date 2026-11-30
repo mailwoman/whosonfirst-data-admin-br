@@ -27,6 +27,12 @@
     "lbl:bbox":"-50.26406,-25.06515,-50.22406,-25.02515",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8396820150545: \"b2f756fb-f267-4299-be2f-f6c41fadb864\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8541665
+        "gn:id":8541665,
+        "ovtr:id":"b2f756fb-f267-4299-be2f-f6c41fadb864"
     },
     "wof:country":"BR",
     "wof:geomhash":"9fe7afe0290938d3dcf554d793f6a8dd",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243226773,
-    "wof:lastmodified":1577828709,
+    "wof:lastmodified":1796066469,
     "wof:name":"Periquitos",
     "wof:parent_id":404561681,
     "wof:placetype":"locality",

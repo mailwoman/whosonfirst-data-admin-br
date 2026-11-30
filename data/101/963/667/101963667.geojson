@@ -9,11 +9,19 @@
     "geom:bbox":"-50.957702,-29.434754,-50.839054,-29.343232",
     "geom:latitude":-29.385754,
     "geom:longitude":-50.879018,
+    "gn:population":40134,
     "iso:country":"BR",
     "lbl:latitude":-29.37616,
     "lbl:longitude":-50.878136,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3462284: \"3462284\tGramado\tGramado\tGramado,QRP\t-29.37861\t-50.87389\tP\tPPL\tBR\t\t23\t4309100\t\t\t40134\"",
+            "property":"wof:population",
+            "url":"https://www.geonames.org/3462284"
+        }
+    ],
     "mps:latitude":-29.37616,
     "mps:longitude":-50.878136,
     "mz:hierarchy_label":1,
@@ -211,6 +219,7 @@
         "quattroshapes_pg"
     ],
     "src:lbl_centroid":"mapshaper",
+    "src:population":"geonames",
     "wof:belongsto":[
         85682015,
         102191577,
@@ -246,10 +255,12 @@
     "wof:lang":[
         "por"
     ],
-    "wof:lastmodified":1690861379,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gramado",
     "wof:parent_id":102059447,
     "wof:placetype":"locality",
+    "wof:population":40134,
+    "wof:population_rank":7,
     "wof:repo":"whosonfirst-data-admin-br",
     "wof:superseded_by":[],
     "wof:supersedes":[],

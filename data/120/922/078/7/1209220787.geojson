@@ -27,6 +27,12 @@
     "lbl:bbox":"-61.68851,-1.90489,-61.64851,-1.86489",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8504620365210: \"9467ae61-fafc-4fe8-b3ed-b51a017b937e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8511894
+        "gn:id":8511894,
+        "ovtr:id":"9467ae61-fafc-4fe8-b3ed-b51a017b937e"
     },
     "wof:country":"BR",
     "wof:geomhash":"63c9c1717a1a4f1b4e5b1b4fdf01502e",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209220787,
-    "wof:lastmodified":1577825717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cachoeira do Jau",
     "wof:parent_id":102050385,
     "wof:placetype":"locality",

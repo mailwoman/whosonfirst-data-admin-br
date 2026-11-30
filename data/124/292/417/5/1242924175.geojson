@@ -27,6 +27,12 @@
     "lbl:bbox":"-48.92805,-17.74572,-48.88805,-17.70572",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8956134573564: \"f644afe8-f565-49a4-a2e9-d11436c28c72\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8465020
+        "gn:id":8465020,
+        "ovtr:id":"f644afe8-f565-49a4-a2e9-d11436c28c72"
     },
     "wof:country":"BR",
     "wof:geomhash":"08acd8c2078c0793ecbbd8a579f73883",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1242924175,
-    "wof:lastmodified":1577836354,
+    "wof:lastmodified":1796066469,
     "wof:name":"Marcelandia",
     "wof:parent_id":102052423,
     "wof:placetype":"locality",

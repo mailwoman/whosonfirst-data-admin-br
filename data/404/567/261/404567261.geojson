@@ -23,6 +23,13 @@
     "lbl:longitude":-46.572113,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 11962383: \"Agua Rasa\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/11962383"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -47,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "bra-ibge:code":"355030801"
+        "bra-ibge:code":"355030801",
+        "gn:id":11962383
     },
     "wof:concordances_official":"bra-ibge:code",
     "wof:country":"BR",
@@ -63,7 +71,7 @@
         }
     ],
     "wof:id":404567261,
-    "wof:lastmodified":1695878332,
+    "wof:lastmodified":1796066469,
     "wof:name":"\u00c1gua Rasa",
     "wof:parent_id":102062255,
     "wof:placetype":"localadmin",

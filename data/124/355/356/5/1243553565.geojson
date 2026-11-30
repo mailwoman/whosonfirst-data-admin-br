@@ -27,6 +27,12 @@
     "lbl:bbox":"-41.97,-14.67,-41.93,-14.63",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8170618162681: \"ccee9479-b0ca-4297-a045-0fece3a088d0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3457020
+        "gn:id":3457020,
+        "ovtr:id":"ccee9479-b0ca-4297-a045-0fece3a088d0"
     },
     "wof:country":"BR",
     "wof:geomhash":"517b363ecbe1a1d7c2b678c1e9bf7f03",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243553565,
-    "wof:lastmodified":1577839219,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mocozinho",
     "wof:parent_id":404551001,
     "wof:placetype":"locality",

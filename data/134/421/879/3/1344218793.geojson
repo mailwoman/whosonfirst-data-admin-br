@@ -27,6 +27,12 @@
     "lbl:bbox":"-42.78046,-8.12965,-42.74046,-8.08965",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8601971813582: \"751d560c-865b-498c-9730-c0c59fec4750\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -94,7 +100,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8437877
+        "gn:id":8437877,
+        "ovtr:id":"751d560c-865b-498c-9730-c0c59fec4750"
     },
     "wof:country":"BR",
     "wof:geomhash":"765b79f8517e0583333978349e21e24a",
@@ -109,7 +116,7 @@
         }
     ],
     "wof:id":1344218793,
-    "wof:lastmodified":1577839476,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pereiras",
     "wof:parent_id":102056981,
     "wof:placetype":"locality",

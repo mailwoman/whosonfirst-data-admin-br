@@ -28,6 +28,12 @@
     "lbl:bbox":"-62.33222,-4.73111,-62.29222,-4.69111",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8427548310248: \"467c8421-304b-43d5-b8d7-267df7cec8f0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3661929
+        "gn:id":3661929,
+        "ovtr:id":"467c8421-304b-43d5-b8d7-267df7cec8f0"
     },
     "wof:country":"BR",
     "wof:geomhash":"49dfa079391d7bdd45bf74b81d59c27e",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1209320943,
-    "wof:lastmodified":1577826064,
+    "wof:lastmodified":1796066469,
     "wof:name":"Terra Vermelha",
     "wof:parent_id":102050311,
     "wof:placetype":"locality",

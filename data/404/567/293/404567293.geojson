@@ -23,6 +23,13 @@
     "lbl:longitude":-46.668211,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 11962400: \"Campo Belo\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/11962400"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -143,7 +150,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "bra-ibge:code":"355030815"
+        "bra-ibge:code":"355030815",
+        "gn:id":11962400
     },
     "wof:concordances_official":"bra-ibge:code",
     "wof:country":"BR",
@@ -159,7 +167,7 @@
         }
     ],
     "wof:id":404567293,
-    "wof:lastmodified":1695878871,
+    "wof:lastmodified":1796066469,
     "wof:name":"Campo Belo",
     "wof:parent_id":102062255,
     "wof:placetype":"localadmin",

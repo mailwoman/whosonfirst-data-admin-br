@@ -27,6 +27,12 @@
     "lbl:bbox":"-55.57,1.89667,-55.53,1.93667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8683291135547: \"ab3a338a-3e56-4be0-81b5-fe9316f50cef\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3408127
+        "gn:id":3408127,
+        "ovtr:id":"ab3a338a-3e56-4be0-81b5-fe9316f50cef"
     },
     "wof:country":"BR",
     "wof:geomhash":"23fe51022a5005924a0f29713a37e859",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293658851,
-    "wof:lastmodified":1577826296,
+    "wof:lastmodified":1796066469,
     "wof:name":"Akotipa",
     "wof:parent_id":404559465,
     "wof:placetype":"locality",

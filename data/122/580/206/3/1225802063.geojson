@@ -28,6 +28,12 @@
     "lbl:bbox":"-49.60333,-28.97,-49.56333,-28.93",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8371153439142: \"cf7f1eed-8100-455a-9564-d38696888a40\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3460538
+        "gn:id":3460538,
+        "ovtr:id":"cf7f1eed-8100-455a-9564-d38696888a40"
     },
     "wof:country":"BR",
     "wof:geomhash":"cf1d07043f41c2604a0dc9fd96c64ec8",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1225802063,
-    "wof:lastmodified":1577828077,
+    "wof:lastmodified":1796066469,
     "wof:name":"Itoupava",
     "wof:parent_id":404565173,
     "wof:placetype":"locality",

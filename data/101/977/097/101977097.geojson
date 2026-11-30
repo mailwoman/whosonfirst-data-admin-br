@@ -14,6 +14,12 @@
     "lbl:longitude":-39.612059,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8702369539802: \"2728dbf9-2e81-4208-bf75-00b415c88034\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-6.814425,
     "mps:longitude":-39.612059,
     "mz:hierarchy_label":1,
@@ -45,6 +51,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "ovtr:id":"2728dbf9-2e81-4208-bf75-00b415c88034",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":101977097,
-    "wof:lastmodified":1577838269,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barreto do Jorge",
     "wof:parent_id":404552845,
     "wof:placetype":"locality",

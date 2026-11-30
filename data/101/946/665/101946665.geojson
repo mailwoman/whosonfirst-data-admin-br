@@ -14,6 +14,12 @@
     "lbl:longitude":-35.636753,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8990718602647: \"6b3af2de-e2f1-46fa-831b-4f855a7c7788\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":-6.694575,
     "mps:longitude":-35.636753,
     "mz:hierarchy_label":1,
@@ -47,6 +53,7 @@
     "wof:concordances":{
         "gn:id":6318731,
         "gp:id":456758,
+        "ovtr:id":"6b3af2de-e2f1-46fa-831b-4f855a7c7788",
         "qs_pg:id":9
     },
     "wof:country":"BR",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":101946665,
-    "wof:lastmodified":1577840791,
+    "wof:lastmodified":1796066469,
     "wof:name":"Taboleiro",
     "wof:parent_id":404559847,
     "wof:placetype":"locality",
