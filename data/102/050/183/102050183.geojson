@@ -37,53 +37,8 @@
     "name:als_x_preferred":[
         "Messias"
     ],
-    "name:amh_x_preferred":[
-        "\u12ad\u122d\u1235\u1276\u1235"
-    ],
-    "name:ara_x_preferred":[
-        "\u0645\u0634\u064a\u062d"
-    ],
-    "name:arc_x_preferred":[
-        "\u0721\u072b\u071d\u071a\u0710"
-    ],
-    "name:arz_x_preferred":[
-        "\u0627\u0644\u0645\u0633\u064a\u062d \u0641\u0649 \u0627\u0644\u0627\u062f\u064a\u0627\u0646 \u0627\u0644\u0627\u0628\u0631\u0627\u0647\u064a\u0645\u064a\u0647"
-    ],
-    "name:ast_x_preferred":[
-        "Mes\u00edes"
-    ],
-    "name:aze_x_preferred":[
-        "M\u0259sih"
-    ],
-    "name:bel_x_preferred":[
-        "\u041c\u0435\u0441\u0456\u044f"
-    ],
     "name:ben_x_preferred":[
         "\u09ae\u09b8\u09bf\u09b9"
-    ],
-    "name:ben_x_variant":[
-        "\u09ae\u09b6\u09c0\u09b9"
-    ],
-    "name:bpy_x_preferred":[
-        "\u09ae\u09c7\u09b8\u09b8\u0987\u09af\u09bc\u09be\u09b8"
-    ],
-    "name:bre_x_preferred":[
-        "Mesiaz"
-    ],
-    "name:bul_x_preferred":[
-        "\u041c\u0435\u0441\u0438\u044f"
-    ],
-    "name:cat_x_preferred":[
-        "Messies"
-    ],
-    "name:cat_x_variant":[
-        "messies"
-    ],
-    "name:ces_x_preferred":[
-        "Mesi\u00e1\u0161"
-    ],
-    "name:cym_x_preferred":[
-        "Meseia"
     ],
     "name:dan_x_preferred":[
         "Messias"
@@ -91,32 +46,14 @@
     "name:deu_x_preferred":[
         "Messias"
     ],
-    "name:diq_x_preferred":[
-        "Mesih"
-    ],
-    "name:ell_x_preferred":[
-        "\u039c\u03b5\u03c3\u03c3\u03af\u03b1\u03c2"
-    ],
     "name:eng_x_preferred":[
         "Messias"
-    ],
-    "name:eng_x_variant":[
-        "Messiah"
-    ],
-    "name:epo_x_preferred":[
-        "Mesio"
     ],
     "name:est_x_preferred":[
         "Messias"
     ],
-    "name:eus_x_preferred":[
-        "Mesias"
-    ],
     "name:fas_x_preferred":[
         "\u0645\u0633\u06cc\u062d\u0627"
-    ],
-    "name:fas_x_variant":[
-        "\u0645\u0633\u06cc\u062d"
     ],
     "name:fin_x_preferred":[
         "Messias"
@@ -124,110 +61,23 @@
     "name:fin_x_variant":[
         "messias"
     ],
-    "name:fra_x_preferred":[
-        "Messie"
-    ],
-    "name:gle_x_preferred":[
-        "Meisias"
-    ],
-    "name:glg_x_preferred":[
-        "Mes\u00edas"
-    ],
     "name:gsw_x_preferred":[
         "Messias"
-    ],
-    "name:hat_x_preferred":[
-        "Mesi"
-    ],
-    "name:hau_x_preferred":[
-        "Messiah"
-    ],
-    "name:hbs_x_preferred":[
-        "Mesija"
-    ],
-    "name:heb_x_preferred":[
-        "\u05de\u05e9\u05d9\u05d7"
-    ],
-    "name:hin_x_preferred":[
-        "\u092e\u0938\u0940\u0939\u093e"
-    ],
-    "name:hrv_x_preferred":[
-        "Mesija"
     ],
     "name:hun_x_preferred":[
         "Messi\u00e1s"
     ],
-    "name:hye_x_preferred":[
-        "\u0544\u0565\u057d\u056b\u0561"
-    ],
-    "name:ina_x_preferred":[
-        "Messia"
-    ],
-    "name:ind_x_preferred":[
-        "Mesias"
-    ],
     "name:isl_x_preferred":[
         "Mess\u00edas"
-    ],
-    "name:ita_x_preferred":[
-        "Messia"
-    ],
-    "name:ita_x_variant":[
-        "messia"
-    ],
-    "name:jav_x_preferred":[
-        "M\u00e9sias"
-    ],
-    "name:jpn_x_preferred":[
-        "\u30e1\u30b7\u30a2"
-    ],
-    "name:kaz_x_preferred":[
-        "\u041c\u0435\u0441\u0441\u0438\u044f"
-    ],
-    "name:kir_x_preferred":[
-        "\u041c\u0435\u0441\u0441\u0438\u044f"
-    ],
-    "name:kor_x_preferred":[
-        "\uba54\uc2dc\uc544"
-    ],
-    "name:lao_x_preferred":[
-        "\u0ec0\u0ea1\u0e8a\u0eb5\u0ead\u0eb2"
     ],
     "name:lat_x_preferred":[
         "Messias"
     ],
-    "name:lav_x_preferred":[
-        "Mesija"
-    ],
-    "name:lit_x_preferred":[
-        "Mesijas"
-    ],
-    "name:mal_x_preferred":[
-        "\u0d2e\u0d3f\u0d36\u0d3f\u0d39"
-    ],
-    "name:mkd_x_preferred":[
-        "\u041c\u0435\u0441\u0438\u0458\u0430"
-    ],
-    "name:mlg_x_preferred":[
-        "Mesia"
-    ],
-    "name:mlt_x_preferred":[
-        "Messija"
-    ],
-    "name:msa_x_preferred":[
-        "Al-Masih"
-    ],
     "name:mwl_x_preferred":[
         "Messias"
     ],
-    "name:mzn_x_preferred":[
-        "\u0645\u0633\u06cc\u062d"
-    ],
     "name:nds_x_preferred":[
         "Messias"
-    ],
-    "name:nep_x_preferred":[
-        "\u092e\u0938\u093f\u0939\u093e"
     ],
     "name:nld_x_preferred":[
         "Messias"
@@ -247,101 +97,11 @@
     "name:oci_x_preferred":[
         "Messias"
     ],
-    "name:pan_x_preferred":[
-        "\u0a2e\u0a38\u0a40\u0a39\u0a3e"
-    ],
-    "name:pol_x_preferred":[
-        "Pomazaniec"
-    ],
     "name:por_x_preferred":[
         "Messias"
     ],
-    "name:ron_x_preferred":[
-        "Mesia"
-    ],
-    "name:rus_x_preferred":[
-        "\u041c\u0435\u0441\u0441\u0438\u044f"
-    ],
-    "name:rus_x_variant":[
-        "\u043c\u0435\u0441\u0441\u0438\u044f"
-    ],
-    "name:sco_x_preferred":[
-        "Messiah"
-    ],
-    "name:slk_x_preferred":[
-        "Mesi\u00e1\u0161"
-    ],
-    "name:slv_x_preferred":[
-        "Mesija"
-    ],
-    "name:slv_x_variant":[
-        "mesija"
-    ],
-    "name:sna_x_preferred":[
-        "Muishe"
-    ],
-    "name:spa_x_preferred":[
-        "Mes\u00edas"
-    ],
-    "name:sqi_x_preferred":[
-        "Mesia"
-    ],
-    "name:srp_x_preferred":[
-        "\u041c\u0435\u0441\u0438\u0458\u0430"
-    ],
-    "name:swa_x_preferred":[
-        "Masiya"
-    ],
     "name:swe_x_preferred":[
         "Messias"
-    ],
-    "name:tam_x_preferred":[
-        "\u0bae\u0bc6\u0b9a\u0bbf\u0baf\u0bbe"
-    ],
-    "name:tgl_x_preferred":[
-        "Mesiyas"
-    ],
-    "name:tha_x_preferred":[
-        "\u0e40\u0e21\u0e2a\u0e2a\u0e34\u0e22\u0e32\u0e2b\u0e4c"
-    ],
-    "name:tur_x_preferred":[
-        "Mesih"
-    ],
-    "name:ukr_x_preferred":[
-        "\u041c\u0435\u0441\u0456\u044f"
-    ],
-    "name:urd_x_preferred":[
-        "\u0645\u0633\u06cc\u062d"
-    ],
-    "name:uzb_x_preferred":[
-        "Messiya"
-    ],
-    "name:vec_x_preferred":[
-        "Mesia"
-    ],
-    "name:vie_x_preferred":[
-        "Messiah"
-    ],
-    "name:war_x_preferred":[
-        "Mes\u00edyas"
-    ],
-    "name:wol_x_preferred":[
-        "Almasi bi"
-    ],
-    "name:wuu_x_preferred":[
-        "\u5f25\u8d5b\u4e9a"
-    ],
-    "name:yid_x_preferred":[
-        "\u05de\u05e9\u05d9\u05d7"
-    ],
-    "name:yue_x_preferred":[
-        "\u9ed8\u897f\u4e9e"
-    ],
-    "name:zho_x_preferred":[
-        "\u5f4c\u8cfd\u4e9e"
-    ],
-    "name:zho_yue_x_preferred":[
-        "\u9ed8\u897f\u4e9e"
     ],
     "qs:a0":"Brasil",
     "qs:a2":"MESSIAS",
@@ -379,7 +139,7 @@
         }
     ],
     "wof:id":102050183,
-    "wof:lastmodified":1796128360,
+    "wof:lastmodified":1796128652,
     "wof:name":"Messias",
     "wof:parent_id":85681879,
     "wof:placetype":"county",

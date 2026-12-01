@@ -55,9 +55,6 @@
     "name:por_x_preferred":[
         "Iracema"
     ],
-    "name:rus_x_preferred":[
-        "\u0418\u0440\u0430\u0441\u0435\u043c\u0430"
-    ],
     "name:spa_x_preferred":[
         "Iracema"
     ],
@@ -97,7 +94,7 @@
         }
     ],
     "wof:id":102051587,
-    "wof:lastmodified":1796128360,
+    "wof:lastmodified":1796128652,
     "wof:name":"Iracema",
     "wof:parent_id":85681907,
     "wof:placetype":"county",

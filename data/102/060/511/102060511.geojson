@@ -37,9 +37,6 @@
     "name:ara_x_preferred":[
         "\u0644\u0627\u0648\u0631\u0648 \u0645\u0648\u0644\u0631"
     ],
-    "name:cat_x_preferred":[
-        "Lauro Severiano M\u00fcller"
-    ],
     "name:dan_x_preferred":[
         "Lauro M\u00fcller"
     ],
@@ -54,9 +51,6 @@
     ],
     "name:epo_x_preferred":[
         "Lauro M\u00fcller"
-    ],
-    "name:fra_x_preferred":[
-        "Lauro Severiano M\u00fcller"
     ],
     "name:gle_x_preferred":[
         "Lauro M\u00fcller"
@@ -145,7 +139,7 @@
         }
     ],
     "wof:id":102060511,
-    "wof:lastmodified":1796128360,
+    "wof:lastmodified":1796128652,
     "wof:name":"Lauro Muller",
     "wof:parent_id":85682021,
     "wof:placetype":"county",

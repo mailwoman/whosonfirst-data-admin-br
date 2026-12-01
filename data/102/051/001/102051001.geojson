@@ -52,9 +52,6 @@
     "name:por_x_preferred":[
         "Madre de Deus"
     ],
-    "name:spa_x_preferred":[
-        "Madre de Dios"
-    ],
     "name:ukr_x_preferred":[
         "Madre de Deus"
     ],
@@ -93,7 +90,7 @@
         }
     ],
     "wof:id":102051001,
-    "wof:lastmodified":1796128360,
+    "wof:lastmodified":1796128652,
     "wof:name":"Madre de Deus",
     "wof:parent_id":85681895,
     "wof:placetype":"county",

@@ -37,26 +37,11 @@
     "name:als_x_preferred":[
         "Manga"
     ],
-    "name:amh_x_preferred":[
-        "\u121b\u1295\u130b"
-    ],
-    "name:ara_x_preferred":[
-        "\u0645\u0627\u0646\u063a\u0627"
-    ],
     "name:arg_x_preferred":[
         "Manga"
     ],
-    "name:ary_x_preferred":[
-        "\u0645\u0627\u0646\u06ad\u0627"
-    ],
-    "name:arz_x_preferred":[
-        "\u0645\u0627\u0646\u062c\u0627"
-    ],
     "name:ast_x_preferred":[
         "Manga"
-    ],
-    "name:aze_x_preferred":[
-        "Manqa"
     ],
     "name:bak_x_preferred":[
         "\u041c\u0430\u043d\u0433\u0430"
@@ -67,20 +52,11 @@
     "name:bel_x_preferred":[
         "\u041c\u0430\u043d\u0433\u0430"
     ],
-    "name:ben_x_preferred":[
-        "\u09ae\u09be\u0999\u09cd\u0997\u09be"
-    ],
     "name:bjn_x_preferred":[
         "Manga"
     ],
-    "name:bod_x_preferred":[
-        "\u0f58\u0f53\u0f0b\u0f42\u0fb7\u0f0d"
-    ],
     "name:bos_x_preferred":[
         "Manga"
-    ],
-    "name:bpy_x_preferred":[
-        "\u09ae\u09be\u0999\u09cd\u0997\u09be"
     ],
     "name:bre_x_preferred":[
         "Manga"
@@ -115,17 +91,11 @@
     "name:deu_x_preferred":[
         "Manga"
     ],
-    "name:ell_x_preferred":[
-        "\u039c\u03ac\u03bd\u03b3\u03ba\u03b1"
-    ],
     "name:eng_x_preferred":[
         "Manga"
     ],
     "name:eng_x_variant":[
         "manga"
-    ],
-    "name:epo_x_preferred":[
-        "Mangao"
     ],
     "name:est_x_preferred":[
         "Manga"
@@ -154,9 +124,6 @@
     "name:fry_x_preferred":[
         "Manga"
     ],
-    "name:gan_x_preferred":[
-        "\u6f2b\u756b"
-    ],
     "name:gle_x_preferred":[
         "Manga"
     ],
@@ -169,20 +136,11 @@
     "name:gsw_x_preferred":[
         "Manga"
     ],
-    "name:guj_x_preferred":[
-        "\u0aae\u0ac7\u0aa8\u0acd\u0a97\u0abe"
-    ],
     "name:hbs_x_preferred":[
         "Manga"
     ],
-    "name:heb_x_preferred":[
-        "\u05de\u05d0\u05e0\u05d2\u05d4"
-    ],
     "name:hin_x_preferred":[
         "\u092e\u093e\u0901\u0917\u093e"
-    ],
-    "name:hin_x_variant":[
-        "\u092e\u0948\u0902\u0917\u093e"
     ],
     "name:hrv_x_preferred":[
         "Manga"
@@ -192,12 +150,6 @@
     ],
     "name:hun_x_variant":[
         "manga"
-    ],
-    "name:hye_x_preferred":[
-        "\u0544\u0561\u0576\u0563\u0561"
-    ],
-    "name:ido_x_preferred":[
-        "\"Manga\""
     ],
     "name:ina_x_preferred":[
         "Manga"
@@ -220,26 +172,14 @@
     "name:jav_x_preferred":[
         "Manga"
     ],
-    "name:jpn_x_preferred":[
-        "\u65e5\u672c\u306e\u6f2b\u753b"
-    ],
-    "name:kan_x_preferred":[
-        "\u0cae\u0c82\u0c97\u0cbe"
-    ],
     "name:kat_x_preferred":[
         "\u10db\u10d0\u10dc\u10d2\u10d0"
     ],
     "name:kaz_x_preferred":[
         "\u041c\u0430\u043d\u0433\u0430"
     ],
-    "name:khm_x_preferred":[
-        "\u1798\u17c9\u17b6\u1793\u17a0\u17d2\u1782\u17b6"
-    ],
     "name:kir_x_preferred":[
         "\u041c\u0430\u043d\u0433\u0430"
-    ],
-    "name:kor_x_preferred":[
-        "\uc77c\ubcf8 \ub9cc\ud654"
     ],
     "name:kur_x_preferred":[
         "Manga"
@@ -265,9 +205,6 @@
     "name:ltz_x_preferred":[
         "Manga"
     ],
-    "name:mal_x_preferred":[
-        "\u0d2e\u0d02\u0d17"
-    ],
     "name:mkd_x_preferred":[
         "\u041c\u0430\u043d\u0433\u0430"
     ],
@@ -280,14 +217,8 @@
     "name:msa_x_preferred":[
         "Manga"
     ],
-    "name:mya_x_preferred":[
-        "\u1019\u1014\u103a\u1002\u102b"
-    ],
     "name:nah_x_preferred":[
         "Manga"
-    ],
-    "name:nan_x_preferred":[
-        "Ji\u030dt-p\u00fan b\u00e0ng-gah"
     ],
     "name:nap_x_preferred":[
         "Manga"
@@ -312,12 +243,6 @@
     ],
     "name:oci_x_preferred":[
         "Manga"
-    ],
-    "name:ori_x_preferred":[
-        "\u0b2e\u0b3e\u0b02\u0b17\u0b3e"
-    ],
-    "name:pan_x_preferred":[
-        "\u0a2e\u0a3e\u0a02\u0a17\u0a3e"
     ],
     "name:pol_x_preferred":[
         "Manga"
@@ -400,9 +325,6 @@
     "name:szl_x_preferred":[
         "Manga"
     ],
-    "name:tam_x_preferred":[
-        "\u0bae\u0b99\u0bcd\u0b95\u0bbe"
-    ],
     "name:tgk_x_preferred":[
         "\u043c\u0430\u043d\u0433\u0430"
     ],
@@ -412,17 +334,8 @@
     "name:tgl_x_variant":[
         "manga"
     ],
-    "name:tha_x_preferred":[
-        "\u0e21\u0e31\u0e07\u0e07\u0e30"
-    ],
     "name:tur_x_preferred":[
         "Manga"
-    ],
-    "name:ukr_x_preferred":[
-        "\u041c\u0430\u043d\u0491\u0430"
-    ],
-    "name:ukr_x_variant":[
-        "\u043c\u0430\u043d\u0491\u0430"
     ],
     "name:urd_x_preferred":[
         "\u0645\u0627\u0646\u06af\u0627"
@@ -439,29 +352,11 @@
     "name:wuu_x_preferred":[
         "\u6f2b\u753b"
     ],
-    "name:wuu_x_variant":[
-        "\u65e5\u672c\u6f2b\u753b"
-    ],
     "name:xmf_x_preferred":[
         "\u10db\u10d0\u10dc\u10d2\u10d0"
     ],
-    "name:yid_x_preferred":[
-        "\u05de\u05d0\u05e0\u05d2\u05d0"
-    ],
     "name:yor_x_preferred":[
         "M\u00e1ng\u00e0"
-    ],
-    "name:yue_x_preferred":[
-        "\u65e5\u672c\u6f2b\u756b"
-    ],
-    "name:zho_min_nan_x_preferred":[
-        "Ji\u030dt-p\u00fan b\u00e0ng-gah"
-    ],
-    "name:zho_x_preferred":[
-        "\u65e5\u672c\u6f2b\u753b"
-    ],
-    "name:zho_yue_x_preferred":[
-        "\u65e5\u672c\u6f2b\u756b"
     ],
     "qs:a0":"Brasil",
     "qs:a2":"MANGA",
@@ -499,7 +394,7 @@
         }
     ],
     "wof:id":102054271,
-    "wof:lastmodified":1796128360,
+    "wof:lastmodified":1796128652,
     "wof:name":"Manga",
     "wof:parent_id":85681941,
     "wof:placetype":"county",

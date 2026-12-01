@@ -49,9 +49,6 @@
     "name:ang_x_preferred":[
         "Cruz"
     ],
-    "name:ara_x_preferred":[
-        "\u0643\u0631\u0648\u0632"
-    ],
     "name:arg_x_preferred":[
         "Cruz"
     ],
@@ -234,9 +231,6 @@
     ],
     "name:haw_x_preferred":[
         "Cruz"
-    ],
-    "name:heb_x_preferred":[
-        "\u05e7\u05e8\u05d5\u05d6"
     ],
     "name:her_x_preferred":[
         "Cruz"
@@ -589,9 +583,6 @@
     "name:srn_x_preferred":[
         "Cruz"
     ],
-    "name:srp_x_preferred":[
-        "\u041a\u0440\u0443\u0437"
-    ],
     "name:srq_x_preferred":[
         "Cruz"
     ],
@@ -721,7 +712,7 @@
         }
     ],
     "wof:id":102051519,
-    "wof:lastmodified":1796128360,
+    "wof:lastmodified":1796128652,
     "wof:name":"Cruz",
     "wof:parent_id":85681907,
     "wof:placetype":"county",

@@ -49,9 +49,6 @@
     "name:spa_x_preferred":[
         "Paulistas"
     ],
-    "name:zho_x_preferred":[
-        "\u4fdd\u5229\u65af\u5854\u4eba"
-    ],
     "qs:a0":"Brasil",
     "qs:a2":"PAULISTAS",
     "qs:a2_lc":"3148400",
@@ -91,7 +88,7 @@
         }
     ],
     "wof:id":102054521,
-    "wof:lastmodified":1796128360,
+    "wof:lastmodified":1796128652,
     "wof:name":"Paulistas",
     "wof:parent_id":85681941,
     "wof:placetype":"county",

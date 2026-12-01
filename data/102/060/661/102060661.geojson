@@ -52,17 +52,8 @@
     "name:eng_x_variant":[
         "quilombo"
     ],
-    "name:epo_x_preferred":[
-        "Kilombo"
-    ],
     "name:fra_x_preferred":[
         "Quilombo"
-    ],
-    "name:heb_x_preferred":[
-        "\u05e7\u05d9\u05dc\u05d5\u05de\u05d1\u05d5"
-    ],
-    "name:hye_x_preferred":[
-        "\u056f\u056b\u056c\u0578\u0574\u0562\u0578\u0582"
     ],
     "name:ita_x_preferred":[
         "Quilombo"
@@ -112,9 +103,6 @@
     "name:vie_x_preferred":[
         "Quilombo"
     ],
-    "name:zho_x_preferred":[
-        "\u594e\u7f57\u5e03"
-    ],
     "qs:a0":"Brasil",
     "qs:a2":"QUILOMBO",
     "qs:a2_lc":"4214201",
@@ -151,7 +139,7 @@
         }
     ],
     "wof:id":102060661,
-    "wof:lastmodified":1796128360,
+    "wof:lastmodified":1796128652,
     "wof:name":"Quilombo",
     "wof:parent_id":85682021,
     "wof:placetype":"county",

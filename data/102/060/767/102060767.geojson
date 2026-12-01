@@ -40,9 +40,6 @@
     "name:fra_x_preferred":[
         "Schroeder"
     ],
-    "name:jpn_x_preferred":[
-        "\u30b7\u30e5\u30ed\u30fc\u30c0\u30fc"
-    ],
     "name:ltz_x_preferred":[
         "Schroeder"
     ],
@@ -94,7 +91,7 @@
         }
     ],
     "wof:id":102060767,
-    "wof:lastmodified":1796128360,
+    "wof:lastmodified":1796128652,
     "wof:name":"Schroeder",
     "wof:parent_id":85682021,
     "wof:placetype":"county",

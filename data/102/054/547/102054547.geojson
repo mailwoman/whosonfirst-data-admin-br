@@ -31,23 +31,11 @@
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":6.0,
-    "name:ara_x_preferred":[
-        "\u0628\u064a\u062f\u0631\u0648 \u062a\u0643\u0633\u064a\u0631\u0627"
-    ],
-    "name:bpy_x_preferred":[
-        "\u09aa\u09c7\u09a1\u09cd\u09b0\u09cb \u099f\u09c7\u0987\u0995\u09cd\u09b8\u09c7\u0987\u09b0\u09be"
-    ],
-    "name:bul_x_preferred":[
-        "\u041f\u0435\u0434\u0440\u0443 \u0422\u0435\u0439\u0448\u0435\u0439\u0440\u0430"
-    ],
     "name:cat_x_preferred":[
         "Pedro Teixeira"
     ],
     "name:ces_x_preferred":[
         "Pedro Teixeira"
-    ],
-    "name:ckb_x_preferred":[
-        "\u067e\u06ce\u062f\u0631\u06c6 \u062a\u06ce\u06a9\u0633\u06cc\u0631\u0627"
     ],
     "name:dan_x_preferred":[
         "Pedro Teixeira"
@@ -61,9 +49,6 @@
     "name:epo_x_preferred":[
         "Pedro Teixeira"
     ],
-    "name:fas_x_preferred":[
-        "\u067e\u062f\u0631\u0648 \u062a\u06cc\u0634\u06cc\u0631\u0627"
-    ],
     "name:fra_x_preferred":[
         "Pedro Teixeira"
     ],
@@ -72,9 +57,6 @@
     ],
     "name:ind_x_preferred":[
         "Pedro Teixeira"
-    ],
-    "name:ita_x_preferred":[
-        "Pedro de Teixeira"
     ],
     "name:jpn_x_preferred":[
         "\u30da\u30c9\u30ed\u30fb\u30c6\u30a4\u30b7\u30a7\u30a4\u30e9"
@@ -90,9 +72,6 @@
     ],
     "name:pap_x_preferred":[
         "Pedro Teixeira"
-    ],
-    "name:pol_x_preferred":[
-        "Pedro de Teixeira"
     ],
     "name:por_x_preferred":[
         "Pedro Teixeira"
@@ -151,7 +130,7 @@
         }
     ],
     "wof:id":102054547,
-    "wof:lastmodified":1796128360,
+    "wof:lastmodified":1796128652,
     "wof:name":"Pedro Teixeira",
     "wof:parent_id":85681941,
     "wof:placetype":"county",

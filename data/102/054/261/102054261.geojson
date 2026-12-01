@@ -49,9 +49,6 @@
     "name:ang_x_preferred":[
         "Machado"
     ],
-    "name:ara_x_preferred":[
-        "\u0645\u0627\u062a\u0634\u0627\u062f\u0648"
-    ],
     "name:arg_x_preferred":[
         "Machado"
     ],
@@ -294,9 +291,6 @@
     ],
     "name:jbo_x_preferred":[
         "Machado"
-    ],
-    "name:jpn_x_preferred":[
-        "\u30de\u30b7\u30e3\u30c9"
     ],
     "name:jut_x_preferred":[
         "Machado"
@@ -679,9 +673,6 @@
     "name:zea_x_preferred":[
         "Machado"
     ],
-    "name:zho_x_preferred":[
-        "\u9a6c\u67e5\u591a"
-    ],
     "name:zul_x_preferred":[
         "Machado"
     ],
@@ -720,7 +711,7 @@
         }
     ],
     "wof:id":102054261,
-    "wof:lastmodified":1796128360,
+    "wof:lastmodified":1796128652,
     "wof:name":"Machado",
     "wof:parent_id":85681941,
     "wof:placetype":"county",

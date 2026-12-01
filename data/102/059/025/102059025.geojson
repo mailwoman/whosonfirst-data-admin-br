@@ -31,104 +31,8 @@
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":6.0,
-    "name:arg_x_preferred":[
-        "Normandia neocaledonica"
-    ],
-    "name:ast_x_preferred":[
-        "Normandia neocaledonica"
-    ],
-    "name:bul_x_preferred":[
-        "Normandia neocaledonica"
-    ],
-    "name:cat_x_preferred":[
-        "Normandia neocaledonica"
-    ],
-    "name:ceb_x_preferred":[
-        "Normandia neocaledonica"
-    ],
-    "name:deu_x_preferred":[
-        "Normandia neocaledonica"
-    ],
     "name:eng_x_preferred":[
         "Normandia"
-    ],
-    "name:eng_x_variant":[
-        "Normandia neocaledonica"
-    ],
-    "name:epo_x_preferred":[
-        "Normandia neocaledonica"
-    ],
-    "name:eus_x_preferred":[
-        "Normandia neocaledonica"
-    ],
-    "name:ext_x_preferred":[
-        "Normandia neocaledonica"
-    ],
-    "name:fin_x_preferred":[
-        "Normandia neocaledonica"
-    ],
-    "name:fra_x_preferred":[
-        "Normandia neocaledonica"
-    ],
-    "name:gle_x_preferred":[
-        "Normandia neocaledonica"
-    ],
-    "name:glg_x_preferred":[
-        "Normandia neocaledonica"
-    ],
-    "name:ido_x_preferred":[
-        "Normandia neocaledonica"
-    ],
-    "name:ile_x_preferred":[
-        "Normandia neocaledonica"
-    ],
-    "name:ina_x_preferred":[
-        "Normandia neocaledonica"
-    ],
-    "name:ita_x_preferred":[
-        "Normandia neocaledonica"
-    ],
-    "name:lat_x_preferred":[
-        "Normandia neocaledonica"
-    ],
-    "name:nld_x_preferred":[
-        "Normandia neocaledonica"
-    ],
-    "name:oci_x_preferred":[
-        "Normandia neocaledonica"
-    ],
-    "name:pol_x_preferred":[
-        "Normandia neocaledonica"
-    ],
-    "name:por_x_preferred":[
-        "Normandia neocaledonica"
-    ],
-    "name:ron_x_preferred":[
-        "Normandia neocaledonica"
-    ],
-    "name:rus_x_preferred":[
-        "Normandia neocaledonica"
-    ],
-    "name:spa_x_preferred":[
-        "Normandia neocaledonica"
-    ],
-    "name:sqi_x_preferred":[
-        "Normandia neocaledonica"
-    ],
-    "name:swe_x_preferred":[
-        "Normandia neocaledonica"
-    ],
-    "name:ukr_x_preferred":[
-        "Normandia neocaledonica"
-    ],
-    "name:vie_x_preferred":[
-        "Normandia neocaledonica"
-    ],
-    "name:vol_x_preferred":[
-        "Normandia neocaledonica"
-    ],
-    "name:war_x_preferred":[
-        "Normandia neocaledonica"
     ],
     "qs:a0":"Brasil",
     "qs:a2":"NORMANDIA",
@@ -166,7 +70,7 @@
         }
     ],
     "wof:id":102059025,
-    "wof:lastmodified":1796128360,
+    "wof:lastmodified":1796128652,
     "wof:name":"Normandia",
     "wof:parent_id":85682011,
     "wof:placetype":"county",

@@ -49,9 +49,6 @@
     "name:spa_x_preferred":[
         "Ermo"
     ],
-    "name:zho_x_preferred":[
-        "\u4e8c\u5aeb"
-    ],
     "qs:a0":"Brasil",
     "qs:a2":"ERMO",
     "qs:a2_lc":"4205191",
@@ -91,7 +88,7 @@
         }
     ],
     "wof:id":102060375,
-    "wof:lastmodified":1796128360,
+    "wof:lastmodified":1796128652,
     "wof:name":"Ermo",
     "wof:parent_id":85682021,
     "wof:placetype":"county",

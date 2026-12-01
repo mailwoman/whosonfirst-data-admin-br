@@ -70,9 +70,6 @@
     "name:rus_x_preferred":[
         "\u0410\u0431\u0440\u0435\u0443"
     ],
-    "name:rus_x_variant":[
-        "\u041a\u0430\u0437\u0438\u043c\u0438\u0440\u0443 \u0434\u0438 \u0410\u0431\u0440\u0435\u0443"
-    ],
     "name:slv_x_preferred":[
         "Casimiro de Abreu"
     ],
@@ -114,7 +111,7 @@
         }
     ],
     "wof:id":102058349,
-    "wof:lastmodified":1796128360,
+    "wof:lastmodified":1796128652,
     "wof:name":"Casimiro de Abreu",
     "wof:parent_id":85681991,
     "wof:placetype":"county",

@@ -31,12 +31,6 @@
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":6.0,
-    "name:ara_x_preferred":[
-        "\u062a\u064a\u0631\u0627\u062f\u064a\u0646\u062a\u064a\u0633"
-    ],
-    "name:arz_x_preferred":[
-        "\u062a\u064a\u0631\u0627\u062f\u064a\u0646\u062a\u064a\u0633"
-    ],
     "name:cat_x_preferred":[
         "Tiradentes"
     ],
@@ -79,9 +73,6 @@
     "name:kaz_x_preferred":[
         "\u0422\u0438\u0440\u0430\u0434\u0435\u043d\u0442\u0438\u0441"
     ],
-    "name:mal_x_preferred":[
-        "\u0d1f\u0d3f\u0d31\u0d46\u0d21\u0d46\u0d28\u0d4d\u0d31\u0d3f\u0d38\u0d4d"
-    ],
     "name:msa_x_preferred":[
         "Tiradentes"
     ],
@@ -106,9 +97,6 @@
     "name:sqi_x_preferred":[
         "Tiradentes"
     ],
-    "name:srp_x_preferred":[
-        "\u0422\u0438\u0440\u0430\u0434\u0435\u043d\u0442\u0435\u0441"
-    ],
     "name:swe_x_preferred":[
         "Tiradentes"
     ],
@@ -117,9 +105,6 @@
     ],
     "name:vie_x_preferred":[
         "Tiradentes"
-    ],
-    "name:zho_x_preferred":[
-        "\u7d04\u4e9e\u91d1\u00b7\u7d04\u745f\u00b7\u9054\u00b7\u897f\u723e\u74e6\u00b7\u859b\u7dad\u723e"
     ],
     "qs:a0":"Brasil",
     "qs:a2":"TIRADENTES",
@@ -157,7 +142,7 @@
         }
     ],
     "wof:id":102055065,
-    "wof:lastmodified":1796128360,
+    "wof:lastmodified":1796128652,
     "wof:name":"Tiradentes",
     "wof:parent_id":85681941,
     "wof:placetype":"county",

@@ -40,9 +40,6 @@
     "name:fra_x_preferred":[
         "Guaraci"
     ],
-    "name:jpn_x_preferred":[
-        "\u30d1\u30e9\u30ca\u5dde"
-    ],
     "name:nld_x_preferred":[
         "Guaraci"
     ],
@@ -91,7 +88,7 @@
         }
     ],
     "wof:id":102061447,
-    "wof:lastmodified":1796128360,
+    "wof:lastmodified":1796128652,
     "wof:name":"Guaraci",
     "wof:parent_id":85682041,
     "wof:placetype":"county",

@@ -40,17 +40,11 @@
     "name:fra_x_preferred":[
         "Ip\u00fa"
     ],
-    "name:jpn_x_preferred":[
-        "\u30a4\u30d7\u30d8\u30b1"
-    ],
     "name:mlg_x_preferred":[
         "Ipu"
     ],
     "name:rus_x_preferred":[
         "\u0418\u043f\u0443"
-    ],
-    "name:ukr_x_preferred":[
-        "\u0406\u043f\u0443"
     ],
     "qs:a0":"Brasil",
     "qs:a2":"IPU",
@@ -88,7 +82,7 @@
         }
     ],
     "wof:id":102051581,
-    "wof:lastmodified":1796128360,
+    "wof:lastmodified":1796128652,
     "wof:name":"Ipu",
     "wof:parent_id":85681907,
     "wof:placetype":"county",

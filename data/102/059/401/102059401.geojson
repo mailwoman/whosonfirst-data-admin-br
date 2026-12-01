@@ -34,9 +34,6 @@
     "name:ast_x_preferred":[
         "Fagundes Varela"
     ],
-    "name:bpy_x_preferred":[
-        "\u09ab\u09be\u0997\u09c1\u09a8\u09cd\u09a1\u09c7\u09b8 \u09ad\u09be\u09b0\u09c7\u09b2\u09be"
-    ],
     "name:cat_x_preferred":[
         "Fagundes Varela"
     ],
@@ -78,9 +75,6 @@
     ],
     "name:ron_x_preferred":[
         "Fagundes Varela"
-    ],
-    "name:ron_x_variant":[
-        "Lu\u00eds Nicolau Fagundes Varela"
     ],
     "name:slv_x_preferred":[
         "Fagundes Varela"
@@ -129,7 +123,7 @@
         }
     ],
     "wof:id":102059401,
-    "wof:lastmodified":1796128360,
+    "wof:lastmodified":1796128652,
     "wof:name":"Fagundes Varela",
     "wof:parent_id":85682015,
     "wof:placetype":"county",

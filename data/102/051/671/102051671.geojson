@@ -31,9 +31,6 @@
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":6.0,
-    "name:bpy_x_preferred":[
-        "\u09ae\u09c1\u09b2\u09c1\u0999\u09cd\u0997\u09c1"
-    ],
     "name:eng_x_preferred":[
         "Mulungu"
     ],
@@ -93,7 +90,7 @@
         }
     ],
     "wof:id":102051671,
-    "wof:lastmodified":1796128360,
+    "wof:lastmodified":1796128652,
     "wof:name":"Mulungu",
     "wof:parent_id":85681907,
     "wof:placetype":"county",

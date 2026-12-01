@@ -46,9 +46,6 @@
     "name:aln_x_preferred":[
         "Jacinto"
     ],
-    "name:ara_x_preferred":[
-        "\u062c\u0627\u0633\u064a\u0646\u062a\u0648"
-    ],
     "name:arg_x_preferred":[
         "Jacinto"
     ],
@@ -289,9 +286,6 @@
     "name:jav_x_preferred":[
         "Jacinto"
     ],
-    "name:jpn_x_preferred":[
-        "\u30cf\u30b7\u30f3\u30c8"
-    ],
     "name:jut_x_preferred":[
         "Jacinto"
     ],
@@ -502,9 +496,6 @@
     "name:rup_x_preferred":[
         "Jacinto"
     ],
-    "name:rus_x_preferred":[
-        "\u0425\u0430\u0441\u0438\u043d\u0442\u043e"
-    ],
     "name:sag_x_preferred":[
         "Jacinto"
     ],
@@ -694,7 +685,7 @@
         }
     ],
     "wof:id":102054131,
-    "wof:lastmodified":1796128360,
+    "wof:lastmodified":1796128652,
     "wof:name":"Jacinto",
     "wof:parent_id":85681941,
     "wof:placetype":"county",

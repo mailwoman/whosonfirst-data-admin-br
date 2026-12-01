@@ -40,12 +40,6 @@
     "name:bpy_x_preferred":[
         "\u09ad\u09bf\u099f\u09cb\u09b0\u09bf\u09a8\u09cb"
     ],
-    "name:cat_x_preferred":[
-        "Vitorino Salom\u00e9"
-    ],
-    "name:deu_x_preferred":[
-        "Vitorino Salom\u00e9"
-    ],
     "name:eng_x_preferred":[
         "Vitorino"
     ],
@@ -61,14 +55,8 @@
     "name:pap_x_preferred":[
         "Vitorino"
     ],
-    "name:por_x_preferred":[
-        "Vitorino Salom\u00e9"
-    ],
     "name:rus_x_preferred":[
         "\u0412\u0438\u0442\u043e\u0440\u0438\u043d\u043e"
-    ],
-    "name:slv_x_preferred":[
-        "Vitorino Salom\u00e9"
     ],
     "name:spa_x_preferred":[
         "Vitorino"
@@ -115,7 +103,7 @@
         }
     ],
     "wof:id":102058301,
-    "wof:lastmodified":1796128360,
+    "wof:lastmodified":1796128652,
     "wof:name":"Vitorino",
     "wof:parent_id":85681983,
     "wof:placetype":"county",
